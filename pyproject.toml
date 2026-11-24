@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raven-mezo"
+version = "0.1.0"
+description = "Four-loop Raven fine-tuning: MeZO, truncated, full FO, and local ZO + FO"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.6,<2.7",
+  "transformers==4.51.0",
+  "datasets>=3,<4",
+  "huggingface-hub>=0.30,<1",
+  "safetensors>=0.4",
+  "sentencepiece>=0.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+include = ["raven_mezo*", "vendor*"]
+
+[tool.setuptools.package-data]
+"vendor.raven" = ["config.json", "LICENSE", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

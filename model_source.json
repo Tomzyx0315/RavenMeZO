@@ -1,0 +1,11 @@
+{
+  "model_id": "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4",
+  "revision": "80ae03166c4a3783ae74c8c17226974790a1dd19",
+  "training_code_revision": "e21042a6f4708b9f1ad2ca1f767948debe5a9289",
+  "files": {
+    "README.md": "9b9c9d5fd65cccd8747d0efc3e2eca480941701c783ffaa31f1e04245e0a9459",
+    "config.json": "407a98d8d9d744cf514da33ab2d7041465daffd87c369c5326e9a8ffd21bbba9",
+    "raven_config_minimal.py": "36a39939e76dc9e8f7563187c6498e012ca7f64a3d86b32ff1daa7f4c41a4278",
+    "raven_modeling_minimal.py": "4f7a86e9b4ce9e7331ac36f7a160d5b2f77a21da3e415fd1acfbea9503beaaab"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "tokenizer": "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4",
+  "tokenizer_revision": "80ae03166c4a3783ae74c8c17226974790a1dd19",
+  "pad_id": 2,
+  "eos_id": 2,
+  "max_length": 1024,
+  "split_seed": 20261124,
+  "counts": {
+    "train": 6961,
+    "dev": 512,
+    "test": 1319
+  },
+  "overlength": {
+    "train": 0,
+    "dev": 0,
+    "test": 0
+  },
+  "training_target": "Full answer including reasoning and #### final number; prompt masked",
+  "dev_test_overlength": "Retained for generation; CE view truncated",
+  "prompt_template": "Question: {question}\nAnswer: Let's think step by step.\n"
+}
