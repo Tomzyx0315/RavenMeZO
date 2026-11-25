@@ -1,0 +1,9 @@
+{
+  "model_id": "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4",
+  "revision": "80ae03166c4a3783ae74c8c17226974790a1dd19",
+  "endpoint": "https://hf-mirror.com",
+  "method": "http_ranges",
+  "directory": "/data_fs/zhangyuxuan/RavenMeZO/models/raven-tinyllama-rec4",
+  "weights_bytes": 3376696344,
+  "sha256": "9f2f2599555d082838541bd9a3fa3391c07b56ba6d3d55a07d8b2fe264efd95c"
+}

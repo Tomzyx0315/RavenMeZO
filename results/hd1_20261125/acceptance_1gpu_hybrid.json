@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "ranks": [
+    {
+      "mode": "hybrid",
+      "rank": 0,
+      "world_size": 1,
+      "model": "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4",
+      "revision": "80ae03166c4a3783ae74c8c17226974790a1dd19",
+      "data_sha256": "2a0bd30b333a50ba2fc1da5c58d2a15bbdea7dd234e40d3c4085dfec93dc074f",
+      "torch": "2.6.0+cu124",
+      "baseline": {
+        "loss": 1.2334317170310245,
+        "accuracy": null,
+        "generated": 0,
+        "target_tokens": 953
+      },
+      "after": {
+        "loss": 1.233326482622721,
+        "accuracy": null,
+        "generated": 0,
+        "target_tokens": 953
+      },
+      "longest_input": 585,
+      "worst_peak_memory_bytes": 6955576832,
+      "worst_free_memory_bytes": 15889793024,
+      "worst_info": {
+        "loss": 0.7894226312637329,
+        "loss_kind": "unperturbed",
+        "target_tokens": 476,
+        "zo_coefficient": -3.282619542985249,
+        "zo_direction_seed": 12345,
+        "shared_fo_norm": 5.657243878060093,
+        "zo_raw_norm": 62346.25120015032,
+        "zo_scale": 1.0,
+        "zo_added_norm": 62346.25120015032
+      },
+      "records": [
+        {
+          "step": 1,
+          "lr": 2.564102564102564e-07,
+          "grad_norm": 7803.04931640625,
+          "seconds": 2.241873726248741,
+          "peak_memory_bytes": 9456718336,
+          "loss": 1.103338960558176,
+          "loss_kind": "unperturbed",
+          "target_tokens": 2351,
+          "zo_coefficient": -0.41084151950910575,
+          "zo_direction_seed": 12345,
+          "shared_fo_norm": 6.198461208067606,
+          "zo_raw_norm": 7803.04517271963,
+          "zo_scale": 1.0,
+          "zo_added_norm": 7803.04517271963
+        },
+        {
+          "step": 2,
+          "lr": 5.128205128205128e-07,
+          "grad_norm": 19871.552734375,
+          "seconds": 2.0672487020492554,
+          "peak_memory_bytes": 8642271232,
+          "loss": 1.1526533588767052,
+          "loss_kind": "unperturbed",
+          "target_tokens": 2211,
+          "zo_coefficient": 1.0462474788741112,
+          "zo_direction_seed": 1012348,
+          "shared_fo_norm": 6.326667740705342,
+          "zo_raw_norm": 19871.550733855453,
+          "zo_scale": 1.0,
+          "zo_added_norm": 19871.550733855453
+        },
+        {
+          "step": 3,
+          "lr": 7.692307692307694e-07,
+          "grad_norm": 197.04124450683594,
+          "seconds": 2.0969364047050476,
+          "peak_memory_bytes": 8647658496,
+          "loss": 1.3163344971835613,
+          "loss_kind": "unperturbed",
+          "target_tokens": 2182,
+          "zo_coefficient": 0.010364739992278597,
+          "zo_direction_seed": 2012351,
+          "shared_fo_norm": 6.87019131799408,
+          "zo_raw_norm": 196.8651521721681,
+          "zo_scale": 1.0,
+          "zo_added_norm": 196.8651521721681
+        }
+      ],
+      "cache_check": "passed",
+      "parameters": 844171264
+    }
+  ]
+}

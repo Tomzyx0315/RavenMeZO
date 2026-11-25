@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "ranks": [
+    {
+      "mode": "mezo",
+      "rank": 0,
+      "world_size": 1,
+      "model": "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4",
+      "revision": "80ae03166c4a3783ae74c8c17226974790a1dd19",
+      "data_sha256": "2a0bd30b333a50ba2fc1da5c58d2a15bbdea7dd234e40d3c4085dfec93dc074f",
+      "torch": "2.6.0+cu124",
+      "baseline": {
+        "loss": 1.2334317170310245,
+        "accuracy": null,
+        "generated": 0,
+        "target_tokens": 953
+      },
+      "after": {
+        "loss": 1.2330884343054211,
+        "accuracy": null,
+        "generated": 0,
+        "target_tokens": 953
+      },
+      "longest_input": 585,
+      "worst_peak_memory_bytes": 3647370240,
+      "worst_free_memory_bytes": 20969095168,
+      "worst_info": {
+        "loss": 0.796914076604763,
+        "loss_kind": "probe_mean",
+        "target_tokens": 476,
+        "zo_coefficient": -1.5493761591550692,
+        "zo_direction_seed": 12345
+      },
+      "records": [
+        {
+          "step": 1,
+          "lr": 2.564102564102564e-07,
+          "grad_norm": 161811.68823658334,
+          "seconds": 1.8818654268980026,
+          "peak_memory_bytes": 3909564928,
+          "loss": 1.107231581479831,
+          "loss_kind": "probe_mean",
+          "target_tokens": 2351,
+          "zo_coefficient": -5.569182168367523,
+          "zo_direction_seed": 12345
+        },
+        {
+          "step": 2,
+          "lr": 5.128205128205128e-07,
+          "grad_norm": 112216.1850347419,
+          "seconds": 1.8053658306598663,
+          "peak_memory_bytes": 3909560832,
+          "loss": 1.1621816472088469,
+          "loss_kind": "probe_mean",
+          "target_tokens": 2211,
+          "zo_coefficient": -3.8623766681286438,
+          "zo_direction_seed": 1012348
+        },
+        {
+          "step": 3,
+          "lr": 7.692307692307694e-07,
+          "grad_norm": 508283.8431760772,
+          "seconds": 1.8256147056818008,
+          "peak_memory_bytes": 3909561856,
+          "loss": 1.3271503535899192,
+          "loss_kind": "probe_mean",
+          "target_tokens": 2182,
+          "zo_coefficient": 17.493907952942397,
+          "zo_direction_seed": 2012351
+        }
+      ],
+      "cache_check": "passed",
+      "parameters": 844171264
+    }
+  ]
+}

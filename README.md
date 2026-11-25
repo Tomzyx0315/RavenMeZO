@@ -153,3 +153,5 @@ ZO 训练中执行。
 
 模型来源、授权和核查链接见 [THIRD_PARTY.md](THIRD_PARTY.md)，测试记录见
 [docs/validation.md](docs/validation.md)。
+
+hd-1 的环境复用、存储目录、tmux 队列和 GPU 空闲判定见 [docs/hd1.md](docs/hd1.md)。

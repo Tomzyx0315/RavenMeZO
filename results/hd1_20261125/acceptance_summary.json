@@ -1,0 +1,44 @@
+{
+  "kind": "three-step single-GPU acceptance, not formal training",
+  "eval_examples": 8,
+  "global_batch": 16,
+  "dtype": "float32",
+  "rows": [
+    {
+      "mode": "full",
+      "baseline_loss": 1.2334317170310245,
+      "after_loss": 1.2332855736971653,
+      "peak_allocated_GiB": 11.952480792999268,
+      "median_step_seconds": 1.8861850053071976,
+      "grad_norm_min": 9.943994522094727,
+      "grad_norm_max": 11.624374389648438
+    },
+    {
+      "mode": "truncated",
+      "baseline_loss": 1.2334317170310245,
+      "after_loss": 1.2333325829360817,
+      "peak_allocated_GiB": 8.795834064483643,
+      "median_step_seconds": 1.1492718160152435,
+      "grad_norm_min": 7.4875874519348145,
+      "grad_norm_max": 8.340667724609375
+    },
+    {
+      "mode": "mezo",
+      "baseline_loss": 1.2334317170310245,
+      "after_loss": 1.2330884343054211,
+      "peak_allocated_GiB": 3.641066074371338,
+      "median_step_seconds": 1.8256147056818008,
+      "grad_norm_min": 112216.1850347419,
+      "grad_norm_max": 508283.8431760772
+    },
+    {
+      "mode": "hybrid",
+      "baseline_loss": 1.2334317170310245,
+      "after_loss": 1.233326482622721,
+      "peak_allocated_GiB": 8.807255268096924,
+      "median_step_seconds": 2.0969364047050476,
+      "grad_norm_min": 197.04124450683594,
+      "grad_norm_max": 19871.552734375
+    }
+  ]
+}

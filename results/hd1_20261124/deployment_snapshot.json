@@ -1,0 +1,88 @@
+{
+  "time": "2026-11-24T23:45:16.093791+08:00",
+  "host": "autodl-container-af924098ea-16b02add",
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-07e6f6a6-a6fa-89a6-5e7b-164dab33ec50",
+      "memory_mib": 1433,
+      "utilization": 37,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-e6fe5d9e-674a-537c-90d3-6d1bcfb0508e",
+      "memory_mib": 6329,
+      "utilization": 73,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-30fe4b21-a842-6606-b06f-65c8f2bd92ea",
+      "memory_mib": 1139,
+      "utilization": 26,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-58026ec3-7cd8-4dab-bf29-6fd7aec9fec6",
+      "memory_mib": 1113,
+      "utilization": 3,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-406f1c16-ff43-57d1-6773-774adc10220f",
+      "memory_mib": 1369,
+      "utilization": 21,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-573a0e4a-b08f-1e19-0837-eb0bf3c96a73",
+      "memory_mib": 4589,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-021d3634-631d-6392-ff39-55d2545cd643",
+      "memory_mib": 4589,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-bba3159c-add1-cd21-39d4-030ac7f3917a",
+      "memory_mib": 4,
+      "utilization": 0,
+      "active": false,
+      "idle": true
+    }
+  ],
+  "tmux": [
+    "raven-download-range-20261124",
+    "raven-preflight-20261124",
+    "raven-train-queue-20261124"
+  ],
+  "data_sha256": "2a0bd30b333a50ba2fc1da5c58d2a15bbdea7dd234e40d3c4085dfec93dc074f",
+  "model_download": null,
+  "download_progress": {
+    "completed_chunks": 58,
+    "total_chunks": 403
+  },
+  "preflight": null,
+  "preflight_failure": null,
+  "launched": null,
+  "cuda_small_tests": {
+    "gpu": "7",
+    "exit_code": 0
+  }
+}
