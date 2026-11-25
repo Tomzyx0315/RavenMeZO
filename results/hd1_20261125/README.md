@@ -29,3 +29,9 @@ checks, keeping two ranks and every training hyperparameter unchanged. GPUs rese
 an active run cannot be reused during its acceptance-to-training process transition.
 Four scheduling tests passed both locally and on hd-1. Actual launch/update status is
 recorded separately in the server's `setup/train_events.jsonl` and each run's metrics.
+
+At **10:39:31**, the corrected queue allocated GPUs **0,4** to Full FO. Its two-rank/NCCL
+acceptance passed, including cached/uncached decoding. At **10:41:38**, the formal run
+had loaded the released checkpoint and was performing initial validation (no optimizer
+updates yet); target 1,306 steps. Truncated, MeZO and Hybrid remained queued for an idle
+pair. See `status_20261125_started.json` for the exact configuration and snapshot.
