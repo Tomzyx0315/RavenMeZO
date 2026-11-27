@@ -1,5 +1,7 @@
 # Raven-TinyLlama / GSM8K startup checks
 
+Formal training subsequently completed for all four arms. See [final results and gradient statistics](formal/README.md).
+
 The pinned weights downloaded and passed SHA-256 verification on 2026-11-25 at 00:29
 China time. The tmux tasks continued while the local connection was unavailable.
 All four single-GPU real-weight checks passed by 00:32, using physical GPU 7.

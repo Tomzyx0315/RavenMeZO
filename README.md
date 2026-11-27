@@ -2,6 +2,8 @@
 
 Raven-TinyLlama，固定 4 loops，在 GSM8K 上比较四种微调方法。
 
+首轮正式结果及逐步梯度记录见 [2026-11-25 实验结果](results/hd1_20261125/formal/README.md)。
+
 模型：`smcleish/Recurrent-TinyLlama-3T-train-recurrence-4`，固定 revision
 `80ae03166c4a3783ae74c8c17226974790a1dd19`。复用发布 checkpoint 的模型代码和权重布局。
 实际独立参数 844,171,264；其中共享 core + adapter 为 360,742,912。
@@ -67,7 +69,7 @@ prepare 会记录数据 revision、tokenizer revision、划分种子和样本数
 | 生成长度 | 最多 256 个新 token |
 | 保存 | 每 200 步及退出时；默认只保留最近 2 个 checkpoint |
 
-这些是可运行的起始配置，**尚未经过 Raven/GSM8K 的学习率扫描或 GPU 显存实测**。
+这些起始配置已在 hd-1 完成四组训练和显存实测，尚未进行 Raven/GSM8K 学习率扫描。
 初轮统一 SGD 用于比较梯度估计；`--optimizer adamw` 可用于额外的 FO 强基线，
 但不能把它当成同优化器的四组对照。正式结论需分别调学习率并复核种子。
 

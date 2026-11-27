@@ -1,0 +1,206 @@
+{
+  "source": "results_snapshot.json",
+  "source_sha256": "398f29f9478159136926314ec003a4b5f8c9e395ed889c049c3c9bfd37e990c3",
+  "steps_per_run": 1306,
+  "definitions": {
+    "grad_norm": "L2 norm of the full-parameter update gradient before clipping (clipping disabled). Full/truncated: backpropagated gradient. MeZO: abs(c)*norm(z) reconstructed from the seed. Hybrid: combined FO + local ZO gradient, including prelude and coda FO.",
+    "shared_fo_norm": "L2 norm on shared core+adapter parameters before adding ZO. Full: contributions from all four loops. Truncated/hybrid: exact contribution from loop 4.",
+    "zo_raw_norm": "Hybrid only: abs(c)*norm(z) on shared core+adapter parameters, estimating the sum of loops 1-3.",
+    "zo_added_norm": "Hybrid only: abs(zo_scale)*zo_raw_norm.",
+    "zo_coefficient": "Signed finite-difference coefficient c. MeZO uses end-to-end loss; Hybrid uses the local scalar objective.",
+    "zo_scale": "Hybrid mixing scale. All steps in this run use 1 (lambda=1, no norm matching).",
+    "zo_to_shared_fo_ratio": "Per-step zo_added_norm/shared_fo_norm within the same Hybrid run. This is not a signal-to-noise ratio or a comparison against the exact early-loop gradient.",
+    "sgd_update_norm": "lr * grad_norm; SGD without momentum, weight decay, or clipping.",
+    "p95": "Linear interpolation at (n-1)*0.95 in sorted observations."
+  },
+  "runs": {
+    "full": {
+      "grad_norm": {
+        "count": 1306,
+        "min": 5.181453704833984,
+        "median": 7.3110692501068115,
+        "p95": 10.617919206619263,
+        "max": 14.211997985839844,
+        "mean": 7.680304232271671,
+        "first": 9.943994522094727,
+        "last": 6.395275115966797
+      },
+      "shared_fo_norm": {
+        "count": 1306,
+        "min": 4.428548730957345,
+        "median": 6.23053522809783,
+        "p95": 8.978414037637329,
+        "max": 12.032296021656295,
+        "mean": 6.53084277564837,
+        "first": 8.529478878714054,
+        "last": 5.359942648300361
+      },
+      "zo_coefficient": {
+        "count": 1306,
+        "min": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "first": 0.0,
+        "last": 0.0
+      },
+      "sgd_update_norm": {
+        "count": 1306,
+        "min": 5.0475730986320416e-08,
+        "median": 3.612817640086282e-05,
+        "p95": 9.787388705981464e-05,
+        "max": 0.00013223741752666664,
+        "mean": 4.105510030498705e-05
+      }
+    },
+    "truncated": {
+      "grad_norm": {
+        "count": 1306,
+        "min": 4.374977111816406,
+        "median": 6.260650873184204,
+        "p95": 8.141758680343628,
+        "max": 10.774392127990723,
+        "mean": 6.417523540362465,
+        "first": 7.4875874519348145,
+        "last": 5.633793830871582
+      },
+      "shared_fo_norm": {
+        "count": 1306,
+        "min": 3.4160918995589,
+        "median": 4.8602996680886,
+        "p95": 6.6479899780481535,
+        "max": 8.832559466186048,
+        "mean": 5.028990251524704,
+        "first": 6.198461700044426,
+        "last": 4.187419880735623
+      },
+      "zo_coefficient": {
+        "count": 1306,
+        "min": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "first": 0.0,
+        "last": 0.0
+      },
+      "sgd_update_norm": {
+        "count": 1306,
+        "min": 4.44656182389233e-08,
+        "median": 3.033887047229457e-05,
+        "p95": 7.450029225262865e-05,
+        "max": 9.818934195984418e-05,
+        "mean": 3.3329038484576906e-05
+      }
+    },
+    "mezo": {
+      "grad_norm": {
+        "count": 1306,
+        "min": 174.14305610419675,
+        "median": 162472.5192099354,
+        "p95": 456321.1744466752,
+        "max": 952166.0817321641,
+        "mean": 191228.543011742,
+        "first": 161814.7997369005,
+        "last": 108435.53156672728
+      },
+      "zo_coefficient": {
+        "count": 1306,
+        "min": -24.81151636235711,
+        "median": 0.36695082631902853,
+        "p95": 13.095891113108024,
+        "max": 32.77183809081497,
+        "mean": 0.21034701039305,
+        "first": -5.569289258975575,
+        "last": -3.7320469299592545
+      },
+      "sgd_update_norm": {
+        "count": 1306,
+        "min": 0.0003656956299470494,
+        "median": 0.6173573995388322,
+        "p95": 3.3361388635474194,
+        "max": 9.228571021050493,
+        "mean": 1.0131699751243428
+      }
+    },
+    "hybrid": {
+      "grad_norm": {
+        "count": 1306,
+        "min": 195.44786071777344,
+        "median": 35700.76953125,
+        "p95": 109778.29296875,
+        "max": 189298.546875,
+        "mean": 43874.046865851735,
+        "first": 7803.23486328125,
+        "last": 58491.06640625
+      },
+      "shared_fo_norm": {
+        "count": 1306,
+        "min": 3.4520853488045753,
+        "median": 4.731026382651503,
+        "p95": 6.502102614402266,
+        "max": 8.765761438857409,
+        "mean": 4.897249259233751,
+        "first": 6.198462058138543,
+        "last": 4.144411819917333
+      },
+      "zo_raw_norm": {
+        "count": 1306,
+        "min": 195.2703168622989,
+        "median": 35700.76897179132,
+        "p95": 109778.2900069301,
+        "max": 189298.53949901252,
+        "mean": 43874.04490158155,
+        "first": 7803.23081191088,
+        "last": 58491.0693638121
+      },
+      "zo_added_norm": {
+        "count": 1306,
+        "min": 195.2703168622989,
+        "median": 35700.76897179132,
+        "p95": 109778.2900069301,
+        "max": 189298.53949901252,
+        "mean": 43874.04490158155,
+        "first": 7803.23081191088,
+        "last": 58491.0693638121
+      },
+      "zo_coefficient": {
+        "count": 1306,
+        "min": -9.838807133967471,
+        "median": -0.0669613445829706,
+        "p95": 4.875648745637401,
+        "max": 9.966329116197649,
+        "mean": -0.001304278665980381,
+        "first": -0.4108512936787697,
+        "last": -3.0797310711074823
+      },
+      "zo_scale": {
+        "count": 1306,
+        "min": 1.0,
+        "median": 1.0,
+        "p95": 1.0,
+        "max": 1.0,
+        "mean": 1.0,
+        "first": 1.0,
+        "last": 1.0
+      },
+      "sgd_update_norm": {
+        "count": 1306,
+        "min": 7.655175550019732e-05,
+        "median": 0.1496065719187796,
+        "p95": 0.7742136005327546,
+        "max": 1.8885032616416735,
+        "mean": 0.23257398333874515
+      },
+      "zo_to_shared_fo_ratio": {
+        "count": 1306,
+        "min": 28.422828391160035,
+        "median": 7352.116904249306,
+        "p95": 22275.917989811267,
+        "max": 39667.15355087998,
+        "mean": 8985.11971638494
+      }
+    }
+  }
+}
