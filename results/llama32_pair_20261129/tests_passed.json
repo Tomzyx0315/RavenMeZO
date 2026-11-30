@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "unit_tests": 6,
+  "fsdp_gradient_and_resume": "passed",
+  "code_sha256": {
+    "llama_pair/download.py": "d318d2a9adf0ce975884bed8432afd168ddd6ab6774e363a6249c8cf8f77530e",
+    "llama_pair/__init__.py": "c72468de22c68c5df41617980edb743f0d82dd37b3c022b79aaf963a2c9fc969",
+    "llama_pair/queue.py": "09461f7ce25c11206ff2145a3a8fdcb74548bd355f494cc8eae521f2237e184e",
+    "llama_pair/acceptance.py": "6932f956177b9e7ae22a914d007738ff9bda8ad6977edf210ccf2fbd19cf63b7",
+    "llama_pair/model.py": "3c66a87ed75f13f895e05a68d3217fc7811c924d381cde73971524cc7a9931ed",
+    "llama_pair/train.py": "6eb3d49e93053647cf7436fd97a32207dadf9234c684df70e1252fe420d914d6",
+    "llama_pair/evaluate.py": "03833312c23eac7bbf167c173d27c3ae12ec9e57de619654e7bf63304458c013",
+    "llama_pair/data.py": "eef124ef62088c35f61b25623208a02cd6bf9e4226afb74fb80e15c2d9449143",
+    "llama_pair/run_job.py": "9bdeb1f4f086558acaba8eee9e29f5bd9cfd90c61d8207740be8d9cfea0e2eca",
+    "llama_pair/tests/test_pair.py": "1c5da1c21dcc58184c028fc3c6866b05ff24b02f8c322d014a9c59b2af012b0e"
+  }
+}

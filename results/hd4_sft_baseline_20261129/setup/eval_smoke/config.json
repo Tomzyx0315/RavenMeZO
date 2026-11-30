@@ -1,0 +1,18 @@
+{
+  "checkpoint": null,
+  "model_dir": "/data_fs/zhangyuxuan/RavenMeZO/models/raven-tinyllama-rec4",
+  "data_dir": "/data_fs/zhangyuxuan/RavenMeZO/data/gsm8k",
+  "output": "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_sft_baseline_20261129/setup/eval_smoke",
+  "label": "smoke",
+  "split": "dev",
+  "short_budget": 256,
+  "max_new_tokens": 1024,
+  "state_seed": 98412,
+  "limit": 1,
+  "revision": "80ae03166c4a3783ae74c8c17226974790a1dd19",
+  "model_id": "smcleish/Recurrent-TinyLlama-3T-train-recurrence-4",
+  "loops": 4,
+  "data_sha256": "2a0bd30b333a50ba2fc1da5c58d2a15bbdea7dd234e40d3c4085dfec93dc074f",
+  "scoring": "next_question_v1",
+  "initial_state_policy": "one_long_trajectory_shared_across_budgets"
+}

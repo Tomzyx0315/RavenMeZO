@@ -1,0 +1,23 @@
+[
+  {
+    "label": "adamw_1e-5",
+    "gpu": 5,
+    "session": "raven-sft-adamw_1e-5",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh train adamw_1e-5 5 1e-5",
+    "started": 1795920485.2189872
+  },
+  {
+    "label": "adamw_3e-5",
+    "gpu": 6,
+    "session": "raven-sft-adamw_3e-5",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh train adamw_3e-5 6 3e-5",
+    "started": 1795920485.3432472
+  },
+  {
+    "label": "adamw_1e-4",
+    "gpu": 7,
+    "session": "raven-sft-adamw_1e-4",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh train adamw_1e-4 7 1e-4",
+    "started": 1795920485.4647171
+  }
+]

@@ -1,0 +1,303 @@
+{
+  "captured_at": "2026-11-29T23:50:54.351015+08:00",
+  "runs": {
+    "dense_full": {
+      "initial": {
+        "generated": 512,
+        "short_correct": 192,
+        "long_correct": 196,
+        "short_accuracy": 0.375,
+        "long_accuracy": 0.3828125,
+        "continued_beyond_short": 123,
+        "hit_long_limit": 70,
+        "short_wrong_long_correct": 6,
+        "short_correct_long_wrong": 2,
+        "stop_reasons": {
+          "eos": 136,
+          "next_question": 306,
+          "max_new_tokens": 70,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "dense",
+        "checkpoint": null,
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_000436": {
+        "generated": 512,
+        "short_correct": 225,
+        "long_correct": 226,
+        "short_accuracy": 0.439453125,
+        "long_accuracy": 0.44140625,
+        "continued_beyond_short": 36,
+        "hit_long_limit": 28,
+        "short_wrong_long_correct": 1,
+        "short_correct_long_wrong": 0,
+        "stop_reasons": {
+          "eos": 484,
+          "next_question": 0,
+          "max_new_tokens": 28,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "dense",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_full/train/step_000436",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_000872": {
+        "generated": 512,
+        "short_correct": 240,
+        "long_correct": 240,
+        "short_accuracy": 0.46875,
+        "long_accuracy": 0.46875,
+        "continued_beyond_short": 7,
+        "hit_long_limit": 4,
+        "short_wrong_long_correct": 0,
+        "short_correct_long_wrong": 0,
+        "stop_reasons": {
+          "eos": 508,
+          "next_question": 0,
+          "max_new_tokens": 4,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "dense",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_full/train/step_000872",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_001306": {
+        "generated": 512,
+        "short_correct": 235,
+        "long_correct": 234,
+        "short_accuracy": 0.458984375,
+        "long_accuracy": 0.45703125,
+        "continued_beyond_short": 9,
+        "hit_long_limit": 1,
+        "short_wrong_long_correct": 0,
+        "short_correct_long_wrong": 1,
+        "stop_reasons": {
+          "eos": 511,
+          "next_question": 0,
+          "max_new_tokens": 1,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "dense",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_full/train/step_001306",
+        "short_budget": 256,
+        "long_budget": 1024
+      }
+    },
+    "dense_mezo": {
+      "step_000436": {
+        "generated": 512,
+        "short_correct": 121,
+        "long_correct": 134,
+        "short_accuracy": 0.236328125,
+        "long_accuracy": 0.26171875,
+        "continued_beyond_short": 256,
+        "hit_long_limit": 206,
+        "short_wrong_long_correct": 19,
+        "short_correct_long_wrong": 6,
+        "stop_reasons": {
+          "eos": 94,
+          "next_question": 212,
+          "max_new_tokens": 206,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "dense",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_mezo/train/step_000436",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_000872": {
+        "generated": 512,
+        "short_correct": 142,
+        "long_correct": 147,
+        "short_accuracy": 0.27734375,
+        "long_accuracy": 0.287109375,
+        "continued_beyond_short": 186,
+        "hit_long_limit": 150,
+        "short_wrong_long_correct": 11,
+        "short_correct_long_wrong": 6,
+        "stop_reasons": {
+          "eos": 164,
+          "next_question": 198,
+          "max_new_tokens": 150,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "dense",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_mezo/train/step_000872",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_001306": {
+        "generated": 512,
+        "short_correct": 144,
+        "long_correct": 150,
+        "short_accuracy": 0.28125,
+        "long_accuracy": 0.29296875,
+        "continued_beyond_short": 153,
+        "hit_long_limit": 131,
+        "short_wrong_long_correct": 7,
+        "short_correct_long_wrong": 1,
+        "stop_reasons": {
+          "eos": 153,
+          "next_question": 228,
+          "max_new_tokens": 131,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "dense",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_mezo/train/step_001306",
+        "short_budget": 256,
+        "long_budget": 1024
+      }
+    },
+    "recurrent_full": {
+      "initial": {
+        "generated": 512,
+        "short_correct": 203,
+        "long_correct": 218,
+        "short_accuracy": 0.396484375,
+        "long_accuracy": 0.42578125,
+        "continued_beyond_short": 135,
+        "hit_long_limit": 62,
+        "short_wrong_long_correct": 17,
+        "short_correct_long_wrong": 2,
+        "stop_reasons": {
+          "eos": 241,
+          "next_question": 209,
+          "max_new_tokens": 62,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "recurrent",
+        "checkpoint": null,
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_000436": {
+        "generated": 512,
+        "short_correct": 251,
+        "long_correct": 252,
+        "short_accuracy": 0.490234375,
+        "long_accuracy": 0.4921875,
+        "continued_beyond_short": 41,
+        "hit_long_limit": 27,
+        "short_wrong_long_correct": 1,
+        "short_correct_long_wrong": 0,
+        "stop_reasons": {
+          "eos": 485,
+          "next_question": 0,
+          "max_new_tokens": 27,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "recurrent",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_full/train/step_000436",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_000872": {
+        "generated": 512,
+        "short_correct": 252,
+        "long_correct": 253,
+        "short_accuracy": 0.4921875,
+        "long_accuracy": 0.494140625,
+        "continued_beyond_short": 10,
+        "hit_long_limit": 2,
+        "short_wrong_long_correct": 1,
+        "short_correct_long_wrong": 0,
+        "stop_reasons": {
+          "eos": 510,
+          "next_question": 0,
+          "max_new_tokens": 2,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "recurrent",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_full/train/step_000872",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_001306": {
+        "generated": 512,
+        "short_correct": 263,
+        "long_correct": 262,
+        "short_accuracy": 0.513671875,
+        "long_accuracy": 0.51171875,
+        "continued_beyond_short": 2,
+        "hit_long_limit": 0,
+        "short_wrong_long_correct": 0,
+        "short_correct_long_wrong": 1,
+        "stop_reasons": {
+          "eos": 512,
+          "next_question": 0,
+          "max_new_tokens": 0,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "recurrent",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_full/train/step_001306",
+        "short_budget": 256,
+        "long_budget": 1024
+      }
+    },
+    "recurrent_mezo": {
+      "step_000436": {
+        "generated": 512,
+        "short_correct": 166,
+        "long_correct": 171,
+        "short_accuracy": 0.32421875,
+        "long_accuracy": 0.333984375,
+        "continued_beyond_short": 246,
+        "hit_long_limit": 242,
+        "short_wrong_long_correct": 5,
+        "short_correct_long_wrong": 0,
+        "stop_reasons": {
+          "eos": 11,
+          "next_question": 259,
+          "max_new_tokens": 242,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "recurrent",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_mezo/train/step_000436",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_000872": {
+        "generated": 512,
+        "short_correct": 146,
+        "long_correct": 147,
+        "short_accuracy": 0.28515625,
+        "long_accuracy": 0.287109375,
+        "continued_beyond_short": 236,
+        "hit_long_limit": 234,
+        "short_wrong_long_correct": 4,
+        "short_correct_long_wrong": 3,
+        "stop_reasons": {
+          "eos": 6,
+          "next_question": 272,
+          "max_new_tokens": 234,
+          "context_limit": 0
+        },
+        "complete": true,
+        "family": "recurrent",
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_mezo/train/step_000872",
+        "short_budget": 256,
+        "long_budget": 1024
+      },
+      "step_001306": {
+        "complete": false,
+        "generated": 423
+      }
+    }
+  }
+}

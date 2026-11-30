@@ -1,8 +1,13 @@
 # RavenMeZO
 
-Raven-TinyLlama，固定 4 loops，在 GSM8K 上比较四种微调方法。
+在 GSM8K 上研究循环模型的 FO / ZO 微调。当前已完成 Llama-3.2 普通版与固定 4 loops 循环版的学习率/优化器配对扫描，以及循环次数与 GGN 有效秩的诊断。
 
-首轮正式结果及逐步梯度记录见 [2026-11-25 实验结果](results/hd1_20261125/formal/README.md)。
+- **新 session 入口：[交接说明](docs/continuation.md)。** 包含当前结论、服务器文件位置和待研究问题。
+- 最新训练结果：[24 组配对配置的最终结果](results/llama_pair_sweep_20261129/README.md)。
+- 最新几何结果：[精确 JVP 测量与样本敏感性](results/hd4_loop_geometry_exact_20261129/README.md)。
+- Llama 配对的模型与使用方式：[llama_pair/README.md](llama_pair/README.md)。
+
+以下保留原始 Raven-TinyLlama 四组实验的架构、梯度路径与起始配置。其 [2026-11-25 逐步训练记录](results/hd1_20261125/formal/README.md) 的早期生成评分后来修正；当前应参考 [评分修正](results/hd4_20261129/README.md) 和 [512 条 dev 的 SFT 基线](results/hd4_sft_baseline_20261129/README.md)。
 
 模型：`smcleish/Recurrent-TinyLlama-3T-train-recurrence-4`，固定 revision
 `80ae03166c4a3783ae74c8c17226974790a1dd19`。复用发布 checkpoint 的模型代码和权重布局。
@@ -28,7 +33,7 @@ Raven-TinyLlama，固定 4 loops，在 GSM8K 上比较四种微调方法。
 
 MeZO 和 Hybrid 均为 **每个全局 optimizer batch 一个方向**，所有 rank/microbatch
 共享同一方向。正负探测使用相同数据和 `s_0`，优化器每个全局 batch 只更新一次。
-方向通过 seed 重建；纯 MeZO 不建立 `.grad` 或 Adam 状态。
+方向通过 seed 重建；此处默认 SGD 的纯 MeZO 不建立 `.grad` 或 Adam 状态。Llama 配对中的 MeZO-AdamW / momentum 另有持久优化器状态。
 
 Hybrid 在未扰动模型上算出 `v = dL/ds_3`，用
 
@@ -69,9 +74,7 @@ prepare 会记录数据 revision、tokenizer revision、划分种子和样本数
 | 生成长度 | 最多 256 个新 token |
 | 保存 | 每 200 步及退出时；默认只保留最近 2 个 checkpoint |
 
-这些起始配置已在 hd-1 完成四组训练和显存实测，尚未进行 Raven/GSM8K 学习率扫描。
-初轮统一 SGD 用于比较梯度估计；`--optimizer adamw` 可用于额外的 FO 强基线，
-但不能把它当成同优化器的四组对照。正式结论需分别调学习率并复核种子。
+这些是最初四组统一 SGD 的历史设置。随后已完成 TinyLlama 的 full-FO AdamW 学习率扫描，以及独立 Llama-3.2 配对模型的 FO / MeZO 学习率和优化器扫描；TinyLlama 四组尚未分别完整调参。当前评估采用全部 512 dev、最长 1,024 新 tokens 和 `next_question_v1` 评分，见上方结果链接。
 
 超长训练样本整条丢弃并记录，避免训练时裁掉最终答案。Dev/test 的问题全部保留用于生成；
 它们的 CE 视图可能截断，会在 manifest 中记录。测试结果要同时报告生成长度及答案提取规则。
@@ -157,3 +160,7 @@ ZO 训练中执行。
 [docs/validation.md](docs/validation.md)。
 
 hd-1 的环境复用、存储目录、tmux 队列和 GPU 空闲判定见 [docs/hd1.md](docs/hd1.md)。
+
+## Llama-3.2 配对实验
+
+普通 16 层 Llama 与固定 4 loops 的循环 Llama，各运行 full FO / MeZO。独立实现、固定模型版本、数据与评估协议及后台队列说明见 [llama_pair/README.md](llama_pair/README.md)。

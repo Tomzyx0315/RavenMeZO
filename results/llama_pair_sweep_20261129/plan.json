@@ -1,0 +1,269 @@
+{
+  "created_at": "2026-11-29T23:42:54.646560+08:00",
+  "base_storage": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129",
+  "study_storage": "/data_fs/zhangyuxuan/RavenMeZO/studies/llama_pair_sweep_20261129",
+  "jobs": [
+    {
+      "id": "recurrent_mezo_sgd_lr1e-6",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.0,
+      "lr": 1e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_sgd_lr1e-6",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.0,
+      "lr": 1e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "recurrent_mezo_momentum_lr1e-7",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.9,
+      "lr": 1e-07,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_momentum_lr1e-7",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.9,
+      "lr": 1e-07,
+      "gpu_count": 1
+    },
+    {
+      "id": "recurrent_mezo_adamw_lr1e-6",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 1e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_adamw_lr1e-6",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 1e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "recurrent_full_adamw_lr3e-6",
+      "family": "recurrent",
+      "mode": "full",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 3e-06,
+      "gpu_count": 2
+    },
+    {
+      "id": "dense_full_adamw_lr3e-6",
+      "family": "dense",
+      "mode": "full",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 3e-06,
+      "gpu_count": 2
+    },
+    {
+      "id": "recurrent_mezo_sgd_lr3e-6",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.0,
+      "lr": 3e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_sgd_lr3e-6",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.0,
+      "lr": 3e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "recurrent_mezo_momentum_lr3e-7",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.9,
+      "lr": 3e-07,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_momentum_lr3e-7",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.9,
+      "lr": 3e-07,
+      "gpu_count": 1
+    },
+    {
+      "id": "recurrent_mezo_adamw_lr3e-6",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 3e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_adamw_lr3e-6",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 3e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "recurrent_full_adamw_lr3e-5",
+      "family": "recurrent",
+      "mode": "full",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 3e-05,
+      "gpu_count": 2
+    },
+    {
+      "id": "dense_full_adamw_lr3e-5",
+      "family": "dense",
+      "mode": "full",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 3e-05,
+      "gpu_count": 2
+    },
+    {
+      "id": "recurrent_mezo_momentum_lr1e-6",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.9,
+      "lr": 1e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_momentum_lr1e-6",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.9,
+      "lr": 1e-06,
+      "gpu_count": 1
+    },
+    {
+      "id": "recurrent_mezo_adamw_lr1e-5",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 1e-05,
+      "gpu_count": 1
+    },
+    {
+      "id": "dense_mezo_adamw_lr1e-5",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 1e-05,
+      "gpu_count": 1
+    }
+  ],
+  "data_sha256": "764417514eef7c4e661c6c991bddd03447d892ee9f0d7b463181b2c8b3f170b1",
+  "code_hashes": {
+    "train.py": "a60ae6a6e77ffd4bc1ff56c8f9f3c0e8448277a50b42196fd1ed04cf41ccccf6",
+    "zo_optimizer.py": "3bc55926d8c182f4444a50febbd4163fb01596f0b858a5f475b0e79c6871084e",
+    "sweep.py": "3e4a007fb60b9af44b26a4b9e72c35023576710e7dd12c195be2637396d3a666",
+    "evaluate.py": "03833312c23eac7bbf167c173d27c3ae12ec9e57de619654e7bf63304458c013",
+    "model.py": "3c66a87ed75f13f895e05a68d3217fc7811c924d381cde73971524cc7a9931ed"
+  },
+  "shared": {
+    "epochs": 3,
+    "batch_size": 16,
+    "epsilon": 0.001,
+    "warmup_fraction": 0.03,
+    "seed": 42,
+    "state_seed": 23817,
+    "zo_seed": 12345,
+    "eval_every": 436,
+    "save_every": 436,
+    "total_steps": 1306,
+    "checkpoints": [
+      436,
+      872,
+      1306
+    ],
+    "eval_split": "dev",
+    "eval_examples": 512,
+    "eval_state_seed": 98412,
+    "max_new_tokens": 1024,
+    "short_budget": 256
+  },
+  "reused": [
+    {
+      "id": "recurrent_full",
+      "path": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_full",
+      "family": "recurrent",
+      "mode": "full",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 1e-05
+    },
+    {
+      "id": "recurrent_mezo",
+      "path": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_mezo",
+      "family": "recurrent",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.0,
+      "lr": 1e-05
+    },
+    {
+      "id": "dense_full",
+      "path": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_full",
+      "family": "dense",
+      "mode": "full",
+      "optimizer": "adamw",
+      "momentum": 0.0,
+      "lr": 1e-05
+    },
+    {
+      "id": "dense_mezo",
+      "path": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_mezo",
+      "family": "dense",
+      "mode": "mezo",
+      "optimizer": "sgd",
+      "momentum": 0.0,
+      "lr": 1e-05
+    }
+  ],
+  "dependencies": [
+    "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_full/evaluations/step_001306/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/recurrent_mezo/evaluations/step_001306/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_full/evaluations/step_001306/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/runs/dense_mezo/evaluations/step_001306/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_01/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_02/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_04/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_08/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_16/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_04_leave21/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_08_leave21/summary.json",
+    "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_exact_20261129/loops_16_leave21/summary.json"
+  ]
+}

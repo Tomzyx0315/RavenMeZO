@@ -1,0 +1,146 @@
+{
+  "recurrent": {
+    "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+    "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+    "parameters": 1385228288,
+    "files": [
+      {
+        "rfilename": "README.md",
+        "blobId": "b1305ad869b305be637575ac6965c5fefd134f57",
+        "size": 2437
+      },
+      {
+        "rfilename": "config.json",
+        "blobId": "fbd6e4228f86667110251123379684a39d94582f",
+        "size": 1733
+      },
+      {
+        "rfilename": "generation_config.json",
+        "blobId": "b7ca32a3f34af7e9ce0cc2b32dec41850e967d92",
+        "size": 144
+      },
+      {
+        "rfilename": "model-00001-of-00002.safetensors",
+        "blobId": "794eb7a7d8f89096635dd400a1c4f624765d86c9",
+        "size": 4490249800,
+        "lfs": {
+          "sha256": "73cf6186000914aef8cdbca8fb9330d9d377f4c40deb7defe1e640f2b8f091cb",
+          "size": 4490249800,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "model-00002-of-00002.safetensors",
+        "blobId": "c144bab69256fe658f2058fbe1e796a2bb8c6eb0",
+        "size": 1050673280,
+        "lfs": {
+          "sha256": "5bcdf8b1254e057c6522cd9baddb97c2b700d7df0033bd2302013353e977196d",
+          "size": 1050673280,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "model.safetensors.index.json",
+        "blobId": "9270afdcf4fb5351d984e5d46205e206ba7bff2a",
+        "size": 7156
+      },
+      {
+        "rfilename": "raven_config_minimal.py",
+        "blobId": "3d02eb20e5e248bd3edfe2454bde0e4d448aaffe",
+        "size": 3913
+      },
+      {
+        "rfilename": "raven_modeling_minimal.py",
+        "blobId": "50dcaceeb86e5d5dd400d85b57d988f75ada31c3",
+        "size": 73802
+      },
+      {
+        "rfilename": "special_tokens_map.json",
+        "blobId": "cfabacc2620186cd3dd4b1dde9a37e057208636e",
+        "size": 301
+      },
+      {
+        "rfilename": "tokenizer.json",
+        "blobId": "1c1d8d5c9024994f1d3b00f9662b8dd89ca13cf2",
+        "size": 17209920,
+        "lfs": {
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+          "size": 17209920,
+          "pointerSize": 133
+        }
+      },
+      {
+        "rfilename": "tokenizer_config.json",
+        "blobId": "5346f10a1884fed79cfa9e4a40ce7173418b5732",
+        "size": 50530
+      }
+    ]
+  },
+  "dense": {
+    "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+    "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+    "parameters": 1498482688,
+    "files": [
+      {
+        "rfilename": "README.md",
+        "blobId": "a43cb98205b5aeee9da2ba4fb2e33f582f532047",
+        "size": 1538
+      },
+      {
+        "rfilename": "config.json",
+        "blobId": "ca86316a8c89e17c633e33b09d3333a417ae4032",
+        "size": 838
+      },
+      {
+        "rfilename": "generation_config.json",
+        "blobId": "75067d506c23a9b1501edbddb946a29576ce3be7",
+        "size": 180
+      },
+      {
+        "rfilename": "model-00001-of-00002.safetensors",
+        "blobId": "132fb46ba86c081836930b8d3744d7eb5ac94807",
+        "size": 4943274328,
+        "lfs": {
+          "sha256": "5988e67646062b7f304cc41867168fc158c8928648c8483e0b869ec25c0c17c9",
+          "size": 4943274328,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "model-00002-of-00002.safetensors",
+        "blobId": "043a41a6a33e992142ef9c9976c1fbc95951aeb3",
+        "size": 1050673280,
+        "lfs": {
+          "sha256": "0c1b9f46921d01e43203e36428a1705db33e98f35727fb2a7cb0f7879c7fe329",
+          "size": 1050673280,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "model.safetensors.index.json",
+        "blobId": "b9dd16709166c2e407c63b1c17440396881ca8d1",
+        "size": 12097
+      },
+      {
+        "rfilename": "special_tokens_map.json",
+        "blobId": "cfabacc2620186cd3dd4b1dde9a37e057208636e",
+        "size": 301
+      },
+      {
+        "rfilename": "tokenizer.json",
+        "blobId": "1c1d8d5c9024994f1d3b00f9662b8dd89ca13cf2",
+        "size": 17209920,
+        "lfs": {
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+          "size": 17209920,
+          "pointerSize": 133
+        }
+      },
+      {
+        "rfilename": "tokenizer_config.json",
+        "blobId": "5346f10a1884fed79cfa9e4a40ce7173418b5732",
+        "size": 50530
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "loss": 2.024457905855013,
+  "parameters": 1385228288,
+  "gradient_norm": 29.559356238452377,
+  "ggn_trace": 55460.4436159431,
+  "ggn_trace_standard_error": 2450.2413635558037,
+  "effective_rank_estimate": 17.42928162071554,
+  "ggn_power": {
+    "lambda_max_estimate": 3182.026937359581,
+    "converged": false,
+    "relative_residual": 0.196272022506682,
+    "iterations": 3,
+    "scale_checks": [
+      {
+        "scale": 0.0005,
+        "plus": 2.030090561129104,
+        "minus": 2.019493951670639,
+        "derivative": 10.596609458465078,
+        "ggn_quadratic": 3253.1416902883375,
+        "hessian_quadratic": 2674.8043588682435
+      },
+      {
+        "scale": 0.001,
+        "plus": 2.0359335501844837,
+        "minus": 2.0156074053467874,
+        "derivative": 10.163072418848174,
+        "ggn_quadratic": 3034.665337338582,
+        "hessian_quadratic": 2625.143821244791
+      },
+      {
+        "scale": 0.002,
+        "plus": 2.0473284183788443,
+        "minus": 2.011219058384833,
+        "derivative": 9.027339998502804,
+        "ggn_quadratic": 2465.7474309722957,
+        "hessian_quadratic": 2407.916263412746
+      }
+    ]
+  },
+  "gradient_curvature": [
+    {
+      "scale": 0.0001,
+      "plus": 2.1165345035608336,
+      "minus": 1.9440492675276921,
+      "derivative": 862.4261801657074,
+      "ggn_quadratic": 994610.2449681299,
+      "hessian_quadratic": 1166795.9378499403,
+      "gradient_hessian_rayleigh": 1335.3803012283136,
+      "gradient_ggn_rayleigh": 1138.3163803070452
+    },
+    {
+      "scale": 0.0003,
+      "plus": 2.3202071644036946,
+      "minus": 1.8176729598243662,
+      "derivative": 837.5570076322141,
+      "ggn_quadratic": 781056.6431043231,
+      "hessian_quadratic": 988492.3613114933,
+      "gradient_hessian_rayleigh": 1131.3145550047275,
+      "gradient_ggn_rayleigh": 893.90751331118
+    }
+  ],
+  "signed_hessian_trace_fd": 30152.965413199337,
+  "hessian_Q_proxy": 24.580058568681853,
+  "fd_directional_relative_rmse": 0.0027319737823192705,
+  "zo_updates": [
+    {
+      "direction": 0,
+      "coefficient": -39.7688110450336,
+      "exact_directional_derivative": -49.83609830611187,
+      "estimated_grad_norm": 1480131.2042517846,
+      "relative_gradient_error": 50073.1880379213,
+      "linear_change": -0.019819223767574824,
+      "actual_change": -0.015691182829535855,
+      "symmetric_cost": 0.003383354001249117,
+      "lr": 1e-05,
+      "probe_epsilon": 0.001
+    }
+  ],
+  "weights_restored_exactly": true,
+  "restored_loss": 2.024457905855013,
+  "peak_allocated_gib": 12.137260913848877,
+  "interpretation": "Finite-difference GGN proxy, not a certified neighborhood Hessian upper bound; inspect power convergence and scale checks"
+}

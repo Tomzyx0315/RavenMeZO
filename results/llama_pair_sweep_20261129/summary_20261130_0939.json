@@ -1,0 +1,2578 @@
+{
+  "captured_at": "2026-11-30T09:39:03.750020+08:00",
+  "scope": "Raven/Llama GSM8K and loop-geometry experiments",
+  "new_runs_planned": 20,
+  "training_completed": 18,
+  "pipelines_completed": 11,
+  "evaluating": 7,
+  "waiting": 2,
+  "best_completed_checkpoints": {
+    "recurrent/full_fo": {
+      "checkpoint": "step_001306",
+      "epoch": 3,
+      "correct": 280,
+      "accuracy": 0.546875,
+      "run": "recurrent_full_adamw_lr3e-6",
+      "lr": 3e-06
+    },
+    "recurrent/mezo_sgd": {
+      "checkpoint": "step_000872",
+      "epoch": 2,
+      "correct": 233,
+      "accuracy": 0.455078125,
+      "run": "recurrent_mezo_sgd_lr1e-6",
+      "lr": 1e-06
+    },
+    "dense/full_fo": {
+      "checkpoint": "step_001306",
+      "epoch": 3,
+      "correct": 249,
+      "accuracy": 0.486328125,
+      "run": "dense_full_adamw_lr3e-6",
+      "lr": 3e-06
+    },
+    "dense/mezo_sgd": {
+      "checkpoint": "step_001306",
+      "epoch": 3,
+      "correct": 195,
+      "accuracy": 0.380859375,
+      "run": "dense_mezo_sgd_lr3e-6",
+      "lr": 3e-06
+    },
+    "recurrent/mezo_momentum": {
+      "checkpoint": "step_000872",
+      "epoch": 2,
+      "correct": 230,
+      "accuracy": 0.44921875,
+      "run": "recurrent_mezo_momentum_lr1e-7",
+      "lr": 1e-07
+    },
+    "dense/mezo_momentum": {
+      "checkpoint": "step_001306",
+      "epoch": 3,
+      "correct": 194,
+      "accuracy": 0.37890625,
+      "run": "dense_mezo_momentum_lr3e-7",
+      "lr": 3e-07
+    },
+    "recurrent/mezo_adamw": {
+      "checkpoint": "step_000436",
+      "epoch": 1,
+      "correct": 222,
+      "accuracy": 0.43359375,
+      "run": "recurrent_mezo_adamw_lr3e-6",
+      "lr": 3e-06
+    },
+    "dense/mezo_adamw": {
+      "checkpoint": "step_001306",
+      "epoch": 3,
+      "correct": 200,
+      "accuracy": 0.390625,
+      "run": "dense_mezo_adamw_lr3e-6",
+      "lr": 3e-06
+    }
+  },
+  "runs": [
+    {
+      "id": "recurrent_full",
+      "family": "recurrent",
+      "method": "full_fo",
+      "lr": 1e-05,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 252,
+          "accuracy": 0.4921875
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 253,
+          "accuracy": 0.494140625
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 262,
+          "accuracy": 0.51171875
+        }
+      ],
+      "reused": true,
+      "phase": "baseline_completed"
+    },
+    {
+      "id": "recurrent_mezo",
+      "family": "recurrent",
+      "method": "mezo_sgd",
+      "lr": 1e-05,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 171,
+          "accuracy": 0.333984375
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 147,
+          "accuracy": 0.287109375
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 149,
+          "accuracy": 0.291015625
+        }
+      ],
+      "reused": true,
+      "phase": "baseline_completed"
+    },
+    {
+      "id": "dense_full",
+      "family": "dense",
+      "method": "full_fo",
+      "lr": 1e-05,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 226,
+          "accuracy": 0.44140625
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 240,
+          "accuracy": 0.46875
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 234,
+          "accuracy": 0.45703125
+        }
+      ],
+      "reused": true,
+      "phase": "baseline_completed"
+    },
+    {
+      "id": "dense_mezo",
+      "family": "dense",
+      "method": "mezo_sgd",
+      "lr": 1e-05,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 134,
+          "accuracy": 0.26171875
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 147,
+          "accuracy": 0.287109375
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 150,
+          "accuracy": 0.29296875
+        }
+      ],
+      "reused": true,
+      "phase": "baseline_completed"
+    },
+    {
+      "id": "recurrent_mezo_sgd_lr1e-6",
+      "family": "recurrent",
+      "method": "mezo_sgd",
+      "lr": 1e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 229,
+          "accuracy": 0.447265625
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 233,
+          "accuracy": 0.455078125
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 228,
+          "accuracy": 0.4453125
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 309669.17988315807,
+      "grad_norm_max": 1621904.6616165403,
+      "peak_allocated_gib": 7.125414848327637,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.4078928459307027
+        },
+        {
+          "step": 872,
+          "loss": 1.3821570608563172
+        },
+        {
+          "step": 1306,
+          "loss": 1.3729015142330898
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_sgd_lr1e-6",
+      "family": "dense",
+      "method": "mezo_sgd",
+      "lr": 1e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 193,
+          "accuracy": 0.376953125
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 188,
+          "accuracy": 0.3671875
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 186,
+          "accuracy": 0.36328125
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 296245.5290705984,
+      "grad_norm_max": 1892318.835863128,
+      "peak_allocated_gib": 7.547320365905762,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.436895814043542
+        },
+        {
+          "step": 872,
+          "loss": 1.414086322377351
+        },
+        {
+          "step": 1306,
+          "loss": 1.4056657949492268
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_momentum_lr1e-7",
+      "family": "recurrent",
+      "method": "mezo_momentum",
+      "lr": 1e-07,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 226,
+          "accuracy": 0.44140625
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 230,
+          "accuracy": 0.44921875
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 225,
+          "accuracy": 0.439453125
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 308443.5848309507,
+      "grad_norm_max": 1624124.0944135017,
+      "peak_allocated_gib": 12.285792350769043,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.4080216963508392
+        },
+        {
+          "step": 872,
+          "loss": 1.3822783972010115
+        },
+        {
+          "step": 1306,
+          "loss": 1.3732446560415228
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_momentum_lr1e-7",
+      "family": "dense",
+      "method": "mezo_momentum",
+      "lr": 1e-07,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 190,
+          "accuracy": 0.37109375
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 189,
+          "accuracy": 0.369140625
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 190,
+          "accuracy": 0.37109375
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 296726.6814355757,
+      "grad_norm_max": 1890635.5404253015,
+      "peak_allocated_gib": 13.129603385925293,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.43706248425025
+        },
+        {
+          "step": 872,
+          "loss": 1.414013463849549
+        },
+        {
+          "step": 1306,
+          "loss": 1.405760265729476
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_adamw_lr1e-6",
+      "family": "recurrent",
+      "method": "mezo_adamw",
+      "lr": 1e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 218,
+          "accuracy": 0.42578125
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 218,
+          "accuracy": 0.42578125
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 218,
+          "accuracy": 0.42578125
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 313452.12962772406,
+      "grad_norm_max": 1627435.2242102367,
+      "peak_allocated_gib": 17.44616985321045,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.443176551972073
+        },
+        {
+          "step": 872,
+          "loss": 1.4409551854577511
+        },
+        {
+          "step": 1306,
+          "loss": 1.440201921239832
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_adamw_lr1e-6",
+      "family": "dense",
+      "method": "mezo_adamw",
+      "lr": 1e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 193,
+          "accuracy": 0.376953125
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 196,
+          "accuracy": 0.3828125
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 197,
+          "accuracy": 0.384765625
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 298719.49065481103,
+      "grad_norm_max": 1889037.531956308,
+      "peak_allocated_gib": 18.727502822875977,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.473774551228918
+        },
+        {
+          "step": 872,
+          "loss": 1.4718111954976578
+        },
+        {
+          "step": 1306,
+          "loss": 1.4710923178314956
+        }
+      ]
+    },
+    {
+      "id": "recurrent_full_adamw_lr3e-6",
+      "family": "recurrent",
+      "method": "full_fo",
+      "lr": 3e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 253,
+          "accuracy": 0.494140625
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 274,
+          "accuracy": 0.53515625
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 280,
+          "accuracy": 0.546875
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 3.9980297088623047,
+      "grad_norm_max": 12.403647422790527,
+      "peak_allocated_gib": 17.173189640045166,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 0.5537767375628027
+        },
+        {
+          "step": 872,
+          "loss": 0.5423926837030821
+        },
+        {
+          "step": 1306,
+          "loss": 0.5530686184582869
+        }
+      ]
+    },
+    {
+      "id": "dense_full_adamw_lr3e-6",
+      "family": "dense",
+      "method": "full_fo",
+      "lr": 3e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 218,
+          "accuracy": 0.42578125
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 233,
+          "accuracy": 0.455078125
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 249,
+          "accuracy": 0.486328125
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 3.62935471534729,
+      "grad_norm_max": 12.105342864990234,
+      "peak_allocated_gib": 15.62370491027832,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 0.5643240585202735
+        },
+        {
+          "step": 872,
+          "loss": 0.5565572469793919
+        },
+        {
+          "step": 1306,
+          "loss": 0.573650858530531
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_sgd_lr3e-6",
+      "family": "recurrent",
+      "method": "mezo_sgd",
+      "lr": 3e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 203,
+          "accuracy": 0.396484375
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 206,
+          "accuracy": 0.40234375
+        }
+      ],
+      "reused": false,
+      "phase": "evaluating",
+      "completed_steps": 1306,
+      "grad_norm_median": 293423.4779743239,
+      "grad_norm_max": 1649464.9376401252,
+      "peak_allocated_gib": 7.125414848327637,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.331431124948882
+        },
+        {
+          "step": 872,
+          "loss": 1.2517081149345484
+        },
+        {
+          "step": 1306,
+          "loss": 1.2271664687782364
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_sgd_lr3e-6",
+      "family": "dense",
+      "method": "mezo_sgd",
+      "lr": 3e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 170,
+          "accuracy": 0.33203125
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 187,
+          "accuracy": 0.365234375
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 195,
+          "accuracy": 0.380859375
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 286365.6075582667,
+      "grad_norm_max": 1898048.6008878455,
+      "peak_allocated_gib": 7.547320365905762,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.367309240870963
+        },
+        {
+          "step": 872,
+          "loss": 1.3141778263212016
+        },
+        {
+          "step": 1306,
+          "loss": 1.2959758004569073
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_momentum_lr3e-7",
+      "family": "recurrent",
+      "method": "mezo_momentum",
+      "lr": 3e-07,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 210,
+          "accuracy": 0.41015625
+        }
+      ],
+      "reused": false,
+      "phase": "evaluating",
+      "completed_steps": 1306,
+      "grad_norm_median": 293004.37238890585,
+      "grad_norm_max": 1640077.1295380322,
+      "peak_allocated_gib": 12.285792350769043,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.3325142825944194
+        },
+        {
+          "step": 872,
+          "loss": 1.2525584376639758
+        },
+        {
+          "step": 1306,
+          "loss": 1.228555215389319
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_momentum_lr3e-7",
+      "family": "dense",
+      "method": "mezo_momentum",
+      "lr": 3e-07,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 172,
+          "accuracy": 0.3359375
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 190,
+          "accuracy": 0.37109375
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 194,
+          "accuracy": 0.37890625
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 284202.58987759566,
+      "grad_norm_max": 1892917.1107134486,
+      "peak_allocated_gib": 13.129603385925293,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.3674942851555423
+        },
+        {
+          "step": 872,
+          "loss": 1.3141964901883043
+        },
+        {
+          "step": 1306,
+          "loss": 1.296324170476338
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_adamw_lr3e-6",
+      "family": "recurrent",
+      "method": "mezo_adamw",
+      "lr": 3e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 222,
+          "accuracy": 0.43359375
+        }
+      ],
+      "reused": false,
+      "phase": "evaluating",
+      "completed_steps": 1306,
+      "grad_norm_median": 311549.4399308711,
+      "grad_norm_max": 1626469.2277500834,
+      "peak_allocated_gib": 17.44616985321045,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.436821633675227
+        },
+        {
+          "step": 872,
+          "loss": 1.43022794083799
+        },
+        {
+          "step": 1306,
+          "loss": 1.427987656972839
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_adamw_lr3e-6",
+      "family": "dense",
+      "method": "mezo_adamw",
+      "lr": 3e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 198,
+          "accuracy": 0.38671875
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 197,
+          "accuracy": 0.384765625
+        },
+        {
+          "checkpoint": "step_001306",
+          "epoch": 3,
+          "correct": 200,
+          "accuracy": 0.390625
+        }
+      ],
+      "reused": false,
+      "phase": "completed",
+      "completed_steps": 1306,
+      "grad_norm_median": 294094.2094086077,
+      "grad_norm_max": 1889091.0521189496,
+      "peak_allocated_gib": 18.727502822875977,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.4673058530071164
+        },
+        {
+          "step": 872,
+          "loss": 1.4614463844422274
+        },
+        {
+          "step": 1306,
+          "loss": 1.45930277791716
+        }
+      ]
+    },
+    {
+      "id": "recurrent_full_adamw_lr3e-5",
+      "family": "recurrent",
+      "method": "full_fo",
+      "lr": 3e-05,
+      "evaluations": [],
+      "reused": false,
+      "phase": "queued"
+    },
+    {
+      "id": "dense_full_adamw_lr3e-5",
+      "family": "dense",
+      "method": "full_fo",
+      "lr": 3e-05,
+      "evaluations": [],
+      "reused": false,
+      "phase": "queued"
+    },
+    {
+      "id": "recurrent_mezo_momentum_lr1e-6",
+      "family": "recurrent",
+      "method": "mezo_momentum",
+      "lr": 1e-06,
+      "evaluations": [],
+      "reused": false,
+      "phase": "evaluating",
+      "completed_steps": 1306,
+      "grad_norm_median": 221168.6632969485,
+      "grad_norm_max": 1738832.8008585544,
+      "peak_allocated_gib": 12.285792350769043,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.16077090918521
+        },
+        {
+          "step": 872,
+          "loss": 1.081137337236906
+        },
+        {
+          "step": 1306,
+          "loss": 1.0585151431248163
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_momentum_lr1e-6",
+      "family": "dense",
+      "method": "mezo_momentum",
+      "lr": 1e-06,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 129,
+          "accuracy": 0.251953125
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 146,
+          "accuracy": 0.28515625
+        }
+      ],
+      "reused": false,
+      "phase": "evaluating",
+      "completed_steps": 1306,
+      "grad_norm_median": 228889.53649054462,
+      "grad_norm_max": 1889944.7274873236,
+      "peak_allocated_gib": 13.129603385925293,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.2497108284711487
+        },
+        {
+          "step": 872,
+          "loss": 1.1788716212999828
+        },
+        {
+          "step": 1306,
+          "loss": 1.151974483361284
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_adamw_lr1e-5",
+      "family": "recurrent",
+      "method": "mezo_adamw",
+      "lr": 1e-05,
+      "evaluations": [],
+      "reused": false,
+      "phase": "evaluating",
+      "completed_steps": 1306,
+      "grad_norm_median": 306872.11055276974,
+      "grad_norm_max": 1623297.4653799245,
+      "peak_allocated_gib": 17.44616985321045,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4463831005244494
+        },
+        {
+          "step": 436,
+          "loss": 1.4150830991859622
+        },
+        {
+          "step": 872,
+          "loss": 1.3936580636786837
+        },
+        {
+          "step": 1306,
+          "loss": 1.3862800484644355
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_adamw_lr1e-5",
+      "family": "dense",
+      "method": "mezo_adamw",
+      "lr": 1e-05,
+      "evaluations": [
+        {
+          "checkpoint": "step_000436",
+          "epoch": 1,
+          "correct": 193,
+          "accuracy": 0.376953125
+        },
+        {
+          "checkpoint": "step_000872",
+          "epoch": 2,
+          "correct": 188,
+          "accuracy": 0.3671875
+        }
+      ],
+      "reused": false,
+      "phase": "evaluating",
+      "completed_steps": 1306,
+      "grad_norm_median": 294164.1046923108,
+      "grad_norm_max": 1889214.6664300754,
+      "peak_allocated_gib": 18.727502822875977,
+      "finite_training": true,
+      "validation_ce": [
+        {
+          "step": 0,
+          "loss": 1.4770287698552669
+        },
+        {
+          "step": 436,
+          "loss": 1.4450469757235487
+        },
+        {
+          "step": 872,
+          "loss": 1.425809190178292
+        },
+        {
+          "step": 1306,
+          "loss": 1.4187820077190272
+        }
+      ]
+    }
+  ],
+  "geometry": {
+    "loops_01": {
+      "all": {
+        "loss": 1.556054371649015,
+        "gradient_norm": 11.754924055389376,
+        "trace": {
+          "estimate": 44679.72459439514,
+          "standard_error": 211.2892245595205,
+          "normal_approx_95_interval": [
+            44265.59771425848,
+            45093.8514745318
+          ],
+          "probes": 64,
+          "known_component": 727.624991382138,
+          "residual_estimate": 43952.099603013005
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 727.6224125888747,
+            "converged": true,
+            "relative_residual": 0.003230679424617856,
+            "iterations": 7,
+            "seed": 81723,
+            "max_adjoint_error": 2.4479809611601883e-06
+          },
+          {
+            "lambda_max_estimate": 727.6249050570518,
+            "converged": true,
+            "relative_residual": 0.002606048439008939,
+            "iterations": 10,
+            "seed": 186452,
+            "max_adjoint_error": 1.9130276162166545e-06
+          }
+        ],
+        "power_start_relative_spread": 3.4254849714671013e-06,
+        "lambda_max_estimate": 727.6249050570518,
+        "effective_rank_estimate": 61.40488634166787,
+        "rank_trace_mc_interval": [
+          60.83573748865522,
+          61.974035194680525
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 1.611804463443681e-05,
+        "trace_forward_reverse_relative_rmse": 3.8551949058649835e-05,
+        "top_direction_example_contributions": [
+          18.040686696669823,
+          15.036464705141864,
+          32.43163392615577,
+          21.608744280177206,
+          19.052354918778175,
+          29.097027850778357,
+          22.382171071857346,
+          12.32547603843677,
+          24.91040621009125,
+          22.856923960729656,
+          15.679078070233775,
+          17.317107521060016,
+          118.72522219838528,
+          21.585489678404056,
+          13.72832296047706,
+          27.226318120103134,
+          15.485478181410292,
+          11.02941250288174,
+          20.464452237843037,
+          29.031257863436817,
+          12.569506280889716,
+          13.684955095520001,
+          11.429969254540017,
+          11.856181866872793,
+          23.822370532106575,
+          21.941793006218017,
+          19.20611698211317,
+          12.488289650467244,
+          17.08193350107535,
+          26.82773666193562,
+          26.38919348994355,
+          22.312970665909013
+        ],
+        "trace_example_estimates": [
+          1184.1211098304996,
+          887.8232668726542,
+          1179.6342501574854,
+          1047.9388764704277,
+          2588.795429860137,
+          1565.001987683667,
+          1092.5504011986081,
+          742.3228362508642,
+          1682.9716512005816,
+          1428.3212138831786,
+          1091.5477202282525,
+          1157.7820171706053,
+          2969.188240833986,
+          986.8018675481585,
+          1172.1968491918726,
+          2151.571669284218,
+          886.6390541361542,
+          984.4418692643601,
+          2047.0561673692166,
+          1924.3796847075062,
+          1006.2819581807315,
+          1746.6459123728687,
+          1106.1220089115168,
+          1904.6673464109913,
+          2078.6028958481807,
+          694.0778273848414,
+          791.3852313269016,
+          1928.2405233001098,
+          802.1542224602821,
+          1969.8161283245388,
+          917.9792473686616,
+          962.6651293630905
+        ],
+        "gradient_ggn_rayleigh": 219.8311101567404,
+        "ggn_Q_proxy": 205.24568511953714,
+        "restored_loss": 1.556054371649015,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 11.551977634429932,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      },
+      "loop": {
+        "loss": 1.556054371649015,
+        "gradient_norm": 7.559067521681066,
+        "trace": {
+          "estimate": 16912.16961083695,
+          "standard_error": 85.20253338565276,
+          "normal_approx_95_interval": [
+            16745.17264540107,
+            17079.16657627283
+          ],
+          "probes": 64,
+          "known_component": 189.00608211186017,
+          "residual_estimate": 16723.16352872509
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 189.00340121941068,
+            "converged": true,
+            "relative_residual": 0.004369150668949844,
+            "iterations": 13,
+            "seed": 81723,
+            "max_adjoint_error": 2.3552429750817764e-06
+          },
+          {
+            "lambda_max_estimate": 189.00626004433866,
+            "converged": true,
+            "relative_residual": 0.004050707738745793,
+            "iterations": 13,
+            "seed": 186452,
+            "max_adjoint_error": 2.0126986465744584e-06
+          }
+        ],
+        "power_start_relative_spread": 1.5125556832418452e-05,
+        "lambda_max_estimate": 189.00626004433866,
+        "effective_rank_estimate": 89.47941516259596,
+        "rank_trace_mc_interval": [
+          88.59586259985701,
+          90.3629677253349
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 3.1297143276615414e-05,
+        "trace_forward_reverse_relative_rmse": 3.422566042044741e-05,
+        "top_direction_example_contributions": [
+          3.9646969891874653,
+          5.457722529689776,
+          10.600548068574229,
+          3.3136221895386098,
+          5.778205421398004,
+          5.939947477167931,
+          4.250814035097712,
+          3.5069279692163415,
+          5.61346020374106,
+          4.674603096353852,
+          5.466474002767288,
+          4.28857553418874,
+          17.866664333837335,
+          9.138419528573174,
+          4.335839165567858,
+          12.141201041687877,
+          3.2549888896694124,
+          2.431897146077817,
+          5.947660811088958,
+          7.1780185701876595,
+          2.4328052005586396,
+          3.1517286572957968,
+          2.921269246773632,
+          3.1264583918423035,
+          13.784983528194465,
+          5.474157041571092,
+          6.360787891879792,
+          3.8360416352345905,
+          3.9475137407531595,
+          6.073106856810801,
+          7.31562550183563,
+          5.431319360515271
+        ],
+        "trace_example_estimates": [
+          431.57242870675725,
+          326.0081149851837,
+          409.8644638348153,
+          406.2704713136436,
+          1058.4268465638638,
+          560.6836562710895,
+          390.4067318879161,
+          293.82702406649446,
+          644.5839354707958,
+          545.161102210966,
+          411.3386727596282,
+          434.51525360244506,
+          1071.4926645704218,
+          385.30047703443836,
+          437.68253878176506,
+          837.6473714814174,
+          339.4592875532639,
+          378.8730832142373,
+          813.3289699971441,
+          697.3437244954241,
+          386.89028931243246,
+          737.455563727794,
+          410.0844392150171,
+          724.724377373116,
+          761.5656014633321,
+          257.8182516433856,
+          290.8692892167643,
+          773.4393250558433,
+          311.93338300762576,
+          755.0742917157686,
+          303.1999974120198,
+          325.327982892141
+        ],
+        "gradient_ggn_rayleigh": 81.04725624997889,
+        "ggn_Q_proxy": 210.67047687183558,
+        "restored_loss": 1.556054371649015,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 11.551977634429932,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    },
+    "loops_02": {
+      "all": {
+        "loss": 1.4996783737586359,
+        "gradient_norm": 11.604291758114073,
+        "trace": {
+          "estimate": 43022.62090503139,
+          "standard_error": 227.53979216455295,
+          "normal_approx_95_interval": [
+            42576.64291238887,
+            43468.59889767392
+          ],
+          "probes": 64,
+          "known_component": 736.4829484051334,
+          "residual_estimate": 42286.137956626255
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 736.4832695331955,
+            "converged": true,
+            "relative_residual": 0.004032295654343509,
+            "iterations": 12,
+            "seed": 81723,
+            "max_adjoint_error": 2.2217800113548607e-06
+          },
+          {
+            "lambda_max_estimate": 736.4649102389824,
+            "converged": true,
+            "relative_residual": 0.004786178144274841,
+            "iterations": 15,
+            "seed": 186452,
+            "max_adjoint_error": 2.0782681413462095e-06
+          }
+        ],
+        "power_start_relative_spread": 2.4928324882100937e-05,
+        "lambda_max_estimate": 736.4832695331955,
+        "effective_rank_estimate": 58.41629088506026,
+        "rank_trace_mc_interval": [
+          57.81074013992902,
+          59.02184163019151
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 1.4307164077138077e-05,
+        "trace_forward_reverse_relative_rmse": 3.607872175340819e-05,
+        "top_direction_example_contributions": [
+          25.52059419389571,
+          17.645708933690027,
+          48.006397656751766,
+          22.19404542999979,
+          13.606591573779772,
+          26.849868336548234,
+          27.892396613666026,
+          12.188157611826412,
+          18.7152602194455,
+          27.735367572316026,
+          15.404264579408572,
+          15.4784697937977,
+          90.66707510671861,
+          19.863267699131534,
+          15.480818788850732,
+          29.01413070226858,
+          15.439460947234695,
+          9.153500053519505,
+          18.807918984569767,
+          36.04502749655228,
+          12.733874651953894,
+          17.342363042396908,
+          12.213780393581263,
+          10.216994945426967,
+          25.141602582308288,
+          28.59980872452185,
+          17.472257997623004,
+          12.398522321428619,
+          16.094141537806827,
+          32.58542064197124,
+          26.357185287102034,
+          19.61871013146144
+        ],
+        "trace_example_estimates": [
+          1202.2281226019024,
+          833.6083124145008,
+          1050.9639918872192,
+          962.2320009912866,
+          2477.874657629437,
+          1483.87532621307,
+          1241.6090224472389,
+          744.6993709775435,
+          1549.1375454251504,
+          1491.3392138404258,
+          905.2692471194006,
+          1114.6927541442778,
+          2526.1056959422544,
+          913.0560518857009,
+          1160.0119877104453,
+          2030.3766389829173,
+          850.5802005909256,
+          996.6366079380658,
+          1863.6025552472513,
+          2043.0590397113965,
+          954.6656622847615,
+          1604.5417863753776,
+          1108.375371460645,
+          2447.822309436551,
+          1955.5702012606648,
+          633.1803549765567,
+          738.5717408400398,
+          1900.1095510268574,
+          845.4810108268903,
+          1697.3841381102009,
+          771.2327497471963,
+          924.7276849852335
+        ],
+        "gradient_ggn_rayleigh": 195.60994863296796,
+        "ggn_Q_proxy": 221.9408629555787,
+        "restored_loss": 1.4996783737586359,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.174683094024658,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      },
+      "loop": {
+        "loss": 1.4996783737586359,
+        "gradient_norm": 8.753729656246291,
+        "trace": {
+          "estimate": 21349.719919310635,
+          "standard_error": 121.34371758082325,
+          "normal_approx_95_interval": [
+            21111.886232852223,
+            21587.553605769048
+          ],
+          "probes": 64,
+          "known_component": 306.72451164520305,
+          "residual_estimate": 21042.995407665432
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 306.720072653663,
+            "converged": true,
+            "relative_residual": 0.004726256205600469,
+            "iterations": 18,
+            "seed": 81723,
+            "max_adjoint_error": 2.4394407549040354e-06
+          },
+          {
+            "lambda_max_estimate": 306.72469639431984,
+            "converged": true,
+            "relative_residual": 0.0040908344225191,
+            "iterations": 18,
+            "seed": 186452,
+            "max_adjoint_error": 2.3220330565133054e-06
+          }
+        ],
+        "power_start_relative_spread": 1.5074562665410709e-05,
+        "lambda_max_estimate": 306.72469639431984,
+        "effective_rank_estimate": 69.60548064856118,
+        "rank_trace_mc_interval": [
+          68.83008274531359,
+          70.38087855180879
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 4.2228006296519475e-05,
+        "trace_forward_reverse_relative_rmse": 3.528911664593732e-05,
+        "top_direction_example_contributions": [
+          10.609939821635171,
+          8.067586846436768,
+          17.034529204718115,
+          7.517467888190356,
+          7.55637682870253,
+          11.139379795584304,
+          10.338079606190716,
+          5.301484490317159,
+          9.109163578357618,
+          10.756550939720913,
+          7.503784826293702,
+          8.325944434401288,
+          25.01220892655001,
+          7.953768377651037,
+          8.939693515510339,
+          13.758874566720776,
+          5.649167144790816,
+          3.561944069020493,
+          9.956577484318712,
+          16.535755187232215,
+          5.295837930617052,
+          7.000486039848483,
+          6.518904288758045,
+          5.843649487345541,
+          16.11267494392825,
+          11.386223286681942,
+          7.269581375628464,
+          7.385819020680711,
+          6.6549950505227855,
+          12.568935054586113,
+          6.908446639646944,
+          9.150680878784918
+        ],
+        "trace_example_estimates": [
+          562.1934097247052,
+          400.41090089699884,
+          493.56824150850287,
+          467.1710641498929,
+          1327.446045876304,
+          714.1468614946441,
+          605.3388571549335,
+          375.4884841821146,
+          787.3766035251642,
+          745.8682945155201,
+          438.0817714756594,
+          557.6833734661673,
+          1187.3831063357975,
+          473.3283497257063,
+          585.1509267542244,
+          1024.9313915344462,
+          432.00806948800357,
+          497.0153941180136,
+          959.7860180123893,
+          982.3389488383916,
+          468.20254070015596,
+          796.2417162832165,
+          550.0452671251473,
+          1269.4616066093974,
+          961.7517073264545,
+          305.3705550494778,
+          365.64893529152914,
+          965.6080656954664,
+          419.18550531664596,
+          826.6737796936413,
+          348.89500103655814,
+          455.91912640536657
+        ],
+        "gradient_ggn_rayleigh": 105.81688230374974,
+        "ggn_Q_proxy": 203.7609993273643,
+        "restored_loss": 1.4996783737586359,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.174683094024658,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    },
+    "loops_04": {
+      "all": {
+        "loss": 1.4740225330375691,
+        "gradient_norm": 12.231832323865808,
+        "trace": {
+          "estimate": 45357.66449597481,
+          "standard_error": 281.12109917812353,
+          "normal_approx_95_interval": [
+            44806.66714158568,
+            45908.66185036393
+          ],
+          "probes": 64,
+          "known_component": 1579.279793695777,
+          "residual_estimate": 43778.38470227903
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 1579.271260123855,
+            "converged": true,
+            "relative_residual": 0.0029616544089736433,
+            "iterations": 10,
+            "seed": 81723,
+            "max_adjoint_error": 2.675255203854999e-06
+          },
+          {
+            "lambda_max_estimate": 1579.281009093455,
+            "converged": true,
+            "relative_residual": 0.0025311920864526083,
+            "iterations": 7,
+            "seed": 186452,
+            "max_adjoint_error": 1.699551635445404e-06
+          }
+        ],
+        "power_start_relative_spread": 6.1730430137727965e-06,
+        "lambda_max_estimate": 1579.281009093455,
+        "effective_rank_estimate": 28.72045205052595,
+        "rank_trace_mc_interval": [
+          28.371560782147174,
+          29.06934331890472
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 1.3027304654458883e-05,
+        "trace_forward_reverse_relative_rmse": 3.260009275086845e-05,
+        "top_direction_example_contributions": [
+          24.138509783976595,
+          12.576636693271375,
+          37.28493480812649,
+          6.491356274037171,
+          12.302105836945982,
+          13.080895634079658,
+          94.93708340170389,
+          15.683410746527297,
+          27.75277801829508,
+          12.1119651848101,
+          9.802594956260048,
+          20.464698947158052,
+          7.371641213928565,
+          13.809061480532698,
+          19.55025058769724,
+          9.937072512836679,
+          16.381535882187467,
+          172.624905697526,
+          32.96318437429525,
+          25.51862140969478,
+          3.455587319204268,
+          786.468472497253,
+          16.246509136410943,
+          26.111443340029783,
+          9.401916548189606,
+          18.4336519042421,
+          16.04634709956067,
+          5.86276386121318,
+          69.35872124708752,
+          12.687969988456317,
+          14.084538642250934,
+          16.338709580523286
+        ],
+        "trace_example_estimates": [
+          1268.2121319024027,
+          900.961077567244,
+          1198.1352140993538,
+          945.5120560910658,
+          2543.2575012536527,
+          1641.0226439312048,
+          1434.0512147083307,
+          809.4418243881089,
+          1663.9330647911386,
+          1531.4753012413028,
+          903.7902782584058,
+          1157.2010908825803,
+          2336.9727864283636,
+          924.8133297536081,
+          1255.5743581188483,
+          2122.3685945886614,
+          924.5928240202073,
+          1237.17259203313,
+          2046.1009879912888,
+          2091.2615530983962,
+          1089.8019728136521,
+          2379.0062485013286,
+          1174.1294787029747,
+          2065.5831675625022,
+          1663.5612801828197,
+          638.5823722913407,
+          1003.932920910515,
+          2107.4499954730004,
+          958.1279972053225,
+          1636.0770376497644,
+          767.8061612720628,
+          937.7554382622252
+        ],
+        "gradient_ggn_rayleigh": 272.05735677852283,
+        "ggn_Q_proxy": 168.72096293613444,
+        "restored_loss": 1.4740225330375691,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.277327060699463,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      },
+      "loop": {
+        "loss": 1.4740225330375691,
+        "gradient_norm": 9.779164220767104,
+        "trace": {
+          "estimate": 25285.241380463485,
+          "standard_error": 175.51359104750307,
+          "normal_approx_95_interval": [
+            24941.23474201038,
+            25629.24801891659
+          ],
+          "probes": 64,
+          "known_component": 879.1032373603964,
+          "residual_estimate": 24406.13814310309
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 879.0927934738374,
+            "converged": true,
+            "relative_residual": 0.0035122769427275596,
+            "iterations": 10,
+            "seed": 81723,
+            "max_adjoint_error": 3.904097118089864e-06
+          },
+          {
+            "lambda_max_estimate": 879.1045834873033,
+            "converged": true,
+            "relative_residual": 0.0024890953031278793,
+            "iterations": 9,
+            "seed": 186452,
+            "max_adjoint_error": 2.7058964751240618e-06
+          }
+        ],
+        "power_start_relative_spread": 1.3411388914745898e-05,
+        "lambda_max_estimate": 879.1045834873033,
+        "effective_rank_estimate": 28.762495220033934,
+        "rank_trace_mc_interval": [
+          28.37118041527149,
+          29.153810024796382
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 3.345046643949734e-05,
+        "trace_forward_reverse_relative_rmse": 3.089363370495176e-05,
+        "top_direction_example_contributions": [
+          10.35751509636644,
+          7.093480611093813,
+          16.75893761379951,
+          3.3595028973227445,
+          7.316129864617845,
+          7.225407372178553,
+          45.95106020830773,
+          8.70008041979275,
+          13.375569073566618,
+          5.843026229046352,
+          6.950618490848714,
+          11.113560509902623,
+          4.14459525989519,
+          10.116453756937066,
+          13.57386423907304,
+          6.074221648382554,
+          9.229298951130469,
+          104.03553023370458,
+          21.61599438941,
+          12.297963448913398,
+          2.2194478214250273,
+          438.5679262781564,
+          9.762099365776871,
+          18.436062356809103,
+          4.7058951213561535,
+          10.164201340149233,
+          7.493917724471607,
+          4.267557849299288,
+          36.183068016985814,
+          7.808787745821558,
+          6.904551628418033,
+          7.456902216742914
+        ],
+        "trace_example_estimates": [
+          673.8553376507616,
+          491.8802881133552,
+          649.7282413525245,
+          526.9761621800824,
+          1507.24917418062,
+          885.5525051033759,
+          780.1841527876812,
+          447.7087603714346,
+          940.1708871437412,
+          825.6499870461705,
+          502.75145963303316,
+          629.0242338763069,
+          1309.9912778742366,
+          522.2723913374086,
+          700.8152162213291,
+          1227.5928244723273,
+          537.2023998359074,
+          691.8431881473828,
+          1158.7306288335262,
+          1147.9184241293078,
+          609.0500347419569,
+          1314.1432409719182,
+          646.4487493459636,
+          1156.7992066148772,
+          926.926635182101,
+          349.7155497535758,
+          581.7585235201997,
+          1201.7768036490597,
+          543.3996293643685,
+          899.197969436406,
+          401.59971575210324,
+          497.3277818404448
+        ],
+        "gradient_ggn_rayleigh": 180.05666768940162,
+        "ggn_Q_proxy": 142.42935318607925,
+        "restored_loss": 1.4740225330375691,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.277327060699463,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    },
+    "loops_04_leave21": {
+      "all": {
+        "loss": 1.4710644942307762,
+        "gradient_norm": 12.226742112679638,
+        "trace": {
+          "estimate": 44216.47240018316,
+          "standard_error": 277.67394360727803,
+          "normal_approx_95_interval": [
+            43672.23147071289,
+            44760.71332965342
+          ],
+          "probes": 64,
+          "known_component": 1061.1611442373774,
+          "residual_estimate": 43155.31125594578
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 1061.1604963388759,
+            "converged": true,
+            "relative_residual": 0.003902445216804538,
+            "iterations": 17,
+            "seed": 81723,
+            "max_adjoint_error": 2.6523649016802016e-06
+          },
+          {
+            "lambda_max_estimate": 1061.140441190564,
+            "converged": true,
+            "relative_residual": 0.00455981855358424,
+            "iterations": 10,
+            "seed": 186452,
+            "max_adjoint_error": 2.070496920785752e-06
+          }
+        ],
+        "power_start_relative_spread": 1.88992601789572e-05,
+        "lambda_max_estimate": 1061.1604963388759,
+        "effective_rank_estimate": 41.66803471551665,
+        "rank_trace_mc_interval": [
+          41.155161374162574,
+          42.18090805687072
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 9.420231199534064e-06,
+        "trace_forward_reverse_relative_rmse": 3.0168055310032992e-05,
+        "top_direction_example_contributions": [
+          40.213362862281926,
+          17.702629743544993,
+          58.58812171329581,
+          7.091974256141151,
+          18.035857715168074,
+          20.32309679197772,
+          123.38446957702544,
+          25.21865833669,
+          39.919458946030865,
+          20.894760763571195,
+          11.46070537930075,
+          30.640908198909344,
+          11.993315600098354,
+          15.379777239364746,
+          19.962350846811464,
+          17.016474997163897,
+          24.129846046549112,
+          187.1100352219262,
+          39.99351357836797,
+          42.9504932755817,
+          6.527050021280908,
+          25.17793852438692,
+          28.57007602427073,
+          14.727593973320241,
+          27.042988045965192,
+          27.794426567557505,
+          8.201713014115628,
+          79.44386236834474,
+          18.399377294896727,
+          22.80555019960489,
+          30.460674443038563
+        ],
+        "trace_example_estimates": [
+          1299.3268815821232,
+          926.8525461690688,
+          1228.6790533872877,
+          975.8742392278871,
+          2612.1601262045297,
+          1687.5027728513962,
+          1464.613652306409,
+          832.8573569856171,
+          1711.810799281293,
+          1575.000784882022,
+          929.4263417499317,
+          1190.5504870888055,
+          2397.3382007296964,
+          955.2169311046086,
+          1288.2918969186856,
+          2178.6069866624,
+          951.8135573675103,
+          1297.3599222087912,
+          2109.9444765686244,
+          2149.4957024404325,
+          1119.5354980112024,
+          1207.9294957091456,
+          2128.5240552356872,
+          1708.011676612938,
+          659.8387085841995,
+          1027.7819787028561,
+          2164.3283389999547,
+          1006.958343386098,
+          1678.6526139319442,
+          789.985254855115,
+          962.2037204368978
+        ],
+        "gradient_ggn_rayleigh": 239.15980164725548,
+        "ggn_Q_proxy": 186.8825433690544,
+        "restored_loss": 1.4710644942307762,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.277324199676514,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    },
+    "loops_08": {
+      "all": {
+        "loss": 1.4732406900765678,
+        "gradient_norm": 12.878436438057618,
+        "trace": {
+          "estimate": 68626.66849811938,
+          "standard_error": 375.39587103380376,
+          "normal_approx_95_interval": [
+            67890.89259089313,
+            69362.44440534564
+          ],
+          "probes": 64,
+          "known_component": 22524.105551954595,
+          "residual_estimate": 46102.56294616479
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 22524.274165011826,
+            "converged": true,
+            "relative_residual": 1.10131919172208e-05,
+            "iterations": 6,
+            "seed": 81723,
+            "max_adjoint_error": 9.94615933624191e-06
+          },
+          {
+            "lambda_max_estimate": 22524.262426962767,
+            "converged": true,
+            "relative_residual": 1.0696268327304156e-06,
+            "iterations": 6,
+            "seed": 186452,
+            "max_adjoint_error": 8.583521712713968e-06
+          }
+        ],
+        "power_start_relative_spread": 5.211288485130147e-07,
+        "lambda_max_estimate": 22524.274165011826,
+        "effective_rank_estimate": 3.0467871237653865,
+        "rank_trace_mc_interval": [
+          3.01412121400794,
+          3.079453033522833
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 1.2818615227913678e-05,
+        "trace_forward_reverse_relative_rmse": 3.1598961150455833e-05,
+        "top_direction_example_contributions": [
+          11.327133357755159,
+          5.619500206217169,
+          8.2296622222771,
+          5.124809730197201,
+          4.882013672106658,
+          6.419133859206167,
+          12.769149023921731,
+          5.126835432797499,
+          20.134361541974272,
+          3.9278774381751975,
+          2.406096424672843,
+          11.587342936508994,
+          3.152414181311388,
+          6.94709529765405,
+          29.982616820342585,
+          4.23621971716521,
+          4.5354379232800115,
+          471.7863974668467,
+          67.52566828282606,
+          11.818297108848041,
+          2.541638726349971,
+          21639.564896411717,
+          5.0334201881145795,
+          17.452851160677596,
+          2.829050974121841,
+          7.970922963166222,
+          4.336637865670318,
+          4.007586225102114,
+          125.72161535919211,
+          5.532275675357318,
+          5.25492974602271,
+          6.32038843409001
+        ],
+        "trace_example_estimates": [
+          1371.2198057308306,
+          941.428539354074,
+          1359.2098589439224,
+          958.0652753129547,
+          2751.2935537523435,
+          1555.7836683850023,
+          1309.1228681941677,
+          846.6107173132601,
+          1753.08903833111,
+          1520.671707245153,
+          904.3445892301716,
+          1202.269637611606,
+          2400.8415580797046,
+          956.3762385143563,
+          1322.1517508156612,
+          2354.5028720902114,
+          931.996786655099,
+          2127.378740079678,
+          2277.477906885645,
+          2123.767893561466,
+          1127.5262347960936,
+          23244.45254799962,
+          1184.7160774843967,
+          1988.5941744923405,
+          1649.4110028651658,
+          643.8756150076653,
+          942.45345560295,
+          2202.972725167973,
+          1215.6905119446637,
+          1627.2570054149407,
+          774.0678940301232,
+          1058.0482472270407
+        ],
+        "gradient_ggn_rayleigh": 2418.222020681229,
+        "ggn_Q_proxy": 30.37897757575907,
+        "restored_loss": 1.4732406900765678,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.357177257537842,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      },
+      "loop": {
+        "loss": 1.4732406900765678,
+        "gradient_norm": 10.410339929266751,
+        "trace": {
+          "estimate": 40228.903422471405,
+          "standard_error": 269.1570119937835,
+          "normal_approx_95_interval": [
+            39701.35567896359,
+            40756.45116597922
+          ],
+          "probes": 64,
+          "known_component": 13594.276682870614,
+          "residual_estimate": 26634.626739600793
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 13594.362271594222,
+            "converged": true,
+            "relative_residual": 2.1483703312441586e-06,
+            "iterations": 6,
+            "seed": 81723,
+            "max_adjoint_error": 7.269932933396568e-06
+          },
+          {
+            "lambda_max_estimate": 13594.361181360095,
+            "converged": true,
+            "relative_residual": 1.06600228983099e-06,
+            "iterations": 6,
+            "seed": 186452,
+            "max_adjoint_error": 6.275952938068689e-06
+          }
+        ],
+        "power_start_relative_spread": 8.019751905613818e-08,
+        "lambda_max_estimate": 13594.362271594222,
+        "effective_rank_estimate": 2.9592343221962505,
+        "rank_trace_mc_interval": [
+          2.920427960193515,
+          2.9980406841989855
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 3.8276971098203537e-05,
+        "trace_forward_reverse_relative_rmse": 3.017089593901204e-05,
+        "top_direction_example_contributions": [
+          6.549912365065959,
+          3.9183855774453904,
+          5.112950554678387,
+          2.838438439636854,
+          3.8274845479145196,
+          4.532599935855511,
+          7.685426714434631,
+          3.576875800947668,
+          12.92348942483342,
+          2.695820545997438,
+          2.065997060754566,
+          7.916366573508185,
+          2.2945828278543017,
+          6.066048187114496,
+          25.817766581673656,
+          3.4629756426647558,
+          3.635773455138539,
+          351.42812532016075,
+          49.26072149117465,
+          8.110794777366765,
+          1.980742845001278,
+          12951.73994686777,
+          4.132745451149852,
+          15.764033524740254,
+          1.9396072102572224,
+          5.661306519082049,
+          2.9768654091933473,
+          3.14667189874813,
+          81.61977160306445,
+          4.36111216143571,
+          3.311246533903894,
+          3.921182090179366
+        ],
+        "trace_example_estimates": [
+          757.4637197637192,
+          528.7604542269418,
+          777.8918931395546,
+          546.4982887753146,
+          1677.244195436726,
+          861.6088481577374,
+          742.1822507021374,
+          481.3160038749128,
+          1017.5905824158805,
+          847.3212652439046,
+          519.2795080335255,
+          672.7938589369469,
+          1380.3173275710512,
+          551.9981383429102,
+          768.7370050928927,
+          1444.9927160293912,
+          551.3490154390162,
+          1276.6641119590868,
+          1342.2773327646612,
+          1216.6147463830341,
+          654.7682789062546,
+          13915.244923632317,
+          672.5761658240358,
+          1147.4664932079675,
+          949.486830276327,
+          367.4848411991047,
+          560.404824905945,
+          1362.8492514407028,
+          732.6579434467088,
+          913.1146962423404,
+          417.45483492343095,
+          572.4930761769284
+        ],
+        "gradient_ggn_rayleigh": 1611.943021760141,
+        "ggn_Q_proxy": 26.956777553181723,
+        "restored_loss": 1.4732406900765678,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.357177257537842,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    },
+    "loops_08_leave21": {
+      "all": {
+        "loss": 1.4699576924471782,
+        "gradient_norm": 12.528422185038838,
+        "trace": {
+          "estimate": 47296.471195863385,
+          "standard_error": 316.09261767186143,
+          "normal_approx_95_interval": [
+            46676.92966522654,
+            47916.01272650023
+          ],
+          "probes": 64,
+          "known_component": 2421.084362868829,
+          "residual_estimate": 44875.386832994554
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 2421.0847724656505,
+            "converged": true,
+            "relative_residual": 0.0015195123387918789,
+            "iterations": 7,
+            "seed": 81723,
+            "max_adjoint_error": 2.463757452380075e-06
+          },
+          {
+            "lambda_max_estimate": 2421.0806939132626,
+            "converged": true,
+            "relative_residual": 0.0018155186413612407,
+            "iterations": 7,
+            "seed": 186452,
+            "max_adjoint_error": 2.3765734736945256e-06
+          }
+        ],
+        "power_start_relative_spread": 1.6845971005615852e-06,
+        "lambda_max_estimate": 2421.0847724656505,
+        "effective_rank_estimate": 19.535239630496832,
+        "rank_trace_mc_interval": [
+          19.279345438900272,
+          19.791133822093396
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 7.640798685161779e-06,
+        "trace_forward_reverse_relative_rmse": 2.9819558759857716e-05,
+        "top_direction_example_contributions": [
+          61.23479418193683,
+          18.77388033709442,
+          40.65687720232807,
+          7.9472048983972545,
+          11.56627728907043,
+          23.884243947494248,
+          64.52791539338206,
+          31.899227429763748,
+          72.53150118165813,
+          20.910974426234716,
+          6.629288646050967,
+          44.15620533998287,
+          8.225099077535933,
+          9.147644836098786,
+          26.693601250473016,
+          10.502288506645504,
+          13.483956815106698,
+          1207.9970893827137,
+          134.6646902860452,
+          46.42128171410094,
+          6.123664440138892,
+          17.0282520800231,
+          25.634895007303655,
+          8.657680164407862,
+          31.93830260132079,
+          26.032263483472587,
+          7.636015205679305,
+          355.51414063106114,
+          11.130346104921712,
+          24.65335497379274,
+          44.8815203399766
+        ],
+        "trace_example_estimates": [
+          1431.0793867419352,
+          974.6990928946755,
+          1411.776349416599,
+          990.3075585903479,
+          2834.869138874661,
+          1605.849559655278,
+          1365.9812025396736,
+          883.9657948006467,
+          1823.272518602778,
+          1571.6208567710726,
+          934.6404820226558,
+          1248.3122340138177,
+          2465.843788316324,
+          994.770054656494,
+          1364.4044407138379,
+          2426.6238736709993,
+          963.1948121285328,
+          2363.9396419044974,
+          2402.035320543739,
+          2205.2903851637484,
+          1161.6647479031176,
+          1229.768693630193,
+          2054.679276454429,
+          1697.6060888577674,
+          680.7177796889026,
+          980.5735946960841,
+          2265.9085367571824,
+          1372.6188716423887,
+          1673.62422553039,
+          807.9482813114861,
+          1108.8846073691338
+        ],
+        "gradient_ggn_rayleigh": 351.75876751970935,
+        "ggn_Q_proxy": 136.45712108146196,
+        "restored_loss": 1.4699576924471782,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.357174396514893,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    },
+    "loops_16": {
+      "all": {
+        "loss": 1.4744242282468736,
+        "gradient_norm": 13.7341176829144,
+        "trace": {
+          "estimate": 80405.53600295077,
+          "standard_error": 449.76835418387583,
+          "normal_approx_95_interval": [
+            79523.99002875037,
+            81287.08197715117
+          ],
+          "probes": 64,
+          "known_component": 33980.73773840038,
+          "residual_estimate": 46424.79826455039
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 33980.79119643003,
+            "converged": true,
+            "relative_residual": 6.792198260749687e-07,
+            "iterations": 6,
+            "seed": 81723,
+            "max_adjoint_error": 2.2871225655309407e-06
+          },
+          {
+            "lambda_max_estimate": 33980.79405348898,
+            "converged": true,
+            "relative_residual": 7.27682400773725e-07,
+            "iterations": 6,
+            "seed": 186452,
+            "max_adjoint_error": 1.6350263245993283e-06
+          }
+        ],
+        "power_start_relative_spread": 8.407863997544028e-08,
+        "lambda_max_estimate": 33980.79405348898,
+        "effective_rank_estimate": 2.366205329880899,
+        "rank_trace_mc_interval": [
+          2.3402628527035625,
+          2.392147807058235
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 1.4771331036908294e-05,
+        "trace_forward_reverse_relative_rmse": 3.1262741975545376e-05,
+        "top_direction_example_contributions": [
+          7.747858760879724,
+          5.006028168868883,
+          4.421268645103285,
+          4.88677419653137,
+          5.2456415697637375,
+          5.5081416286360305,
+          6.516921258039364,
+          4.5330277176705955,
+          23.673171080198646,
+          3.3694972868337114,
+          2.1096562630146813,
+          10.58596945613118,
+          3.2527563366514958,
+          5.74858015748526,
+          16.972929635895706,
+          4.84241020370559,
+          4.447506679563034,
+          1.8852743974982233,
+          91.56470107136349,
+          9.561607034095106,
+          2.9269272846092953,
+          33511.83601376718,
+          4.504032478765424,
+          12.284181390654778,
+          2.6088849547565416,
+          7.225690662000676,
+          3.0178227076187385,
+          6.507476697765153,
+          191.80061180239366,
+          6.331335312836463,
+          4.551781130360945,
+          5.264014259307088
+        ],
+        "trace_example_estimates": [
+          1368.4152108168037,
+          954.4018250386845,
+          1124.0391649424157,
+          959.1139811171192,
+          2803.9158812770734,
+          1550.9992457743203,
+          1290.362358212866,
+          859.374654965309,
+          1784.6825671192044,
+          1523.5067477952682,
+          904.4112460255383,
+          1206.5660811329128,
+          2411.2381538993936,
+          955.2999251601749,
+          1291.738917782161,
+          2386.059371444382,
+          945.4753340475987,
+          974.505931145857,
+          2404.6025076058354,
+          2110.1779688812717,
+          1128.1868462345292,
+          35122.5106703081,
+          1186.899593324846,
+          1981.1556301179717,
+          1637.3327645017866,
+          643.113898127773,
+          876.6863888626708,
+          2918.306415188043,
+          1604.0663626550033,
+          1635.2144548508043,
+          775.5789857315559,
+          1087.5969188634926
+        ],
+        "gradient_ggn_rayleigh": 7078.404844562677,
+        "ggn_Q_proxy": 13.359273419450544,
+        "restored_loss": 1.4744242282468736,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.5164475440979,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      },
+      "loop": {
+        "loss": 1.4744242282468736,
+        "gradient_norm": 11.098119855087656,
+        "trace": {
+          "estimate": 48068.94585995813,
+          "standard_error": 327.4779909704439,
+          "normal_approx_95_interval": [
+            47427.08899765606,
+            48710.802722260196
+          ],
+          "probes": 64,
+          "known_component": 20888.468074667497,
+          "residual_estimate": 27180.47778529063
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 20888.457294013686,
+            "converged": true,
+            "relative_residual": 3.7947541889439004e-07,
+            "iterations": 6,
+            "seed": 81723,
+            "max_adjoint_error": 8.847218034729617e-07
+          },
+          {
+            "lambda_max_estimate": 20888.437623258615,
+            "converged": true,
+            "relative_residual": 3.8950097027842075e-07,
+            "iterations": 6,
+            "seed": 186452,
+            "max_adjoint_error": 2.3397927069334303e-06
+          }
+        ],
+        "power_start_relative_spread": 9.417045401869773e-07,
+        "lambda_max_estimate": 20888.457294013686,
+        "effective_rank_estimate": 2.301220486672032,
+        "rank_trace_mc_interval": [
+          2.270492661573813,
+          2.3319483117702506
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 4.21217442691405e-05,
+        "trace_forward_reverse_relative_rmse": 2.9440157632310023e-05,
+        "top_direction_example_contributions": [
+          5.060530629478365,
+          3.5484403525175714,
+          2.976834393575537,
+          2.7149385100714096,
+          4.182717191715085,
+          4.063723100216149,
+          4.344859352551286,
+          3.283522843316765,
+          15.95633694159478,
+          2.443878871712313,
+          1.7953223576152992,
+          7.523100227507841,
+          2.3686938172918444,
+          4.902699346716247,
+          14.814751004402959,
+          3.9822197382920743,
+          3.5621988283284125,
+          1.4753519601163099,
+          67.27872362508127,
+          6.987996832131577,
+          2.2724545243014465,
+          20552.772477453338,
+          3.7488253673144736,
+          11.249705164558877,
+          1.8163085049863341,
+          5.281666477783342,
+          2.2481869978065396,
+          5.744024153861559,
+          128.54675292368705,
+          4.971556610739242,
+          2.990722116774166,
+          3.558203604509359
+        ],
+        "trace_example_estimates": [
+          761.1090196676302,
+          538.4974074210131,
+          634.0454120968074,
+          547.2318236406537,
+          1728.4132527520278,
+          860.2138791865635,
+          735.9423107101678,
+          491.04997549332967,
+          1043.8799928943265,
+          850.8439930058419,
+          519.8763281748168,
+          676.5527658566012,
+          1388.4183902432385,
+          553.6172536953253,
+          750.3496840054669,
+          1467.7565955257694,
+          561.7670307204091,
+          556.1000157423786,
+          1434.7399343601564,
+          1214.5511089810495,
+          657.1133127569743,
+          21519.85619253632,
+          674.6353865109647,
+          1143.603789397044,
+          944.9357370697313,
+          368.84550076145194,
+          513.8300275965773,
+          1996.4163794309347,
+          1007.623905845873,
+          918.8473802519553,
+          419.54394794778995,
+          588.7381256789391
+        ],
+        "gradient_ggn_rayleigh": 4511.033926372274,
+        "ggn_Q_proxy": 12.6558599745701,
+        "restored_loss": 1.4744242282468736,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.5164475440979,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    },
+    "loops_16_leave21": {
+      "all": {
+        "loss": 1.4706876387234737,
+        "gradient_norm": 12.423058003482213,
+        "trace": {
+          "estimate": 47281.31891308163,
+          "standard_error": 380.92843308187514,
+          "normal_approx_95_interval": [
+            46534.69918424116,
+            48027.938641922105
+          ],
+          "probes": 64,
+          "known_component": 1940.3860859032645,
+          "residual_estimate": 45340.93282717837
+        },
+        "power_starts": [
+          {
+            "lambda_max_estimate": 1940.3849712389447,
+            "converged": true,
+            "relative_residual": 0.003349893682180472,
+            "iterations": 16,
+            "seed": 81723,
+            "max_adjoint_error": 2.545480934607085e-06
+          },
+          {
+            "lambda_max_estimate": 1940.369400898545,
+            "converged": true,
+            "relative_residual": 0.00397678180800714,
+            "iterations": 8,
+            "seed": 186452,
+            "max_adjoint_error": 3.4365759467188536e-06
+          }
+        ],
+        "power_start_relative_spread": 8.024356316067183e-06,
+        "lambda_max_estimate": 1940.3849712389447,
+        "effective_rank_estimate": 24.366978519160707,
+        "rank_trace_mc_interval": [
+          23.982199343941804,
+          24.75175769437961
+        ],
+        "checks_passed": true,
+        "forward_reverse_relative_rmse": 7.629973522008373e-06,
+        "trace_forward_reverse_relative_rmse": 2.958249858120439e-05,
+        "top_direction_example_contributions": [
+          62.01034986480073,
+          24.464642713273832,
+          31.556469082665263,
+          8.600940861951148,
+          10.675520421027477,
+          25.919981640024865,
+          53.55673474375259,
+          41.17216727681387,
+          117.25080389414899,
+          22.278464078732203,
+          7.834290237787943,
+          58.94839521624345,
+          9.12123400153935,
+          9.199712132119735,
+          12.70514668500361,
+          13.303273191049527,
+          13.942860226041473,
+          11.53938482099263,
+          198.0826848434743,
+          38.22463226633687,
+          6.807252078205445,
+          19.53403302191338,
+          17.381341468102093,
+          8.586957408778694,
+          43.60197664757635,
+          23.776057935859658,
+          7.542351474079838,
+          936.4741624816163,
+          9.59615899079935,
+          31.90775576277404,
+          64.79044781637803
+        ],
+        "trace_example_estimates": [
+          1426.014820328546,
+          990.8323524180872,
+          1170.1814965289527,
+          992.0930355694078,
+          2891.901920004475,
+          1601.7792627369174,
+          1349.5114366737794,
+          903.2841173394354,
+          1874.213642745909,
+          1577.3259584945606,
+          935.944292666108,
+          1255.4051979570984,
+          2477.3706120189127,
+          996.4881507265388,
+          1336.0005716152405,
+          2460.56590263077,
+          978.2093045416041,
+          1006.06188589928,
+          2553.0567247766467,
+          2187.993979497117,
+          1164.9688140030976,
+          1232.553230835797,
+          2050.7949793895395,
+          1687.1455775256059,
+          686.2321664571831,
+          911.8171459377455,
+          3007.149095747875,
+          1930.8821709165768,
+          1683.475434070432,
+          812.9550133343715,
+          1149.11061969402
+        ],
+        "gradient_ggn_rayleigh": 306.2751902475628,
+        "ggn_Q_proxy": 156.37528216002104,
+        "restored_loss": 1.4706876387234737,
+        "weights_restored_exactly": true,
+        "peak_allocated_gib": 12.516444683074951,
+        "interpretation": "Pointwise GGN proxy. MC interval is conditional on sample and estimated top eigenvalue, not a population/theorem confidence bound."
+      }
+    }
+  }
+}

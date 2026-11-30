@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "family": "dense",
+      "status": "passed",
+      "steps": [
+        {
+          "loss": 3.4312937259674072,
+          "loss_kind": "unperturbed",
+          "grad_norm": 2.8564908504486084,
+          "target_tokens": 10
+        },
+        {
+          "loss": 3.424742639064789,
+          "loss_kind": "unperturbed",
+          "grad_norm": 2.8462836742401123,
+          "target_tokens": 10
+        },
+        {
+          "loss": 3.41822212934494,
+          "loss_kind": "unperturbed",
+          "grad_norm": 2.835564613342285,
+          "target_tokens": 10
+        }
+      ]
+    },
+    {
+      "family": "recurrent",
+      "status": "passed",
+      "steps": [
+        {
+          "loss": 3.5861737728118896,
+          "loss_kind": "unperturbed",
+          "grad_norm": 4.434317588806152,
+          "target_tokens": 10
+        },
+        {
+          "loss": 3.5655704140663147,
+          "loss_kind": "unperturbed",
+          "grad_norm": 4.521914005279541,
+          "target_tokens": 10
+        },
+        {
+          "loss": 3.5449249744415283,
+          "loss_kind": "unperturbed",
+          "grad_norm": 4.595775127410889,
+          "target_tokens": 10
+        }
+      ]
+    }
+  ]
+}

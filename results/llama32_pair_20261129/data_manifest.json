@@ -1,0 +1,31 @@
+{
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "tokenizer": "smcleish/Llama-3.2-non-recurrent-posttrained",
+  "tokenizer_revision": "004e96ace360c1a37c08f4555227136e845087b3",
+  "pad_id": 128001,
+  "eos_id": 128001,
+  "max_length": 1024,
+  "split_seed": 20261124,
+  "counts": {
+    "train": 6961,
+    "dev": 512,
+    "test": 1319
+  },
+  "overlength": {
+    "train": 0,
+    "dev": 0,
+    "test": 0
+  },
+  "training_target": "Full answer including reasoning and #### final number; prompt masked",
+  "dev_test_overlength": "Retained for generation; CE view truncated",
+  "prompt_template": "Question: {question}\nAnswer: Let's think step by step.\n",
+  "source_data_sha256": "2a0bd30b333a50ba2fc1da5c58d2a15bbdea7dd234e40d3c4085dfec93dc074f",
+  "bos_id": 128000,
+  "max_tokens": {
+    "train": 469,
+    "dev": 369,
+    "test": 426
+  },
+  "tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+}

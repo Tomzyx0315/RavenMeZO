@@ -10,6 +10,7 @@ import torch.distributed as dist
 from .data import collate, load_rows
 from .estimators import seed_for, sum_across_ranks
 from .model import FourLoopRaven, MODEL_ID, REVISION, loss_sum
+from .rescore_completions import current_answer, NEXT_QUESTION
 
 
 def number(text, require_marker=False):
@@ -82,14 +83,18 @@ def evaluate(model, rows, pad_id, eos_id, tokenizer=None, generation_samples=0,
             ids = generate_one(model, row['prompt_ids'], seed_for(state_seed, 0, row['id']),
                                eos_id, max_new_tokens)
             text = tokenizer.decode(ids, skip_special_tokens=True)
-            truth, prediction = number(row['answer'], True), number(text)
+            answer_text = current_answer(text)
+            truth, prediction = number(row['answer'], True), number(answer_text)
             if truth is None:
                 raise ValueError('GSM8K reference lacks a numeric #### answer')
             correct = prediction == truth
             totals[2] += correct
             totals[3] += 1
             predictions.append(dict(id=row['id'], output=text, correct=correct,
-                                    prediction=str(prediction), reference=str(truth)))
+                                    prediction=str(prediction), reference=str(truth),
+                                    answer_output=answer_text,
+                                    stopped_at_next_question=bool(NEXT_QUESTION.search(text)),
+                                    scoring='next_question_v1'))
     sum_across_ranks(totals)
     if dist.is_initialized():
         gathered = [None] * world
@@ -98,7 +103,8 @@ def evaluate(model, rows, pad_id, eos_id, tokenizer=None, generation_samples=0,
     model.train(was_training)
     return dict(loss=float(totals[0] / totals[1]) if totals[1] else None,
                 accuracy=float(totals[2] / totals[3]) if totals[3] else None,
-                generated=int(totals[3]), target_tokens=int(totals[1])), sorted(predictions, key=lambda p: p['id'])
+                generated=int(totals[3]), target_tokens=int(totals[1]),
+                scoring='next_question_v1'), sorted(predictions, key=lambda p: p['id'])
 
 
 def main():

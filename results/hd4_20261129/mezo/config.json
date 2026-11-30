@@ -1,0 +1,24 @@
+{
+  "model_dir": "/data_fs/zhangyuxuan/RavenMeZO/models/raven-tinyllama-rec4",
+  "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/runs/gsm8k_20261124_seed42/gsm8k_mezo_seed42/step_001306.pt",
+  "label": "mezo",
+  "data_dir": "/data_fs/zhangyuxuan/RavenMeZO/data/gsm8k",
+  "output": "/data_fs/zhangyuxuan/RavenMeZO/diagnostics/hd4_20261129/mezo",
+  "batch_size": 16,
+  "batch_steps": [
+    0,
+    100
+  ],
+  "directions": 16,
+  "epsilon": 0.001,
+  "small_epsilon": 0.0001,
+  "lr": 1e-05,
+  "torch_version": "2.6.0+cu124",
+  "cuda": "12.4",
+  "device": "NVIDIA GeForce RTX 4090",
+  "parameters": 844171264,
+  "precision": "FP32 parameters/forward; FP64 loss and dot-product reductions",
+  "objective": "Token-mean CE on fixed training batch; fixed s0; 4 loops",
+  "lr_interpretation": "Diagnostic hypothetical update at original peak LR, not final-step LR",
+  "curvature_method": "Symmetric finite differences, multiple scales; not a Hessian effective-rank measurement"
+}

@@ -1,0 +1,38 @@
+{
+  "model_dir": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/models/recurrent",
+  "data_dir": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/data/gsm8k",
+  "output": "/data_fs/zhangyuxuan/RavenMeZO/studies/hd4_loop_geometry_20261129/acceptance_r16_precision",
+  "loops": 16,
+  "examples": 2,
+  "directions": 1,
+  "scale_check_directions": 0,
+  "power_iterations": 2,
+  "trace_epsilon": 0.0001,
+  "power_radius": 0.001,
+  "probe_lr": 1e-05,
+  "scopes": [
+    "all"
+  ],
+  "source": {
+    "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+    "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+    "parameters": 1385228288
+  },
+  "ids": [
+    202,
+    3725
+  ],
+  "target_tokens": 130,
+  "state_seed": 23817,
+  "data_sha256": "764417514eef7c4e661c6c991bddd03447d892ee9f0d7b463181b2c8b3f170b1",
+  "matrix": "GGN of token-mean answer CE over the entire fixed diagnostic sample",
+  "method": "Central finite-difference logit JVP, exact base-point VJP; CPU direction/weight snapshots",
+  "precision": "FP32 model; FP64 softmax, CE and curvature reductions; TF32 off",
+  "trace_distribution": "Gaussian with unit coordinate variance",
+  "power_direction": "unit Euclidean norm",
+  "activation_recompute": "per transformer block",
+  "torch_version": "2.6.0+cu124",
+  "device": "NVIDIA GeForce RTX 4090",
+  "code_sha256": "e56c5736481bff43dac99be3bd5e5923624040d3aa5e384da6c321714f3db2cc",
+  "started_at": "2026-11-29T21:43:50.576191+08:00"
+}

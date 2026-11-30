@@ -1,0 +1,10 @@
+{
+  "time": "2026-11-29T10:32:30.854062+08:00",
+  "exit_codes": {
+    "smoke": 0,
+    "initial": 0,
+    "full": 0,
+    "mezo": 0
+  },
+  "remaining_diagnostic_sessions": []
+}

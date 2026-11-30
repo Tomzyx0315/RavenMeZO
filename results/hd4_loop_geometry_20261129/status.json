@@ -1,0 +1,49 @@
+{
+  "captured_at": "2026-11-29T21:50:12.864701+08:00",
+  "jobs": {
+    "1": {
+      "latest": {
+        "time": "2026-11-29T21:50:09.886630+08:00",
+        "event": "baseline",
+        "loss": 1.556054371649015,
+        "parameters": 1385228288
+      },
+      "exit_code": null
+    },
+    "2": {
+      "latest": {
+        "time": "2026-11-29T21:50:11.090390+08:00",
+        "event": "baseline",
+        "loss": 1.4996783737586359,
+        "parameters": 1385228288
+      },
+      "exit_code": null
+    },
+    "4": {
+      "latest": {
+        "time": "2026-11-29T21:50:12.846903+08:00",
+        "event": "baseline",
+        "loss": 1.4740225330375691,
+        "parameters": 1385228288
+      },
+      "exit_code": null
+    },
+    "8": {
+      "latest": {
+        "time": "2026-11-29T21:50:02.045766+08:00",
+        "event": "start",
+        "loops": 8
+      },
+      "exit_code": null
+    },
+    "16": {
+      "latest": {
+        "time": "2026-11-29T21:50:01.837188+08:00",
+        "event": "start",
+        "loops": 16
+      },
+      "exit_code": null
+    }
+  },
+  "gpu_status": "0, 13367 MiB, 0 %\n1, 6575 MiB, 21 %\n2, 13179 MiB, 0 %\n3, 6581 MiB, 19 %\n4, 13327 MiB, 0 %\n5, 13477 MiB, 61 %\n6, 6615 MiB, 33 %\n7, 13783 MiB, 100 %\n"
+}

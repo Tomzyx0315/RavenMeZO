@@ -1,0 +1,7 @@
+{
+  "time": "2026-11-29T11:16:52.834224+08:00",
+  "phase": "waiting_for_setup",
+  "missing": [
+    "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/downloads_complete.json"
+  ]
+}

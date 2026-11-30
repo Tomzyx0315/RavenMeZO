@@ -1,5 +1,7 @@
 # Validation — 2026-11-24
 
+Historical initial CPU validation. Full-size GPU acceptance and training have since completed. Current pair validation is recorded in the [sweep protocol](llama_pair_sweep.md#actual-model-validation), and exact-curvature checks in the [geometry protocol](hd4_loop_geometry_exact.md). The remaining-work paragraph below refers only to the original setup date.
+
 Final result: **26 passed**, Python 3.12.14 / PyTorch 2.6.0 / Transformers 4.51.0,
 including four two-process CPU distributed checks. No full-size model weights were loaded.
 

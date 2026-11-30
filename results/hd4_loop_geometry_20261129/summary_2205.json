@@ -1,0 +1,262 @@
+{
+  "captured_at": "2026-11-29T22:05:15.317925+08:00",
+  "scope": "all",
+  "paired_trace_directions": 20,
+  "rows": [
+    {
+      "loops": 1,
+      "loss": 1.556054371649015,
+      "gradient_norm": 11.754924055389376,
+      "ggn_trace": 44466.03970200336,
+      "trace_se": 398.19682208019407,
+      "gradient_curvatures": [
+        {
+          "scale": 1e-05,
+          "plus": 1.557430942066788,
+          "minus": 1.5546801362050031,
+          "derivative": 137.54029308924441,
+          "ggn_quadratic": 30190.919970422954,
+          "hessian_quadratic": 23349.737614530848,
+          "gradient_hessian_rayleigh": 168.9827406320692,
+          "gradient_ggn_rayleigh": 218.492579361177
+        },
+        {
+          "scale": 3e-05,
+          "plus": 1.5602093992016528,
+          "minus": 1.5519209211252907,
+          "derivative": 138.14130127270212,
+          "ggn_quadratic": 30367.07398816996,
+          "hessian_quadratic": 23974.476570407274,
+          "gradient_hessian_rayleigh": 173.50399490423365,
+          "gradient_ggn_rayleigh": 219.76741118942482
+        },
+        {
+          "scale": 0.0001,
+          "plus": 1.5699898253460423,
+          "minus": 1.542358386923777,
+          "derivative": 138.1571921113267,
+          "ggn_quadratic": 30369.15804949541,
+          "hessian_quadratic": 23946.897178950265,
+          "gradient_hessian_rayleigh": 173.30440203384225,
+          "gradient_ggn_rayleigh": 219.78249360277925
+        }
+      ],
+      "fd_relative_rmse_first_8": {
+        "3e-05": 0.0002612087280251303,
+        "0.0001": 0.0008493374242426687,
+        "0.0003": 0.00747695618196617,
+        "0.001": 0.07968210227452727
+      },
+      "zo_directions": 8,
+      "zo_mean_actual": -0.001476589251243332,
+      "zo_mean_linear": -0.0016652394843103594,
+      "zo_mean_symmetric_cost": 0.00018838124774478437,
+      "zo_descent": 8,
+      "power_iterations": 0
+    },
+    {
+      "loops": 2,
+      "loss": 1.4996783737586359,
+      "gradient_norm": 11.604291758114073,
+      "ggn_trace": 42423.45736862854,
+      "trace_se": 539.8714284872343,
+      "gradient_curvatures": [
+        {
+          "scale": 1e-05,
+          "plus": 1.50101952675744,
+          "minus": 1.4983397628860708,
+          "derivative": 133.98819356845723,
+          "ggn_quadratic": 26143.61840215695,
+          "hessian_quadratic": 25421.262392910645,
+          "gradient_hessian_rayleigh": 188.78167474069906,
+          "gradient_ggn_rayleigh": 194.14598651549727
+        },
+        {
+          "scale": 3e-05,
+          "plus": 1.503726908871263,
+          "minus": 1.495649769824492,
+          "derivative": 134.61898411285162,
+          "ggn_quadratic": 26331.220027863048,
+          "hessian_quadratic": 22145.753870223612,
+          "gradient_hessian_rayleigh": 164.45731291385542,
+          "gradient_ggn_rayleigh": 195.53914113297807
+        },
+        {
+          "scale": 0.0001,
+          "plus": 1.5132560710990997,
+          "minus": 1.486321630102776,
+          "derivative": 134.67220498161848,
+          "ggn_quadratic": 26337.254707441112,
+          "hessian_quadratic": 22095.36846038418,
+          "gradient_hessian_rayleigh": 164.0831441607475,
+          "gradient_ggn_rayleigh": 195.58395546594323
+        }
+      ],
+      "fd_relative_rmse_first_8": {
+        "3e-05": 0.00022329540272704787,
+        "0.0001": 0.0007572459142130145,
+        "0.0003": 0.006587963473266273,
+        "0.001": 0.06919990220749034
+      },
+      "zo_directions": 8,
+      "zo_mean_actual": -0.0021334688347753317,
+      "zo_mean_linear": -0.002415162983356148,
+      "zo_mean_symmetric_cost": 0.0002858239658274919,
+      "zo_descent": 8,
+      "power_iterations": 1
+    },
+    {
+      "loops": 4,
+      "loss": 1.4740225330375691,
+      "gradient_norm": 12.231832323865808,
+      "ggn_trace": 44726.16787194654,
+      "trace_se": 1107.474650897309,
+      "gradient_curvatures": [
+        {
+          "scale": 1e-05,
+          "plus": 1.475513544488302,
+          "minus": 1.4725348573108885,
+          "derivative": 148.93435887067818,
+          "ggn_quadratic": 40433.050465899636,
+          "hessian_quadratic": 33357.240520892614,
+          "gradient_hessian_rayleigh": 222.9497954866471,
+          "gradient_ggn_rayleigh": 270.2423879045851
+        },
+        {
+          "scale": 3e-05,
+          "plus": 1.4785244163052695,
+          "minus": 1.4695498893913026,
+          "derivative": 149.57544856611568,
+          "ggn_quadratic": 40688.18417785049,
+          "hessian_quadratic": 32488.468259847832,
+          "gradient_hessian_rayleigh": 217.14318214274383,
+          "gradient_ggn_rayleigh": 271.9476251488219
+        },
+        {
+          "scale": 0.0001,
+          "plus": 1.4891465752833484,
+          "minus": 1.4592197916989336,
+          "derivative": 149.63391792207403,
+          "ggn_quadratic": 40679.79470126018,
+          "hessian_quadratic": 32130.090714366233,
+          "gradient_hessian_rayleigh": 214.74789406661878,
+          "gradient_ggn_rayleigh": 271.8915524023704
+        }
+      ],
+      "fd_relative_rmse_first_8": {
+        "3e-05": 0.0001693738917117896,
+        "0.0001": 0.0006763597247409927,
+        "0.0003": 0.005793132036325101,
+        "0.001": 0.062458638944866036
+      },
+      "zo_directions": 8,
+      "zo_mean_actual": -0.0023184135644979675,
+      "zo_mean_linear": -0.0026755787824644557,
+      "zo_mean_symmetric_cost": 0.00035902398949752556,
+      "zo_descent": 8,
+      "power_iterations": 0
+    },
+    {
+      "loops": 8,
+      "loss": 1.4732406900765678,
+      "gradient_norm": 12.878436438057618,
+      "ggn_trace": 66358.48112865665,
+      "trace_se": 5967.150779988635,
+      "gradient_curvatures": [
+        {
+          "scale": 1e-05,
+          "plus": 1.4749016993422632,
+          "minus": 1.47160231797154,
+          "derivative": 164.9690685361582,
+          "ggn_quadratic": 391479.64688792726,
+          "hessian_quadratic": 226371.60667748898,
+          "gradient_hessian_rayleigh": 1364.883789027805,
+          "gradient_ggn_rayleigh": 2360.3853487372717
+        },
+        {
+          "scale": 3e-05,
+          "plus": 1.478264490787287,
+          "minus": 1.468396147990226,
+          "derivative": 164.4723799510158,
+          "ggn_quadratic": 346468.504679445,
+          "hessian_quadratic": 199176.24930846738,
+          "gradient_hessian_rayleigh": 1200.9122426196989,
+          "gradient_ggn_rayleigh": 2088.9954017926057
+        },
+        {
+          "scale": 0.0001,
+          "plus": 1.4899186228411292,
+          "minus": 1.457420475467399,
+          "derivative": 162.49073686865123,
+          "ggn_quadratic": 166775.78685791176,
+          "hessian_quadratic": 85771.81553923729,
+          "gradient_hessian_rayleigh": 517.1521389242752,
+          "gradient_ggn_rayleigh": 1005.5570626797886
+        }
+      ],
+      "fd_relative_rmse_first_8": {
+        "3e-05": 0.006803693535295692,
+        "0.0001": 0.037867332218768715,
+        "0.0003": 0.07327396650788744,
+        "0.001": 0.09053114965865879
+      },
+      "zo_directions": 8,
+      "zo_mean_actual": -0.0021001199334513554,
+      "zo_mean_linear": -0.0023688832708009104,
+      "zo_mean_symmetric_cost": 0.0003962915467132788,
+      "zo_descent": 8,
+      "power_iterations": 0
+    },
+    {
+      "loops": 16,
+      "loss": 1.4744242282468736,
+      "gradient_norm": 13.7341176829144,
+      "ggn_trace": 82004.08664923316,
+      "trace_se": 5259.496538359123,
+      "gradient_curvatures": [
+        {
+          "scale": 1e-05,
+          "plus": 1.4761325980682207,
+          "minus": 1.472390024670316,
+          "derivative": 187.12866989523124,
+          "ggn_quadratic": 4704430.949733161,
+          "hessian_quadratic": -3258337.5521033625,
+          "gradient_hessian_rayleigh": -17274.0648175171,
+          "gradient_ggn_rayleigh": 24940.52376579744
+        },
+        {
+          "scale": 3e-05,
+          "plus": 1.4794335637292848,
+          "minus": 1.469129007666059,
+          "derivative": 171.74260105376297,
+          "ggn_quadratic": 635306.8533144112,
+          "hessian_quadratic": -317650.10933702975,
+          "gradient_hessian_rayleigh": -1684.0209125776855,
+          "gradient_ggn_rayleigh": 3368.0769986773416
+        },
+        {
+          "scale": 0.0001,
+          "plus": 1.491044149970097,
+          "minus": 1.457917115654578,
+          "derivative": 165.635171577595,
+          "ggn_quadratic": 123759.16601406338,
+          "hessian_quadratic": 11280.913092770461,
+          "gradient_hessian_rayleigh": 59.80572020216295,
+          "gradient_ggn_rayleigh": 656.1087736624328
+        }
+      ],
+      "fd_relative_rmse_first_8": {
+        "3e-05": 0.1301383914529611,
+        "0.0001": 0.17898781097187974,
+        "0.0003": 0.2230830389324826,
+        "0.001": 0.2089800333557527
+      },
+      "zo_directions": 8,
+      "zo_mean_actual": -0.0024064281546917476,
+      "zo_mean_linear": -0.002170097044482268,
+      "zo_mean_symmetric_cost": 9.771656890589231e-05,
+      "zo_descent": 8,
+      "power_iterations": 0
+    }
+  ]
+}

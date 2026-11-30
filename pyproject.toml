@@ -20,9 +20,10 @@ dependencies = [
 test = ["pytest>=8,<9"]
 
 [tool.setuptools.packages.find]
-include = ["raven_mezo*", "vendor*"]
+include = ["raven_mezo*", "llama_pair*", "vendor*"]
 
 [tool.setuptools.package-data]
+"llama_pair" = ["sources.json", "README.md"]
 "vendor.raven" = ["config.json", "LICENSE", "README.md"]
 
 [tool.pytest.ini_options]

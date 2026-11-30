@@ -1,0 +1,92 @@
+[
+  {
+    "time": "2026-11-29T21:49:34.851924+08:00",
+    "loops": 1,
+    "gpu": 0,
+    "session": "raven-loop-geometry-r1",
+    "command": [
+      "tmux",
+      "new-session",
+      "-d",
+      "-s",
+      "raven-loop-geometry-r1",
+      "bash",
+      "/data/zhangyuxuan/RavenMeZO/scripts/hd4_loop_geometry_one.sh",
+      "0",
+      "1",
+      "loops_01"
+    ]
+  },
+  {
+    "time": "2026-11-29T21:49:35.101379+08:00",
+    "loops": 2,
+    "gpu": 2,
+    "session": "raven-loop-geometry-r2",
+    "command": [
+      "tmux",
+      "new-session",
+      "-d",
+      "-s",
+      "raven-loop-geometry-r2",
+      "bash",
+      "/data/zhangyuxuan/RavenMeZO/scripts/hd4_loop_geometry_one.sh",
+      "2",
+      "2",
+      "loops_02"
+    ]
+  },
+  {
+    "time": "2026-11-29T21:49:35.383541+08:00",
+    "loops": 4,
+    "gpu": 4,
+    "session": "raven-loop-geometry-r4",
+    "command": [
+      "tmux",
+      "new-session",
+      "-d",
+      "-s",
+      "raven-loop-geometry-r4",
+      "bash",
+      "/data/zhangyuxuan/RavenMeZO/scripts/hd4_loop_geometry_one.sh",
+      "4",
+      "4",
+      "loops_04"
+    ]
+  },
+  {
+    "time": "2026-11-29T21:49:35.646350+08:00",
+    "loops": 8,
+    "gpu": 5,
+    "session": "raven-loop-geometry-r8",
+    "command": [
+      "tmux",
+      "new-session",
+      "-d",
+      "-s",
+      "raven-loop-geometry-r8",
+      "bash",
+      "/data/zhangyuxuan/RavenMeZO/scripts/hd4_loop_geometry_one.sh",
+      "5",
+      "8",
+      "loops_08"
+    ]
+  },
+  {
+    "time": "2026-11-29T21:49:35.896069+08:00",
+    "loops": 16,
+    "gpu": 7,
+    "session": "raven-loop-geometry-r16",
+    "command": [
+      "tmux",
+      "new-session",
+      "-d",
+      "-s",
+      "raven-loop-geometry-r16",
+      "bash",
+      "/data/zhangyuxuan/RavenMeZO/scripts/hd4_loop_geometry_one.sh",
+      "7",
+      "16",
+      "loops_16"
+    ]
+  }
+]

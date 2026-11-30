@@ -1,0 +1,291 @@
+{
+  "method": "Two fixed training batches of 16 examples; 16 Gaussian directions per batch; exact FO directional derivative and finite-difference curvature; hypothetical SGD LR=1e-5.",
+  "scope": "Local empirical evidence for anisotropic curvature; not a measurement or proof of the paper's neighborhood Hessian upper-bound effective rank. No checkpoint was trained or overwritten.",
+  "runs": {
+    "initial": {
+      "label": "initial",
+      "directions": 32,
+      "batches": [
+        {
+          "step": 0,
+          "ids": [
+            1778,
+            7371,
+            1472,
+            2171,
+            4697,
+            1967,
+            236,
+            3760,
+            2345,
+            4595,
+            7046,
+            1,
+            1879,
+            4374,
+            25,
+            2956
+          ],
+          "loss": 1.103338918314766,
+          "gradient_norm": 9.943994617712203,
+          "repeat_difference": 0.0,
+          "gradient_rayleigh_by_scale": {
+            "1e-05": 303.24995500072407,
+            "0.0001": 239.44294036674447,
+            "0.0003": 238.98158165207332
+          },
+          "random_unit_direction_mean_rayleigh": 1.9393447974646377e-05,
+          "random_to_gradient_curvature": 8.099402699007232e-08,
+          "trace_over_gradient_curvature_proxy": 68.37210332952971,
+          "median_relative_gradient_error": 18959.19059846732,
+          "mean_actual_change": -0.0007763936449603076,
+          "mean_linear_change": -0.0008545393872294595,
+          "mean_curvature_cost": 7.752101146231427e-05,
+          "fo_actual_change_at_peak_lr": -0.0009813608305746513,
+          "weights_restored_exactly": true
+        },
+        {
+          "step": 100,
+          "ids": [
+            1957,
+            1441,
+            1039,
+            4189,
+            5372,
+            570,
+            5790,
+            6539,
+            3550,
+            5863,
+            2238,
+            886,
+            3783,
+            3729,
+            7167,
+            6644
+          ],
+          "loss": 1.10806872302154,
+          "gradient_norm": 10.793909381952824,
+          "repeat_difference": 0.0,
+          "gradient_rayleigh_by_scale": {
+            "1e-05": 230.69847641797415,
+            "0.0001": 263.8370184999214,
+            "0.0003": 274.63108360444687
+          },
+          "random_unit_direction_mean_rayleigh": 1.91879548424209e-05,
+          "random_to_gradient_curvature": 7.272654516608941e-08,
+          "trace_over_gradient_curvature_proxy": 61.393890374000335,
+          "median_relative_gradient_error": 15877.200052270719,
+          "mean_actual_change": -0.0007884535850390673,
+          "mean_linear_change": -0.0008705162059051783,
+          "mean_curvature_cost": 7.843279092424604e-05,
+          "fo_actual_change_at_peak_lr": -0.0011579759127329226,
+          "weights_restored_exactly": true
+        }
+      ],
+      "mean_linear_change": -0.0008625277965673189,
+      "mean_curvature_cost": 7.797690119328016e-05,
+      "mean_actual_change": -0.0007824236149996874,
+      "descent_count": 30,
+      "median_estimate_norm": 187707.94805068013,
+      "median_relative_gradient_error": 18030.82015284537,
+      "fd_relative_rmse": {
+        "0.001": 0.13237187844254522,
+        "0.0001": 0.004666272131688209
+      },
+      "peak_memory_gib": 11.927503108978271,
+      "curvature_to_signal": 0.09040508781700948,
+      "quadratic_prediction_relative_rmse": 0.013151872316816011
+    },
+    "full": {
+      "label": "full",
+      "directions": 32,
+      "batches": [
+        {
+          "step": 0,
+          "ids": [
+            1778,
+            7371,
+            1472,
+            2171,
+            4697,
+            1967,
+            236,
+            3760,
+            2345,
+            4595,
+            7046,
+            1,
+            1879,
+            4374,
+            25,
+            2956
+          ],
+          "loss": 0.8192252336272229,
+          "gradient_norm": 5.989786769911143,
+          "repeat_difference": 0.0,
+          "gradient_rayleigh_by_scale": {
+            "1e-05": 32.709058931641444,
+            "0.0001": 60.817565590552384,
+            "0.0003": 60.04299155768265
+          },
+          "random_unit_direction_mean_rayleigh": 2.997444493161763e-05,
+          "random_to_gradient_curvature": 4.928583484156092e-07,
+          "trace_over_gradient_curvature_proxy": 416.05287493480114,
+          "median_relative_gradient_error": 20511.110714798895,
+          "mean_actual_change": -0.00036420241212069965,
+          "mean_linear_change": -0.0004185791984507894,
+          "mean_curvature_cost": 5.377636692779214e-05,
+          "fo_actual_change_at_peak_lr": -0.0003529527720196324,
+          "weights_restored_exactly": true
+        },
+        {
+          "step": 100,
+          "ids": [
+            1957,
+            1441,
+            1039,
+            4189,
+            5372,
+            570,
+            5790,
+            6539,
+            3550,
+            5863,
+            2238,
+            886,
+            3783,
+            3729,
+            7167,
+            6644
+          ],
+          "loss": 0.8170632401655232,
+          "gradient_norm": 6.027329668715252,
+          "repeat_difference": 0.0,
+          "gradient_rayleigh_by_scale": {
+            "1e-05": 16.777114931990297,
+            "0.0001": 74.0445912211628,
+            "0.0003": 74.3831449973107
+          },
+          "random_unit_direction_mean_rayleigh": 3.6636850528359764e-05,
+          "random_to_gradient_curvature": 4.947944194725803e-07,
+          "trace_over_gradient_curvature_proxy": 417.6931380496654,
+          "median_relative_gradient_error": 16685.400351046595,
+          "mean_actual_change": -0.00025561865010657187,
+          "mean_linear_change": -0.0003030016816953046,
+          "mean_curvature_cost": 4.7447165238148625e-05,
+          "fo_actual_change_at_peak_lr": -0.00035740411446494313,
+          "weights_restored_exactly": true
+        }
+      ],
+      "mean_linear_change": -0.000360790440073047,
+      "mean_curvature_cost": 5.061176608297038e-05,
+      "mean_actual_change": -0.00030991053111363576,
+      "descent_count": 29,
+      "median_estimate_norm": 107344.54814714682,
+      "median_relative_gradient_error": 17863.128894881214,
+      "fd_relative_rmse": {
+        "0.001": 0.14470833818391993,
+        "0.0001": 0.0022729314382872474
+      },
+      "peak_memory_gib": 11.927503108978271,
+      "curvature_to_signal": 0.1402802304648741,
+      "quadratic_prediction_relative_rmse": 0.002282239392567232
+    },
+    "mezo": {
+      "label": "mezo",
+      "directions": 32,
+      "batches": [
+        {
+          "step": 0,
+          "ids": [
+            1778,
+            7371,
+            1472,
+            2171,
+            4697,
+            1967,
+            236,
+            3760,
+            2345,
+            4595,
+            7046,
+            1,
+            1879,
+            4374,
+            25,
+            2956
+          ],
+          "loss": 0.8144385831193074,
+          "gradient_norm": 6.344174034537229,
+          "repeat_difference": 0.0,
+          "gradient_rayleigh_by_scale": {
+            "1e-05": 89.05122501629315,
+            "0.0001": 115.98555147008902,
+            "0.0003": 116.29139645160885
+          },
+          "random_unit_direction_mean_rayleigh": 4.521200275031715e-05,
+          "random_to_gradient_curvature": 3.898071973385122e-07,
+          "trace_over_gradient_curvature_proxy": 329.0605957654713,
+          "median_relative_gradient_error": 18518.340309198407,
+          "mean_actual_change": -0.0003249441032273717,
+          "mean_linear_change": -0.00040401074317926634,
+          "mean_curvature_cost": 8.049810966673926e-05,
+          "fo_actual_change_at_peak_lr": -0.0003963363909479378,
+          "weights_restored_exactly": true
+        },
+        {
+          "step": 100,
+          "ids": [
+            1957,
+            1441,
+            1039,
+            4189,
+            5372,
+            570,
+            5790,
+            6539,
+            3550,
+            5863,
+            2238,
+            886,
+            3783,
+            3729,
+            7167,
+            6644
+          ],
+          "loss": 0.8266100743757288,
+          "gradient_norm": 6.697841318880004,
+          "repeat_difference": 0.0,
+          "gradient_rayleigh_by_scale": {
+            "1e-05": 132.9273826502874,
+            "0.0001": 104.50490667217915,
+            "0.0003": 104.36742099148654
+          },
+          "random_unit_direction_mean_rayleigh": 4.422909892167591e-05,
+          "random_to_gradient_curvature": 4.2322509373093766e-07,
+          "trace_over_gradient_curvature_proxy": 357.27583678127803,
+          "median_relative_gradient_error": 17659.468505330064,
+          "mean_actual_change": -0.0003625314297080809,
+          "mean_linear_change": -0.0004473301835855177,
+          "mean_curvature_cost": 8.464246764218475e-05,
+          "fo_actual_change_at_peak_lr": -0.0004422340068466202,
+          "weights_restored_exactly": true
+        }
+      ],
+      "mean_linear_change": -0.00042567046338239204,
+      "mean_curvature_cost": 8.2570288654462e-05,
+      "mean_actual_change": -0.0003437377664677263,
+      "descent_count": 29,
+      "median_estimate_norm": 118280.31779288006,
+      "median_relative_gradient_error": 17659.468505330064,
+      "fd_relative_rmse": {
+        "0.001": 0.17308530736285793,
+        "0.0001": 0.0053156430732231325
+      },
+      "peak_memory_gib": 11.927503108978271,
+      "curvature_to_signal": 0.19397702156347818,
+      "quadratic_prediction_relative_rmse": 0.006946132080233892
+    }
+  }
+}

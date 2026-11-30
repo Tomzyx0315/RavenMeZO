@@ -1,0 +1,37 @@
+[
+  {
+    "label": "initial",
+    "gpu": 0,
+    "session": "raven-sft-eval-initial",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh eval initial 0",
+    "started": 1795920468.98491
+  },
+  {
+    "label": "full",
+    "gpu": 1,
+    "session": "raven-sft-eval-full",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh eval full 1",
+    "started": 1795920469.1326325
+  },
+  {
+    "label": "truncated",
+    "gpu": 2,
+    "session": "raven-sft-eval-truncated",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh eval truncated 2",
+    "started": 1795920469.2443376
+  },
+  {
+    "label": "mezo",
+    "gpu": 3,
+    "session": "raven-sft-eval-mezo",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh eval mezo 3",
+    "started": 1795920469.3501117
+  },
+  {
+    "label": "hybrid",
+    "gpu": 4,
+    "session": "raven-sft-eval-hybrid",
+    "command": "bash /data/zhangyuxuan/RavenMeZO/scripts/hd4_sft_baseline_one.sh eval hybrid 4",
+    "started": 1795920469.457252
+  }
+]

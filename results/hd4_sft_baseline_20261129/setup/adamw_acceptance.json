@@ -1,0 +1,20 @@
+[
+  {
+    "step": 1,
+    "longest_tokens": 585,
+    "grad_norm": 9.253945350646973,
+    "loss": 0.7894226312637329,
+    "seconds": 4.392048396170139,
+    "peak_allocated_gib": 15.73993730545044,
+    "peak_reserved_gib": 20.02734375
+  },
+  {
+    "step": 2,
+    "longest_tokens": 585,
+    "grad_norm": 8.144857406616211,
+    "loss": 0.4032319188117981,
+    "seconds": 4.255284991115332,
+    "peak_allocated_gib": 18.4373779296875,
+    "peak_reserved_gib": 20.271484375
+  }
+]

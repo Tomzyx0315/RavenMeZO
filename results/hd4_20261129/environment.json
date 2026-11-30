@@ -1,0 +1,18 @@
+{
+  "host": "autodl-container-2ce641b020-f3493c94",
+  "python": "3.10.16 | packaged by conda-forge | (main, Apr  8 2025, 20:53:32) [GCC 13.3.0]",
+  "files": {
+    "raven_mezo/model.py": "7877540f49b1a946392d0d08505bcb16f0c2d1f9955455c3f9362cbcd84e2e12",
+    "raven_mezo/curvature_diagnostic.py": "0478b8c1082d310ca7b98e42f5ba52120a8da1e9fad7e9b19c4dffbd75a96207",
+    "raven_mezo/rescore_completions.py": "b3b729a8f053eed4a92f8c57dd80a19b72196d3647a217378352668a98a08374",
+    "raven_mezo/summarize_curvature.py": "8ccee596a37afcf477c578299f100cae904d60459c746084aafacefb1bcd5ec9",
+    "vendor/raven/raven_modeling_minimal.py": "4f7a86e9b4ce9e7331ac36f7a160d5b2f77a21da3e415fd1acfbea9503beaaab"
+  },
+  "versions": {
+    "torch": "2.6.0",
+    "transformers": "4.51.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.21.4",
+    "matplotlib": "3.10.0"
+  }
+}
