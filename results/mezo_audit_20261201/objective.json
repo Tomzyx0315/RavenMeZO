@@ -1,0 +1,12 @@
+{
+  "ours": 3.4429008960723877,
+  "official": 3.4429008960723877,
+  "loss_abs_difference": 0.0,
+  "gradient_max_abs_difference": 1.862645149230957e-09,
+  "supervised_tokens": 5,
+  "answer_lengths": [
+    3,
+    2
+  ],
+  "status": "passed"
+}

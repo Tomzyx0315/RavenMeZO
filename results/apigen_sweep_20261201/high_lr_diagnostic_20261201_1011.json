@@ -1,0 +1,69 @@
+{
+  "run": "recurrent_mezo_sgd_lr1e-05",
+  "metric": "training probe_mean, not validation CE",
+  "windows": [
+    {
+      "steps": [
+        1,
+        100
+      ],
+      "examples": 100,
+      "mean_probe_loss": 2.6849776515326917,
+      "grad_median": 865663.0711608952
+    },
+    {
+      "steps": [
+        101,
+        200
+      ],
+      "examples": 100,
+      "mean_probe_loss": 2.558198817967947,
+      "grad_median": 758211.7734825022
+    },
+    {
+      "steps": [
+        201,
+        400
+      ],
+      "examples": 200,
+      "mean_probe_loss": 7.428478216726663,
+      "grad_median": 1913653.1847944446
+    },
+    {
+      "steps": [
+        401,
+        600
+      ],
+      "examples": 200,
+      "mean_probe_loss": 15.104079365320917,
+      "grad_median": 3631374.0287932614
+    },
+    {
+      "steps": [
+        601,
+        800
+      ],
+      "examples": 200,
+      "mean_probe_loss": 14.135902003612859,
+      "grad_median": 2319894.1443493133
+    },
+    {
+      "steps": [
+        801,
+        1000
+      ],
+      "examples": 200,
+      "mean_probe_loss": 13.858197846007087,
+      "grad_median": 2581971.9160212856
+    },
+    {
+      "steps": [
+        1146,
+        1245
+      ],
+      "examples": 100,
+      "mean_probe_loss": 13.414359434827094,
+      "grad_median": 2179546.28753864
+    }
+  ]
+}

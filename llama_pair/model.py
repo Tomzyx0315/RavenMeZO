@@ -95,3 +95,22 @@ def wrap_fsdp(model, device):
             isinstance(module,nn.Linear) and nonwrapped_numel >= 100_000_000)
     return FSDP(model,auto_wrap_policy=policy,device_id=device,use_orig_params=False,
                 backward_prefetch=None,limit_all_gathers=True)
+
+
+def checkpoint_blocks(model):
+    """Recompute individual transformer blocks, preserving full BPTT and state keys."""
+    from functools import partial
+    from torch.utils.checkpoint import checkpoint
+    from torch.distributed.algorithms._checkpoint.checkpoint_wrapper import (
+        apply_activation_checkpointing, checkpoint_wrapper, CheckpointImpl)
+    def stable_checkpoint(module,*args,**kwargs):
+        # Raven increments one shared scalar layer-index tensor in-place in its
+        # core loop. Freeze its value before checkpoint saves the call arguments.
+        if isinstance(module,SandwichBlock) and len(args)>2 and torch.is_tensor(args[2]):
+            args=(*args[:2],int(args[2]),*args[3:])
+        return checkpoint(module,*args,use_reentrant=False,**kwargs)
+    apply_activation_checkpointing(
+        model,
+        checkpoint_wrapper_fn=partial(checkpoint_wrapper, checkpoint_impl=CheckpointImpl.NO_REENTRANT,checkpoint_fn=stable_checkpoint),
+        check_fn=lambda module:isinstance(module,(SandwichBlock,LlamaDecoderLayer)))
+    return model

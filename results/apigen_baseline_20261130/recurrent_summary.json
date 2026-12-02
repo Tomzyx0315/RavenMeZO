@@ -1,0 +1,54 @@
+{
+  "examples": 512,
+  "counts": {
+    "strict_json": 8,
+    "valid_call_format": 0,
+    "exact": 0,
+    "ordered_exact": 0,
+    "names_exact": 0,
+    "all_names_available": 0,
+    "recovered_exact": 0
+  },
+  "rates": {
+    "strict_json": 0.015625,
+    "valid_call_format": 0.0,
+    "exact": 0.0,
+    "ordered_exact": 0.0,
+    "names_exact": 0.0,
+    "all_names_available": 0.0,
+    "recovered_exact": 0.0
+  },
+  "stop_reasons": {
+    "eos": 148,
+    "max_new_tokens": 258,
+    "complete_json": 106
+  },
+  "mean_generated_tokens": 381.46484375,
+  "by_reference_calls": {
+    "zero": {
+      "examples": 0,
+      "exact": 0,
+      "names_exact": 0
+    },
+    "one": {
+      "examples": 261,
+      "exact": 0,
+      "names_exact": 0
+    },
+    "multiple": {
+      "examples": 251,
+      "exact": 0,
+      "names_exact": 0
+    }
+  },
+  "complete": true,
+  "family": "recurrent",
+  "source": {
+    "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+    "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+    "parameters": 1385228288
+  },
+  "scoring": "apigen_calls_v1",
+  "checkpoint": "released_initial",
+  "zero_shot": true
+}

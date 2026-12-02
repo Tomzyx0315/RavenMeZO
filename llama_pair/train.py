@@ -1,4 +1,4 @@
-"""Full-parameter FP32 AdamW (FSDP) and global-batch MeZO optimizers."""
+"""Full-parameter FP32 Adam/AdamW (FSDP) and global-batch MeZO optimizers."""
 import argparse
 import json
 import math
@@ -14,8 +14,13 @@ from torch.distributed.fsdp import FullyShardedDataParallel as FSDP, FullStateDi
 from raven_mezo.data import collate, fingerprint, indices_for_step, load_rows
 from raven_mezo.estimators import directions, mezo_sgd_update, probes, seed_for, sum_across_ranks
 from raven_mezo.train import lr_at
-from .model import PairModel, SOURCES, wrap_fsdp
+from .model import PairModel, SOURCES, wrap_fsdp, checkpoint_blocks
 from .zo_optimizer import make_zo_optimizer
+
+
+def make_fo_optimizer(model, kind, lr):
+    cls={'adam':torch.optim.Adam,'adamw':torch.optim.AdamW}[kind]
+    return cls(model.parameters(),lr=lr,betas=(.9,.999),eps=1e-8,weight_decay=0,foreach=False)
 
 
 def fo_batch(model,batches,optimizer,world=1):
@@ -120,8 +125,9 @@ def main():
     p.add_argument('--output',required=True)
     p.add_argument('--resume')
     p.add_argument('--lr',type=float,default=1e-5)
-    p.add_argument('--optimizer',choices=('adamw','sgd'))
+    p.add_argument('--optimizer',choices=('adam','adamw','sgd'))
     p.add_argument('--momentum',type=float,default=0.)
+    p.add_argument('--activation-checkpointing',action='store_true')
     p.add_argument('--epochs',type=float,default=3)
     p.add_argument('--steps',type=int,default=0)
     p.add_argument('--batch-size',type=int,default=16)
@@ -134,7 +140,7 @@ def main():
     p.add_argument('--save-every',type=int,default=436)
     args=p.parse_args()
     args.optimizer=args.optimizer or ('adamw' if args.mode=='full' else 'sgd')
-    if not 0<=args.momentum<1 or (args.optimizer=='adamw' and args.momentum!=0) or (args.mode=='full' and args.optimizer!='adamw'):
+    if not 0<=args.momentum<1 or (args.optimizer in ('adam','adamw') and args.momentum!=0) or (args.mode=='full' and args.optimizer not in ('adam','adamw')) or (args.mode=='mezo' and args.optimizer=='adam') or (args.mode=='mezo' and args.activation_checkpointing):
         raise ValueError('Unsupported optimizer/momentum combination')
     if args.lr<=0 or not math.isfinite(args.lr) or args.epsilon<=0 or not math.isfinite(args.epsilon) or args.epochs<=0 or args.steps<0 or args.batch_size<1:
         raise ValueError('Invalid hyperparameters')
@@ -164,6 +170,9 @@ def main():
                 loops=4 if args.family=='recurrent' else 1,intermediate_supervision=False,
                 direction_scope='global_optimizer_batch',micro_batch_size=1,
                 fo_sharding='fsdp_full_shard' if world>1 else 'none')
+    if args.optimizer=='adam':
+        config['adam_betas']=config.pop('adamw_betas')
+        config['adam_epsilon']=config.pop('adamw_epsilon')
     torch.manual_seed(args.seed)
     model=PairModel.load(args.family,args.model_dir)
     completed=0
@@ -175,6 +184,7 @@ def main():
         ignored={'resume','output','model_dir','data_dir','eval_every','save_every'}
         previous_config=dict(saved['config'])
         previous_config.setdefault('momentum',0.)
+        previous_config.setdefault('activation_checkpointing',False)
         differences=[k for k,v in config.items() if k not in ignored and previous_config.get(k)!=v]
         if differences:
             raise ValueError(f'Resume changes configuration: {differences}')
@@ -182,8 +192,10 @@ def main():
         completed=saved['completed_steps']
         del saved
     model=wrap_fsdp(model,device) if world>1 else model.to(device)
+    if args.activation_checkpointing:
+        checkpoint_blocks(model)
     model.train()
-    optimizer=torch.optim.AdamW(model.parameters(),lr=args.lr,weight_decay=0,foreach=False) if args.mode=='full' else make_zo_optimizer(model,args.optimizer,args.momentum,args.lr)
+    optimizer=make_fo_optimizer(model,args.optimizer,args.lr) if args.mode=='full' else make_zo_optimizer(model,args.optimizer,args.momentum,args.lr)
     if args.resume and optimizer is not None:
         optimizer.load_state_dict(torch.load(Path(args.resume)/f'optimizer_rank{rank:03d}.pt',map_location='cpu',weights_only=False))
     if rank==0:

@@ -1,0 +1,20 @@
+{
+  "examples": 512,
+  "counts": {
+    "valid_extracted_call_format": 26,
+    "extracted_names_exact": 7,
+    "extracted_calls_exact": 4
+  },
+  "rates": {
+    "valid_extracted_call_format": 0.05078125,
+    "extracted_names_exact": 0.013671875,
+    "extracted_calls_exact": 0.0078125
+  },
+  "extraction_errors": {
+    "invalid_response_keys": 333,
+    "no_complete_json": 135,
+    "invalid_call_keys": 17,
+    "invalid_call_types": 1
+  },
+  "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+}

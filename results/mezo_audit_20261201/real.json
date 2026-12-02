@@ -1,0 +1,292 @@
+{
+  "reference_url": "https://github.com/princeton-nlp/MeZO/blob/main/large_models/trainer.py",
+  "reference_sha256": "392955ae27aefed98ae4fc9001e61d288e9a67869bca025ff613823587e48197",
+  "torch": "2.6.0+cu124",
+  "device": "cpu",
+  "results": [
+    {
+      "family": "dense",
+      "event": "forward",
+      "train": 3.196539710549747,
+      "repeat": 3.196539710549747,
+      "eval": 3.196539710549747,
+      "full_projection_ce": 3.196539878845215,
+      "repeat_abs_difference": 0.0,
+      "train_eval_abs_difference": 0.0,
+      "projection_abs_difference": 1.682954677839632e-07,
+      "dropout_modules": [],
+      "frozen_parameters": 0
+    },
+    {
+      "family": "dense",
+      "event": "directions_restore",
+      "direction_max_difference": 0.0,
+      "restore_error_l2": 5.769749823822242e-05,
+      "restore_relative_error": 6.050906732248266e-08
+    },
+    {
+      "family": "dense",
+      "event": "actual_global_batch_update",
+      "row_indices": [
+        21715,
+        25417,
+        27015,
+        18089,
+        14427,
+        41368,
+        54300,
+        36879,
+        15351,
+        44261,
+        31503,
+        8901,
+        39965,
+        48016,
+        69,
+        29634
+      ],
+      "example_ids": [
+        6164,
+        42713,
+        53824,
+        46162,
+        4413,
+        49019,
+        29030,
+        43113,
+        20468,
+        14333,
+        47177,
+        38874,
+        46023,
+        34878,
+        44201,
+        11875
+      ],
+      "lengths": [
+        324,
+        250,
+        736,
+        466,
+        183,
+        191,
+        472,
+        726,
+        248,
+        304,
+        171,
+        325,
+        627,
+        474,
+        191,
+        479
+      ],
+      "step": 0,
+      "lr": 1e-06,
+      "epsilon": 0.001,
+      "ours": {
+        "loss": 3.0173586089497917,
+        "loss_kind": "probe_mean",
+        "grad_norm": 1495449.0827059725,
+        "target_tokens": 569,
+        "zo_plus_loss": 2.978726888163856,
+        "zo_minus_loss": 3.0559903297357276,
+        "zo_coefficient": -38.631720785935904,
+        "zo_direction_seed": 12345
+      },
+      "official": {
+        "plus": 2.97872678760066,
+        "minus": 3.0559903297357276,
+        "coefficient": -38.631771067533904,
+        "seed": 12345
+      },
+      "coefficient_abs_difference": 5.028159799991272e-05,
+      "coefficient_relative_difference": 1.301560777837838e-06,
+      "update_difference_l2": 2.1665140641737077e-05,
+      "upstream_update_l2": 1.4954510289001204,
+      "relative_update_difference": 1.4487362155664456e-05,
+      "max_parameter_difference": 2.384185791015625e-07
+    },
+    {
+      "family": "dense",
+      "event": "directional_derivative",
+      "row_indices": [
+        21138,
+        29645
+      ],
+      "examples": 2,
+      "target_tokens": 34,
+      "loss": 3.267936818739947,
+      "exact_dot": 14.55003259729228,
+      "fo_gradient_norm": 60.49326111401741,
+      "probes": [
+        {
+          "epsilon": 0.01,
+          "plus": 13.217828638413373,
+          "minus": 14.155271642348346,
+          "derivative": -46.87215019674866,
+          "relative_error": 4.221446404557983,
+          "probe_mean_bias": 10.418613321640912
+        },
+        {
+          "epsilon": 0.001,
+          "plus": 3.3388110890108,
+          "minus": 3.3136058134191178,
+          "derivative": 12.602637795841032,
+          "relative_error": 0.13384126725693057,
+          "probe_mean_bias": 0.05827163247501188
+        },
+        {
+          "epsilon": 0.0001,
+          "plus": 3.2699045293471394,
+          "minus": 3.2670030032887176,
+          "derivative": 14.507630292108775,
+          "relative_error": 0.0029142412499746045,
+          "probe_mean_bias": 0.0005169475779811528
+        }
+      ]
+    },
+    {
+      "family": "recurrent",
+      "event": "forward",
+      "train": 3.414983861586627,
+      "repeat": 3.414983861586627,
+      "eval": 3.414983861586627,
+      "full_projection_ce": 3.4149839878082275,
+      "repeat_abs_difference": 0.0,
+      "train_eval_abs_difference": 0.0,
+      "projection_abs_difference": 1.262216007269501e-07,
+      "dropout_modules": [],
+      "frozen_parameters": 0
+    },
+    {
+      "family": "recurrent",
+      "event": "directions_restore",
+      "direction_max_difference": 0.0,
+      "restore_error_l2": 5.544276662837029e-05,
+      "restore_relative_error": 6.052976961021716e-08
+    },
+    {
+      "family": "recurrent",
+      "event": "actual_global_batch_update",
+      "row_indices": [
+        21715,
+        25417,
+        27015,
+        18089,
+        14427,
+        41368,
+        54300,
+        36879,
+        15351,
+        44261,
+        31503,
+        8901,
+        39965,
+        48016,
+        69,
+        29634
+      ],
+      "example_ids": [
+        6164,
+        42713,
+        53824,
+        46162,
+        4413,
+        49019,
+        29030,
+        43113,
+        20468,
+        14333,
+        47177,
+        38874,
+        46023,
+        34878,
+        44201,
+        11875
+      ],
+      "lengths": [
+        324,
+        250,
+        736,
+        466,
+        183,
+        191,
+        472,
+        726,
+        248,
+        304,
+        171,
+        325,
+        627,
+        474,
+        191,
+        479
+      ],
+      "step": 0,
+      "lr": 1e-06,
+      "epsilon": 0.001,
+      "ours": {
+        "loss": 3.1137288031552925,
+        "loss_kind": "probe_mean",
+        "grad_norm": 3357783.3481087866,
+        "target_tokens": 569,
+        "zo_plus_loss": 3.203946735402193,
+        "zo_minus_loss": 3.023510870908392,
+        "zo_coefficient": 90.21793224690056,
+        "zo_direction_seed": 12345
+      },
+      "official": {
+        "plus": 3.2039467622190454,
+        "minus": 3.0235106697819982,
+        "coefficient": 90.21804621852358,
+        "seed": 12345
+      },
+      "coefficient_abs_difference": 0.000113971623022735,
+      "coefficient_relative_difference": 1.2632907472489062e-06,
+      "update_difference_l2": 2.3535666135359747e-05,
+      "upstream_update_l2": 3.357787676273543,
+      "relative_update_difference": 7.00927765673365e-06,
+      "max_parameter_difference": 2.384185791015625e-07
+    },
+    {
+      "family": "recurrent",
+      "event": "directional_derivative",
+      "row_indices": [
+        21138,
+        29645
+      ],
+      "examples": 2,
+      "target_tokens": 34,
+      "loss": 3.56035815968233,
+      "exact_dot": 168.96751341861727,
+      "fo_gradient_norm": 135.9543503196878,
+      "probes": [
+        {
+          "epsilon": 0.01,
+          "plus": 14.789786843692555,
+          "minus": 14.453915764303769,
+          "derivative": 16.793553969439312,
+          "relative_error": 0.9006107527437346,
+          "probe_mean_bias": 11.061493144315833
+        },
+        {
+          "epsilon": 0.001,
+          "plus": 3.7582224677590763,
+          "minus": 3.4984493255615234,
+          "derivative": 129.88657109877644,
+          "relative_error": 0.23129264039660533,
+          "probe_mean_bias": 0.06797773697796972
+        },
+        {
+          "epsilon": 0.0001,
+          "plus": 3.577939650591682,
+          "minus": 3.5442752838134766,
+          "derivative": 168.3218338910275,
+          "relative_error": 0.0038213234871374686,
+          "probe_mean_bias": 0.000749307520249598
+        }
+      ]
+    }
+  ]
+}

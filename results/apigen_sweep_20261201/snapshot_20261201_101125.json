@@ -1,0 +1,2673 @@
+{
+  "checked_at": "2026-12-01T10:11:25.801504+08:00",
+  "plan": {
+    "created_at": "2026-12-01T00:13:50.791525+08:00",
+    "base_storage": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129",
+    "data_storage": "/data_fs/zhangyuxuan/RavenMeZO/studies/apigen_20261130/data",
+    "study_storage": "/data_fs/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201",
+    "jobs": [
+      {
+        "id": "recurrent_full_adam_lr3e-06",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "dense_full_adam_lr3e-06",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "recurrent_mezo_sgd_lr1e-06",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      {
+        "id": "dense_mezo_sgd_lr1e-06",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      {
+        "id": "recurrent_full_adam_lr1e-05",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "dense_full_adam_lr1e-05",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "recurrent_mezo_sgd_lr3e-06",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      {
+        "id": "dense_mezo_sgd_lr3e-06",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      {
+        "id": "recurrent_full_adam_lr1e-06",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "dense_full_adam_lr1e-06",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "recurrent_mezo_sgd_lr3e-07",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-07,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      {
+        "id": "dense_mezo_sgd_lr3e-07",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-07,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      {
+        "id": "recurrent_full_adam_lr3e-05",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "dense_full_adam_lr3e-05",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      {
+        "id": "recurrent_mezo_sgd_lr1e-05",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      {
+        "id": "dense_mezo_sgd_lr1e-05",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      }
+    ],
+    "data_sha256": "e327d385b401260ab3290481ccbbe86301cb232451ca0d996561ad83133c2e24",
+    "code_hashes": {
+      "llama_pair/train.py": "7a7f8b595e1af7d77bf19605326034625bdd51f4b101aca5a42bdc53f6879624",
+      "llama_pair/model.py": "17fbf29f1e31217a7ea8525e380e7b7831071b764a92167b152fa942a751f4ad",
+      "llama_pair/acceptance.py": "8d2479e1cfb1c50fc824874f6e7034eff3b7a56dac3f8467e53725e58df24e40",
+      "llama_pair/zo_optimizer.py": "3bc55926d8c182f4444a50febbd4163fb01596f0b858a5f475b0e79c6871084e",
+      "llama_pair/apigen/sweep.py": "6281b2446e5bfe890f8e28e3a3247cf4a04446821d71ac4b716651d913c8481e",
+      "llama_pair/apigen/evaluate.py": "32edc468939fa912cea3aae48489d27e2f1be3b6fc73380bf521491ed910888a",
+      "llama_pair/apigen/core.py": "e93404d5b198b3247b174e319824f30c4dbe76008c0a5f4d626c46f2b53a3dc0",
+      "llama_pair/apigen/audit.py": "98f1632f6b1ee143190ef013314a96613c4088221d8b7747afd872a7c7e90c8a",
+      "raven_mezo/data.py": "0098901bd890e6624d3a909070d49e51367704bc3e4cbfc8c13e535c79a3e5b7",
+      "raven_mezo/estimators.py": "d14b067bdfcdff27fef5dac124a0cf1b1f7ced204bcbd93af8ada0d09e07ee88",
+      "raven_mezo/model.py": "7877540f49b1a946392d0d08505bcb16f0c2d1f9955455c3f9362cbcd84e2e12",
+      "raven_mezo/train.py": "a12f596920a38fd79c0a05f628e9e9d52c7ffc8fb5d86f4358e612f358f8b062",
+      "llama_pair/sweep.py": "3e4a007fb60b9af44b26a4b9e72c35023576710e7dd12c195be2637396d3a666",
+      "scripts/hd1_queue.py": "9c39cf8c72dc54206c62b89ddb52e0821e2ce2bb075e0ac87f4e8b9264fc349f"
+    },
+    "shared": {
+      "epochs": 1.0,
+      "batch_size": 16,
+      "epsilon": 0.001,
+      "warmup_fraction": 0.03,
+      "seed": 42,
+      "state_seed": 23817,
+      "zo_seed": 12345,
+      "eval_every": 1819,
+      "save_every": 1819,
+      "total_steps": 3638,
+      "checkpoints": [
+        1819,
+        3638
+      ],
+      "train_examples": 58204,
+      "eval_examples": 512,
+      "eval_state_seed": 98412,
+      "max_new_tokens": 512,
+      "weight_decay": 0,
+      "clip": 0,
+      "precision": "fp32_tf32_off",
+      "selection": "dev complete call exact; also report recovered exact and format compliance"
+    },
+    "starts_from": "released snapshots for every run; no GSM8K or cross-LR warm start"
+  },
+  "queue_status": {
+    "time": "2026-12-01T10:09:49.216602+08:00",
+    "phase": "checking_gpus",
+    "gpus": [
+      {
+        "index": 0,
+        "uuid": "GPU-374d4d27-addf-f8d3-9472-bf363f675ff7",
+        "memory_mib": 18845,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-a7d8d83d-dd84-a3db-8ae4-7d5192975998",
+        "memory_mib": 18845,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-8bafcb51-6263-ae48-b7ad-73b50b164616",
+        "memory_mib": 18845,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-c1a0da77-db98-0ce7-cdfe-d3cff108fdee",
+        "memory_mib": 18845,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-d8c69c65-75e4-68e8-655b-f2d77c1f61d0",
+        "memory_mib": 0,
+        "utilization": 0,
+        "active": false,
+        "idle": true
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-26257d9d-5db9-d08c-d116-33a62856aaca",
+        "memory_mib": 8965,
+        "utilization": 99,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-bf643af5-a028-c222-f3a2-86f017db02e2",
+        "memory_mib": 21181,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-640eb789-bc19-eab0-e624-ac4a791ee65d",
+        "memory_mib": 21181,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      }
+    ],
+    "ready": [],
+    "launched": 13,
+    "completed": 9
+  },
+  "queue_exit": null,
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-374d4d27-addf-f8d3-9472-bf363f675ff7",
+      "memory_mib": 18845,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-a7d8d83d-dd84-a3db-8ae4-7d5192975998",
+      "memory_mib": 18845,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-8bafcb51-6263-ae48-b7ad-73b50b164616",
+      "memory_mib": 18845,
+      "utilization": 96,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-c1a0da77-db98-0ce7-cdfe-d3cff108fdee",
+      "memory_mib": 18845,
+      "utilization": 96,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-d8c69c65-75e4-68e8-655b-f2d77c1f61d0",
+      "memory_mib": 0,
+      "utilization": 0,
+      "active": false,
+      "idle": true
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-26257d9d-5db9-d08c-d116-33a62856aaca",
+      "memory_mib": 8965,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-bf643af5-a028-c222-f3a2-86f017db02e2",
+      "memory_mib": 21181,
+      "utilization": 95,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-640eb789-bc19-eab0-e624-ac4a791ee65d",
+      "memory_mib": 21181,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    }
+  ],
+  "jobs": [
+    {
+      "job": {
+        "id": "recurrent_full_adam_lr3e-06",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "time": "2026-12-01T09:51:17.506215+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "recurrent_full_adam_lr3e-06",
+          "family": "recurrent",
+          "mode": "full",
+          "optimizer": "adam",
+          "lr": 3e-06,
+          "momentum": 0.0,
+          "gpu_count": 2,
+          "activation_checkpointing": true
+        },
+        "gpus": "0,1"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.779947833690626,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 0.12046902360525245,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 0.09544486724472433,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 447,
+            "valid_call_format": 447,
+            "exact": 329,
+            "ordered_exact": 329,
+            "names_exact": 421,
+            "all_names_available": 437,
+            "recovered_exact": 329
+          },
+          "rates": {
+            "strict_json": 0.873046875,
+            "valid_call_format": 0.873046875,
+            "exact": 0.642578125,
+            "ordered_exact": 0.642578125,
+            "names_exact": 0.822265625,
+            "all_names_available": 0.853515625,
+            "recovered_exact": 0.642578125
+          },
+          "stop_reasons": {
+            "complete_json": 447,
+            "eos": 62,
+            "max_new_tokens": 3
+          },
+          "mean_generated_tokens": 40.548828125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 188,
+              "names_exact": 230
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 141,
+              "names_exact": 191
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_full_adam_lr3e-06/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 447,
+              "extracted_names_exact": 421,
+              "extracted_calls_exact": 329
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.873046875,
+              "extracted_names_exact": 0.822265625,
+              "extracted_calls_exact": 0.642578125
+            },
+            "extraction_errors": {
+              "invalid_response_keys": 57,
+              "no_complete_json": 8
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 471,
+            "valid_call_format": 471,
+            "exact": 350,
+            "ordered_exact": 350,
+            "names_exact": 451,
+            "all_names_available": 463,
+            "recovered_exact": 350
+          },
+          "rates": {
+            "strict_json": 0.919921875,
+            "valid_call_format": 0.919921875,
+            "exact": 0.68359375,
+            "ordered_exact": 0.68359375,
+            "names_exact": 0.880859375,
+            "all_names_available": 0.904296875,
+            "recovered_exact": 0.68359375
+          },
+          "stop_reasons": {
+            "complete_json": 471,
+            "eos": 34,
+            "max_new_tokens": 7
+          },
+          "mean_generated_tokens": 44.03125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 195,
+              "names_exact": 239
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 155,
+              "names_exact": 212
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_full_adam_lr3e-06/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 471,
+              "extracted_names_exact": 451,
+              "extracted_calls_exact": 350
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.919921875,
+              "extracted_names_exact": 0.880859375,
+              "extracted_calls_exact": 0.68359375
+            },
+            "extraction_errors": {
+              "invalid_response_keys": 38,
+              "no_complete_json": 3
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 8.500991782374611e-10,
+        "seconds": 8.435195159167051,
+        "peak_memory_bytes": 14850554368,
+        "loss": 0.10031138887643465,
+        "loss_kind": "unperturbed",
+        "grad_norm": 4.508206844329834,
+        "target_tokens": 687
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 3.6460413932800293,
+        "grad_max": 93.24581909179688,
+        "peak_gib": 15.588017463684082,
+        "recent_loss_mean": 0.10707004871059325,
+        "recent_step_seconds_median": 8.497414777055383
+      }
+    },
+    {
+      "job": {
+        "id": "dense_full_adam_lr3e-06",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "time": "2026-12-01T07:46:31.692158+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "dense_full_adam_lr3e-06",
+          "family": "dense",
+          "mode": "full",
+          "optimizer": "adam",
+          "lr": 3e-06,
+          "momentum": 0.0,
+          "gpu_count": 2,
+          "activation_checkpointing": true
+        },
+        "gpus": "2,3"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.7759956603354596,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 0.1203663777518279,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 0.09701598492080968,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 438,
+            "valid_call_format": 438,
+            "exact": 324,
+            "ordered_exact": 324,
+            "names_exact": 412,
+            "all_names_available": 428,
+            "recovered_exact": 324
+          },
+          "rates": {
+            "strict_json": 0.85546875,
+            "valid_call_format": 0.85546875,
+            "exact": 0.6328125,
+            "ordered_exact": 0.6328125,
+            "names_exact": 0.8046875,
+            "all_names_available": 0.8359375,
+            "recovered_exact": 0.6328125
+          },
+          "stop_reasons": {
+            "complete_json": 438,
+            "eos": 68,
+            "max_new_tokens": 6
+          },
+          "mean_generated_tokens": 43.125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 188,
+              "names_exact": 227
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 136,
+              "names_exact": 185
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_full_adam_lr3e-06/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 438,
+              "extracted_names_exact": 412,
+              "extracted_calls_exact": 324
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.85546875,
+              "extracted_names_exact": 0.8046875,
+              "extracted_calls_exact": 0.6328125
+            },
+            "extraction_errors": {
+              "invalid_response_keys": 60,
+              "no_complete_json": 14
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 468,
+            "valid_call_format": 468,
+            "exact": 357,
+            "ordered_exact": 357,
+            "names_exact": 445,
+            "all_names_available": 460,
+            "recovered_exact": 357
+          },
+          "rates": {
+            "strict_json": 0.9140625,
+            "valid_call_format": 0.9140625,
+            "exact": 0.697265625,
+            "ordered_exact": 0.697265625,
+            "names_exact": 0.869140625,
+            "all_names_available": 0.8984375,
+            "recovered_exact": 0.697265625
+          },
+          "stop_reasons": {
+            "complete_json": 468,
+            "max_new_tokens": 10,
+            "eos": 34
+          },
+          "mean_generated_tokens": 46.71484375,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 199,
+              "names_exact": 239
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 158,
+              "names_exact": 206
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_full_adam_lr3e-06/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 468,
+              "extracted_names_exact": 445,
+              "extracted_calls_exact": 357
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.9140625,
+              "extracted_names_exact": 0.869140625,
+              "extracted_calls_exact": 0.697265625
+            },
+            "extraction_errors": {
+              "no_complete_json": 7,
+              "invalid_response_keys": 37
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 8.500991782374611e-10,
+        "seconds": 6.785001929849386,
+        "peak_memory_bytes": 15279181824,
+        "loss": 0.08829507465634379,
+        "loss_kind": "unperturbed",
+        "grad_norm": 2.5160977840423584,
+        "target_tokens": 687
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 3.1631383895874023,
+        "grad_max": 46.970516204833984,
+        "peak_gib": 14.385396957397461,
+        "recent_loss_mean": 0.10804099271575979,
+        "recent_step_seconds_median": 6.820501666516066
+      }
+    },
+    {
+      "job": {
+        "id": "recurrent_mezo_sgd_lr1e-06",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "time": "2026-12-01T03:50:27.315301+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "recurrent_mezo_sgd_lr1e-06",
+          "family": "recurrent",
+          "mode": "mezo",
+          "optimizer": "sgd",
+          "lr": 1e-06,
+          "momentum": 0.0,
+          "gpu_count": 1,
+          "activation_checkpointing": false
+        },
+        "gpus": "4"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.779947833690626,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 2.0520420868625155,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 1.9411998632470446,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 182,
+            "valid_call_format": 51,
+            "exact": 9,
+            "ordered_exact": 9,
+            "names_exact": 21,
+            "all_names_available": 39,
+            "recovered_exact": 9
+          },
+          "rates": {
+            "strict_json": 0.35546875,
+            "valid_call_format": 0.099609375,
+            "exact": 0.017578125,
+            "ordered_exact": 0.017578125,
+            "names_exact": 0.041015625,
+            "all_names_available": 0.076171875,
+            "recovered_exact": 0.017578125
+          },
+          "stop_reasons": {
+            "eos": 286,
+            "complete_json": 182,
+            "max_new_tokens": 44
+          },
+          "mean_generated_tokens": 89.408203125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 6,
+              "names_exact": 13
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 3,
+              "names_exact": 8
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_mezo_sgd_lr1e-06/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 51,
+              "extracted_names_exact": 21,
+              "extracted_calls_exact": 9
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.099609375,
+              "extracted_names_exact": 0.041015625,
+              "extracted_calls_exact": 0.017578125
+            },
+            "extraction_errors": {
+              "no_complete_json": 189,
+              "invalid_call_keys": 99,
+              "invalid_response_keys": 168,
+              "tool_calls_not_list": 4,
+              "invalid_call_types": 1
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 112,
+            "valid_call_format": 42,
+            "exact": 10,
+            "ordered_exact": 10,
+            "names_exact": 24,
+            "all_names_available": 36,
+            "recovered_exact": 10
+          },
+          "rates": {
+            "strict_json": 0.21875,
+            "valid_call_format": 0.08203125,
+            "exact": 0.01953125,
+            "ordered_exact": 0.01953125,
+            "names_exact": 0.046875,
+            "all_names_available": 0.0703125,
+            "recovered_exact": 0.01953125
+          },
+          "stop_reasons": {
+            "eos": 363,
+            "complete_json": 112,
+            "max_new_tokens": 37
+          },
+          "mean_generated_tokens": 79.169921875,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 7,
+              "names_exact": 16
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 3,
+              "names_exact": 8
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_mezo_sgd_lr1e-06/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 43,
+              "extracted_names_exact": 24,
+              "extracted_calls_exact": 10
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.083984375,
+              "extracted_names_exact": 0.046875,
+              "extracted_calls_exact": 0.01953125
+            },
+            "extraction_errors": {
+              "no_complete_json": 226,
+              "invalid_response_keys": 187,
+              "invalid_call_keys": 45,
+              "invalid_call_types": 6,
+              "tool_calls_not_list": 5
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 2.8336639274582033e-10,
+        "seconds": 2.0889591947197914,
+        "peak_memory_bytes": 7650898944,
+        "loss": 2.0236720455786026,
+        "loss_kind": "probe_mean",
+        "grad_norm": 278972.7686808891,
+        "target_tokens": 687,
+        "zo_plus_loss": 2.016176754036672,
+        "zo_minus_loss": 2.0311673371205337,
+        "zo_coefficient": -7.495291541930849,
+        "zo_direction_seed": 3637023256
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 530647.4307243187,
+        "grad_max": 4422429.01314898,
+        "peak_gib": 7.125499725341797,
+        "recent_loss_mean": 2.001913652394133,
+        "recent_step_seconds_median": 2.0888052489608526
+      }
+    },
+    {
+      "job": {
+        "id": "dense_mezo_sgd_lr1e-06",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "time": "2026-12-01T02:24:36.502007+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "dense_mezo_sgd_lr1e-06",
+          "family": "dense",
+          "mode": "mezo",
+          "optimizer": "sgd",
+          "lr": 1e-06,
+          "momentum": 0.0,
+          "gpu_count": 1,
+          "activation_checkpointing": false
+        },
+        "gpus": "5"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.7759956603354596,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 2.1436685309516403,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 2.035609194912736,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 350,
+            "valid_call_format": 0,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.68359375,
+            "valid_call_format": 0.0,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "complete_json": 359,
+            "max_new_tokens": 137,
+            "eos": 16
+          },
+          "mean_generated_tokens": 159.6484375,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_mezo_sgd_lr1e-06/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 0,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.0,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "invalid_call_keys": 355,
+              "no_complete_json": 139,
+              "invalid_response_keys": 17,
+              "invalid_call_types": 1
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 354,
+            "valid_call_format": 0,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.69140625,
+            "valid_call_format": 0.0,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "complete_json": 358,
+            "max_new_tokens": 136,
+            "eos": 18
+          },
+          "mean_generated_tokens": 156.693359375,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_mezo_sgd_lr1e-06/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 0,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.0,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "invalid_call_keys": 352,
+              "no_complete_json": 138,
+              "invalid_response_keys": 21,
+              "invalid_call_types": 1
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 2.8336639274582033e-10,
+        "seconds": 1.3151033371686935,
+        "peak_memory_bytes": 8103916544,
+        "loss": 2.0911459138473223,
+        "loss_kind": "probe_mean",
+        "grad_norm": 244824.61085003006,
+        "target_tokens": 687,
+        "zo_plus_loss": 2.0848214928239717,
+        "zo_minus_loss": 2.097470334870673,
+        "zo_coefficient": -6.324421023350624,
+        "zo_direction_seed": 3637023256
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 520227.37192766473,
+        "grad_max": 4558898.46715506,
+        "peak_gib": 7.547405242919922,
+        "recent_loss_mean": 2.089060381030552,
+        "recent_step_seconds_median": 1.3716242369264364
+      }
+    },
+    {
+      "job": {
+        "id": "recurrent_full_adam_lr1e-05",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "time": "2026-12-01T09:48:43.621705+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "recurrent_full_adam_lr1e-05",
+          "family": "recurrent",
+          "mode": "full",
+          "optimizer": "adam",
+          "lr": 1e-05,
+          "momentum": 0.0,
+          "gpu_count": 2,
+          "activation_checkpointing": true
+        },
+        "gpus": "6,7"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.779947833690626,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 0.08419208498418507,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 0.05939428822029474,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 501,
+            "valid_call_format": 501,
+            "exact": 380,
+            "ordered_exact": 380,
+            "names_exact": 478,
+            "all_names_available": 496,
+            "recovered_exact": 380
+          },
+          "rates": {
+            "strict_json": 0.978515625,
+            "valid_call_format": 0.978515625,
+            "exact": 0.7421875,
+            "ordered_exact": 0.7421875,
+            "names_exact": 0.93359375,
+            "all_names_available": 0.96875,
+            "recovered_exact": 0.7421875
+          },
+          "stop_reasons": {
+            "complete_json": 501,
+            "eos": 9,
+            "max_new_tokens": 2
+          },
+          "mean_generated_tokens": 39.85546875,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 205,
+              "names_exact": 250
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 175,
+              "names_exact": 228
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_full_adam_lr1e-05/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 501,
+              "extracted_names_exact": 478,
+              "extracted_calls_exact": 380
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.978515625,
+              "extracted_names_exact": 0.93359375,
+              "extracted_calls_exact": 0.7421875
+            },
+            "extraction_errors": {
+              "invalid_response_keys": 10,
+              "no_complete_json": 1
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 508,
+            "valid_call_format": 508,
+            "exact": 408,
+            "ordered_exact": 408,
+            "names_exact": 496,
+            "all_names_available": 507,
+            "recovered_exact": 408
+          },
+          "rates": {
+            "strict_json": 0.9921875,
+            "valid_call_format": 0.9921875,
+            "exact": 0.796875,
+            "ordered_exact": 0.796875,
+            "names_exact": 0.96875,
+            "all_names_available": 0.990234375,
+            "recovered_exact": 0.796875
+          },
+          "stop_reasons": {
+            "complete_json": 508,
+            "eos": 4
+          },
+          "mean_generated_tokens": 37.513671875,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 215,
+              "names_exact": 253
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 193,
+              "names_exact": 243
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_full_adam_lr1e-05/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 508,
+              "extracted_names_exact": 496,
+              "extracted_calls_exact": 408
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.9921875,
+              "extracted_names_exact": 0.96875,
+              "extracted_calls_exact": 0.796875
+            },
+            "extraction_errors": {
+              "invalid_response_keys": 4
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 2.8336639274582037e-09,
+        "seconds": 8.426439978182316,
+        "peak_memory_bytes": 14850742784,
+        "loss": 0.06622695868009032,
+        "loss_kind": "unperturbed",
+        "grad_norm": 1.6018140316009521,
+        "target_tokens": 687
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 2.4719573259353638,
+        "grad_max": 62.56794738769531,
+        "peak_gib": 15.588017463684082,
+        "recent_loss_mean": 0.06258100418820504,
+        "recent_step_seconds_median": 8.492740703746676
+      }
+    },
+    {
+      "job": {
+        "id": "dense_full_adam_lr1e-05",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "time": "2026-12-01T07:51:10.550168+08:00",
+        "phase": "training",
+        "job": {
+          "id": "dense_full_adam_lr1e-05",
+          "family": "dense",
+          "mode": "full",
+          "optimizer": "adam",
+          "lr": 1e-05,
+          "momentum": 0.0,
+          "gpu_count": 2,
+          "activation_checkpointing": true
+        },
+        "gpus": "2,3"
+      },
+      "exit_code": null,
+      "steps": 1171,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.7759956603354596,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [],
+      "last_train": {
+        "event": "train",
+        "step": 1171,
+        "lr": 6.9934825729668465e-06,
+        "seconds": 6.715718299150467,
+        "peak_memory_bytes": 15259227136,
+        "loss": 0.05443053797353059,
+        "loss_kind": "unperturbed",
+        "grad_norm": 2.681191921234131,
+        "target_tokens": 629
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 3.254120111465454,
+        "grad_max": 46.970516204833984,
+        "peak_gib": 14.385396957397461,
+        "recent_loss_mean": 0.08964833438254573,
+        "recent_step_seconds_median": 6.857250748202205
+      }
+    },
+    {
+      "job": {
+        "id": "recurrent_mezo_sgd_lr3e-06",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "time": "2026-12-01T06:44:23.356666+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "recurrent_mezo_sgd_lr3e-06",
+          "family": "recurrent",
+          "mode": "mezo",
+          "optimizer": "sgd",
+          "lr": 3e-06,
+          "momentum": 0.0,
+          "gpu_count": 1,
+          "activation_checkpointing": false
+        },
+        "gpus": "5"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.779947833690626,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 1.7259603377261352,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 1.6121269349567422,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 138,
+            "valid_call_format": 7,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 7,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.26953125,
+            "valid_call_format": 0.013671875,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.013671875,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "eos": 331,
+            "complete_json": 138,
+            "max_new_tokens": 43
+          },
+          "mean_generated_tokens": 76.482421875,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_mezo_sgd_lr3e-06/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 7,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.013671875,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "invalid_response_keys": 259,
+              "no_complete_json": 208,
+              "tool_calls_not_list": 31,
+              "invalid_call_keys": 3,
+              "invalid_call_types": 4
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 119,
+            "valid_call_format": 4,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 4,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.232421875,
+            "valid_call_format": 0.0078125,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0078125,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "eos": 346,
+            "complete_json": 119,
+            "max_new_tokens": 47
+          },
+          "mean_generated_tokens": 82.3203125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_mezo_sgd_lr3e-06/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 5,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.009765625,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "no_complete_json": 216,
+              "invalid_response_keys": 264,
+              "tool_calls_not_list": 14,
+              "invalid_call_types": 7,
+              "invalid_call_keys": 6
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 8.500991782374611e-10,
+        "seconds": 2.826371729373932,
+        "peak_memory_bytes": 7650898944,
+        "loss": 1.7170405950088168,
+        "loss_kind": "probe_mean",
+        "grad_norm": 430214.1588629103,
+        "target_tokens": 687,
+        "zo_plus_loss": 1.7054818304692119,
+        "zo_minus_loss": 1.7285993595484217,
+        "zo_coefficient": -11.558764539604915,
+        "zo_direction_seed": 3637023256
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 392062.7850414893,
+        "grad_max": 3668832.3230044614,
+        "peak_gib": 7.125499725341797,
+        "recent_loss_mean": 1.6787399581493054,
+        "recent_step_seconds_median": 2.844855820760131
+      }
+    },
+    {
+      "job": {
+        "id": "dense_mezo_sgd_lr3e-06",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "time": "2026-12-01T05:41:01.594572+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "dense_mezo_sgd_lr3e-06",
+          "family": "dense",
+          "mode": "mezo",
+          "optimizer": "sgd",
+          "lr": 3e-06,
+          "momentum": 0.0,
+          "gpu_count": 1,
+          "activation_checkpointing": false
+        },
+        "gpus": "4"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.7759956603354596,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 1.7775221896198268,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 1.6480771225629556,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 328,
+            "valid_call_format": 0,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.640625,
+            "valid_call_format": 0.0,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "complete_json": 329,
+            "max_new_tokens": 103,
+            "eos": 80
+          },
+          "mean_generated_tokens": 126.53125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_mezo_sgd_lr3e-06/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 0,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.0,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "invalid_call_keys": 318,
+              "no_complete_json": 144,
+              "invalid_response_keys": 45,
+              "tool_calls_not_list": 5
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 320,
+            "valid_call_format": 0,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.625,
+            "valid_call_format": 0.0,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "complete_json": 321,
+            "max_new_tokens": 91,
+            "eos": 100
+          },
+          "mean_generated_tokens": 116.0625,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_mezo_sgd_lr3e-06/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 0,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.0,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "invalid_call_keys": 294,
+              "no_complete_json": 150,
+              "invalid_response_keys": 53,
+              "tool_calls_not_list": 15
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 8.500991782374611e-10,
+        "seconds": 1.0579741783440113,
+        "peak_memory_bytes": 8103916544,
+        "loss": 1.7136545278446471,
+        "loss_kind": "probe_mean",
+        "grad_norm": 210882.9161931149,
+        "target_tokens": 687,
+        "zo_plus_loss": 1.7082069041600567,
+        "zo_minus_loss": 1.7191021515292373,
+        "zo_coefficient": -5.447623684590286,
+        "zo_direction_seed": 3637023256
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 418110.013307036,
+        "grad_max": 3909041.3559314897,
+        "peak_gib": 7.547405242919922,
+        "recent_loss_mean": 1.7046807737566816,
+        "recent_step_seconds_median": 1.0776473339647055
+      }
+    },
+    {
+      "job": {
+        "id": "recurrent_full_adam_lr1e-06",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "time": "2026-12-01T09:51:46.471130+08:00",
+        "phase": "training",
+        "job": {
+          "id": "recurrent_full_adam_lr1e-06",
+          "family": "recurrent",
+          "mode": "full",
+          "optimizer": "adam",
+          "lr": 1e-06,
+          "momentum": 0.0,
+          "gpu_count": 2,
+          "activation_checkpointing": true
+        },
+        "gpus": "6,7"
+      },
+      "exit_code": null,
+      "steps": 119,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.779947833690626,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [],
+      "last_train": {
+        "event": "train",
+        "step": 119,
+        "lr": 9.974497024652875e-07,
+        "seconds": 8.455159224569798,
+        "peak_memory_bytes": 14856796160,
+        "loss": 1.4394739381968975,
+        "loss_kind": "unperturbed",
+        "grad_norm": 10.009223937988281,
+        "target_tokens": 561
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 12.301279067993164,
+        "grad_max": 64.59571838378906,
+        "peak_gib": 14.512971878051758,
+        "recent_loss_mean": 1.5483098726719617,
+        "recent_step_seconds_median": 8.544824682176113
+      }
+    },
+    {
+      "job": {
+        "id": "dense_full_adam_lr1e-06",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "time": "2026-12-01T09:54:47.091935+08:00",
+        "phase": "training",
+        "job": {
+          "id": "dense_full_adam_lr1e-06",
+          "family": "dense",
+          "mode": "full",
+          "optimizer": "adam",
+          "lr": 1e-06,
+          "momentum": 0.0,
+          "gpu_count": 2,
+          "activation_checkpointing": true
+        },
+        "gpus": "0,1"
+      },
+      "exit_code": null,
+      "steps": 121,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.7759956603354596,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [],
+      "last_train": {
+        "event": "train",
+        "step": 121,
+        "lr": 9.96882969679796e-07,
+        "seconds": 6.835670851171017,
+        "peak_memory_bytes": 15332186624,
+        "loss": 1.438878394663334,
+        "loss_kind": "unperturbed",
+        "grad_norm": 9.982070922851562,
+        "target_tokens": 600
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 11.900762557983398,
+        "grad_max": 46.970516204833984,
+        "peak_gib": 14.303653717041016,
+        "recent_loss_mean": 1.568428991883993,
+        "recent_step_seconds_median": 6.853211836889386
+      }
+    },
+    {
+      "job": {
+        "id": "recurrent_mezo_sgd_lr3e-07",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-07,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "time": "2026-12-01T10:08:43.930563+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "recurrent_mezo_sgd_lr3e-07",
+          "family": "recurrent",
+          "mode": "mezo",
+          "optimizer": "sgd",
+          "lr": 3e-07,
+          "momentum": 0.0,
+          "gpu_count": 1,
+          "activation_checkpointing": false
+        },
+        "gpus": "4"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.779947833690626,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 2.385627727941548,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 2.3181403469896167,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 286,
+            "valid_call_format": 0,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.55859375,
+            "valid_call_format": 0.0,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "complete_json": 328,
+            "max_new_tokens": 98,
+            "eos": 86
+          },
+          "mean_generated_tokens": 158.26953125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_mezo_sgd_lr3e-07/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 0,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.0,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "invalid_response_keys": 391,
+              "invalid_call_keys": 24,
+              "no_complete_json": 97
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 303,
+            "valid_call_format": 0,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 0
+          },
+          "rates": {
+            "strict_json": 0.591796875,
+            "valid_call_format": 0.0,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.0
+          },
+          "stop_reasons": {
+            "eos": 112,
+            "complete_json": 310,
+            "max_new_tokens": 90
+          },
+          "mean_generated_tokens": 138.818359375,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "recurrent",
+          "source": {
+            "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+            "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+            "parameters": 1385228288
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/recurrent_mezo_sgd_lr3e-07/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 1,
+              "extracted_names_exact": 0,
+              "extracted_calls_exact": 0
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.001953125,
+              "extracted_names_exact": 0.0,
+              "extracted_calls_exact": 0.0
+            },
+            "extraction_errors": {
+              "no_complete_json": 100,
+              "invalid_call_keys": 48,
+              "invalid_response_keys": 363
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 8.50099178237461e-11,
+        "seconds": 2.085550233721733,
+        "peak_memory_bytes": 7650898944,
+        "loss": 2.3883550718882196,
+        "loss_kind": "probe_mean",
+        "grad_norm": 122823.95690172706,
+        "target_tokens": 687,
+        "zo_plus_loss": 2.3916550404466745,
+        "zo_minus_loss": 2.385055103329765,
+        "zo_coefficient": 3.2999685584547134,
+        "zo_direction_seed": 3637023256
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 690901.3627872826,
+        "grad_max": 4754020.595275792,
+        "peak_gib": 7.125499725341797,
+        "recent_loss_mean": 2.3765498371096654,
+        "recent_step_seconds_median": 2.084135351702571
+      }
+    },
+    {
+      "job": {
+        "id": "dense_mezo_sgd_lr3e-07",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 3e-07,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "time": "2026-12-01T09:01:46.149768+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "dense_mezo_sgd_lr3e-07",
+          "family": "dense",
+          "mode": "mezo",
+          "optimizer": "sgd",
+          "lr": 3e-07,
+          "momentum": 0.0,
+          "gpu_count": 1,
+          "activation_checkpointing": false
+        },
+        "gpus": "5"
+      },
+      "exit_code": "0",
+      "steps": 3638,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.7759956603354596,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 1819,
+          "loss": 2.4653394987053314,
+          "target_tokens": 19646,
+          "examples": 512
+        },
+        {
+          "event": "eval",
+          "step": 3638,
+          "loss": 2.4058873833748833,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [
+        {
+          "step": 1819,
+          "examples": 512,
+          "counts": {
+            "strict_json": 161,
+            "valid_call_format": 1,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 2
+          },
+          "rates": {
+            "strict_json": 0.314453125,
+            "valid_call_format": 0.001953125,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.00390625
+          },
+          "stop_reasons": {
+            "complete_json": 290,
+            "max_new_tokens": 156,
+            "eos": 66
+          },
+          "mean_generated_tokens": 209.939453125,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_mezo_sgd_lr3e-07/train/step_001819",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 61,
+              "extracted_names_exact": 23,
+              "extracted_calls_exact": 2
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.119140625,
+              "extracted_names_exact": 0.044921875,
+              "extracted_calls_exact": 0.00390625
+            },
+            "extraction_errors": {
+              "invalid_call_keys": 188,
+              "no_complete_json": 156,
+              "invalid_response_keys": 98,
+              "invalid_call_types": 9
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        },
+        {
+          "step": 3638,
+          "examples": 512,
+          "counts": {
+            "strict_json": 202,
+            "valid_call_format": 0,
+            "exact": 0,
+            "ordered_exact": 0,
+            "names_exact": 0,
+            "all_names_available": 0,
+            "recovered_exact": 2
+          },
+          "rates": {
+            "strict_json": 0.39453125,
+            "valid_call_format": 0.0,
+            "exact": 0.0,
+            "ordered_exact": 0.0,
+            "names_exact": 0.0,
+            "all_names_available": 0.0,
+            "recovered_exact": 0.00390625
+          },
+          "stop_reasons": {
+            "complete_json": 300,
+            "max_new_tokens": 156,
+            "eos": 56
+          },
+          "mean_generated_tokens": 203.427734375,
+          "by_reference_calls": {
+            "zero": {
+              "examples": 0,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "one": {
+              "examples": 261,
+              "exact": 0,
+              "names_exact": 0
+            },
+            "multiple": {
+              "examples": 251,
+              "exact": 0,
+              "names_exact": 0
+            }
+          },
+          "complete": true,
+          "family": "dense",
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "scoring": "apigen_calls_v1",
+          "checkpoint": "/autodl-fs/data/zhangyuxuan/RavenMeZO/studies/apigen_sweep_20261201/runs/dense_mezo_sgd_lr3e-07/train/step_003638",
+          "zero_shot": true,
+          "format_audit": {
+            "examples": 512,
+            "counts": {
+              "valid_extracted_call_format": 45,
+              "extracted_names_exact": 13,
+              "extracted_calls_exact": 2
+            },
+            "rates": {
+              "valid_extracted_call_format": 0.087890625,
+              "extracted_names_exact": 0.025390625,
+              "extracted_calls_exact": 0.00390625
+            },
+            "extraction_errors": {
+              "invalid_call_keys": 225,
+              "no_complete_json": 159,
+              "invalid_response_keys": 75,
+              "invalid_call_types": 8
+            },
+            "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+          }
+        }
+      ],
+      "last_train": {
+        "event": "train",
+        "step": 3638,
+        "lr": 8.50099178237461e-11,
+        "seconds": 1.351009201258421,
+        "peak_memory_bytes": 8103916544,
+        "loss": 2.4443127494712065,
+        "loss_kind": "probe_mean",
+        "grad_norm": 183300.627554206,
+        "target_tokens": 687,
+        "zo_plus_loss": 2.439577644048299,
+        "zo_minus_loss": 2.449047854894114,
+        "zo_coefficient": -4.7351054229074485,
+        "zo_direction_seed": 3637023256
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 653547.7006797324,
+        "grad_max": 4754842.662641333,
+        "peak_gib": 7.547405242919922,
+        "recent_loss_mean": 2.459322208035924,
+        "recent_step_seconds_median": 1.369117807596922
+      }
+    },
+    {
+      "job": {
+        "id": "recurrent_full_adam_lr3e-05",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "phase": "pending"
+      },
+      "exit_code": null,
+      "steps": 0,
+      "evals": [],
+      "generation": [],
+      "last_train": null,
+      "nonfinite": []
+    },
+    {
+      "job": {
+        "id": "dense_full_adam_lr3e-05",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "status": {
+        "phase": "pending"
+      },
+      "exit_code": null,
+      "steps": 0,
+      "evals": [],
+      "generation": [],
+      "last_train": null,
+      "nonfinite": []
+    },
+    {
+      "job": {
+        "id": "recurrent_mezo_sgd_lr1e-05",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "time": "2026-12-01T09:06:21.890506+08:00",
+        "phase": "training",
+        "job": {
+          "id": "recurrent_mezo_sgd_lr1e-05",
+          "family": "recurrent",
+          "mode": "mezo",
+          "optimizer": "sgd",
+          "lr": 1e-05,
+          "momentum": 0.0,
+          "gpu_count": 1,
+          "activation_checkpointing": false
+        },
+        "gpus": "5"
+      },
+      "exit_code": null,
+      "steps": 1228,
+      "evals": [
+        {
+          "event": "eval",
+          "step": 0,
+          "loss": 2.779947833690626,
+          "target_tokens": 19646,
+          "examples": 512
+        }
+      ],
+      "generation": [],
+      "last_train": {
+        "event": "train",
+        "step": 1228,
+        "lr": 6.8319637291017295e-06,
+        "seconds": 2.899229072034359,
+        "peak_memory_bytes": 7650896896,
+        "loss": 13.201123569708741,
+        "loss_kind": "probe_mean",
+        "grad_norm": 3795984.7996127303,
+        "target_tokens": 537,
+        "zo_plus_loss": 13.099129675042917,
+        "zo_minus_loss": 13.303117464374566,
+        "zo_coefficient": -101.99389466582431,
+        "zo_direction_seed": 1227016026
+      },
+      "nonfinite": [],
+      "training_statistics": {
+        "grad_median": 1928951.0329625807,
+        "grad_max": 19036215.008393195,
+        "peak_gib": 7.125499725341797,
+        "recent_loss_mean": 13.451308873084956,
+        "recent_step_seconds_median": 3.0412550773471594
+      }
+    },
+    {
+      "job": {
+        "id": "dense_mezo_sgd_lr1e-05",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "status": {
+        "phase": "pending"
+      },
+      "exit_code": null,
+      "steps": 0,
+      "evals": [],
+      "generation": [],
+      "last_train": null,
+      "nonfinite": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-01T11:19:34.438420+08:00",
+  "phase": "waiting_for_training_dispatch",
+  "pending": [
+    "dense_full_adam_lr3e-05",
+    "recurrent_full_adam_lr3e-05",
+    "dense_mezo_sgd_lr3e-06_eps1e-04_20k",
+    "recurrent_mezo_sgd_lr3e-06_eps1e-04_20k"
+  ]
+}

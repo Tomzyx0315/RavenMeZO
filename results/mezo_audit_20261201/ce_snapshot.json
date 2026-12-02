@@ -1,0 +1,295 @@
+{
+  "time": "2026-12-01T10:41:21.264181",
+  "jobs": [
+    {
+      "id": "recurrent_full_adam_lr3e-06",
+      "family": "recurrent",
+      "mode": "full",
+      "lr": 3e-06,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.779947833690626
+        },
+        {
+          "step": 1819,
+          "loss": 0.12046902360525245
+        },
+        {
+          "step": 3638,
+          "loss": 0.09544486724472433
+        }
+      ]
+    },
+    {
+      "id": "dense_full_adam_lr3e-06",
+      "family": "dense",
+      "mode": "full",
+      "lr": 3e-06,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.7759956603354596
+        },
+        {
+          "step": 1819,
+          "loss": 0.1203663777518279
+        },
+        {
+          "step": 3638,
+          "loss": 0.09701598492080968
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_sgd_lr1e-06",
+      "family": "recurrent",
+      "mode": "mezo",
+      "lr": 1e-06,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.779947833690626
+        },
+        {
+          "step": 1819,
+          "loss": 2.0520420868625155
+        },
+        {
+          "step": 3638,
+          "loss": 1.9411998632470446
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_sgd_lr1e-06",
+      "family": "dense",
+      "mode": "mezo",
+      "lr": 1e-06,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.7759956603354596
+        },
+        {
+          "step": 1819,
+          "loss": 2.1436685309516403
+        },
+        {
+          "step": 3638,
+          "loss": 2.035609194912736
+        }
+      ]
+    },
+    {
+      "id": "recurrent_full_adam_lr1e-05",
+      "family": "recurrent",
+      "mode": "full",
+      "lr": 1e-05,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.779947833690626
+        },
+        {
+          "step": 1819,
+          "loss": 0.08419208498418507
+        },
+        {
+          "step": 3638,
+          "loss": 0.05939428822029474
+        }
+      ]
+    },
+    {
+      "id": "dense_full_adam_lr1e-05",
+      "family": "dense",
+      "mode": "full",
+      "lr": 1e-05,
+      "phase": "training",
+      "step": 1428,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.7759956603354596
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_sgd_lr3e-06",
+      "family": "recurrent",
+      "mode": "mezo",
+      "lr": 3e-06,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.779947833690626
+        },
+        {
+          "step": 1819,
+          "loss": 1.7259603377261352
+        },
+        {
+          "step": 3638,
+          "loss": 1.6121269349567422
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_sgd_lr3e-06",
+      "family": "dense",
+      "mode": "mezo",
+      "lr": 3e-06,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.7759956603354596
+        },
+        {
+          "step": 1819,
+          "loss": 1.7775221896198268
+        },
+        {
+          "step": 3638,
+          "loss": 1.6480771225629556
+        }
+      ]
+    },
+    {
+      "id": "recurrent_full_adam_lr1e-06",
+      "family": "recurrent",
+      "mode": "full",
+      "lr": 1e-06,
+      "phase": "training",
+      "step": 325,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.779947833690626
+        }
+      ]
+    },
+    {
+      "id": "dense_full_adam_lr1e-06",
+      "family": "dense",
+      "mode": "full",
+      "lr": 1e-06,
+      "phase": "training",
+      "step": 378,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.7759956603354596
+        }
+      ]
+    },
+    {
+      "id": "recurrent_mezo_sgd_lr3e-07",
+      "family": "recurrent",
+      "mode": "mezo",
+      "lr": 3e-07,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.779947833690626
+        },
+        {
+          "step": 1819,
+          "loss": 2.385627727941548
+        },
+        {
+          "step": 3638,
+          "loss": 2.3181403469896167
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_sgd_lr3e-07",
+      "family": "dense",
+      "mode": "mezo",
+      "lr": 3e-07,
+      "phase": "completed",
+      "step": 3638,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.7759956603354596
+        },
+        {
+          "step": 1819,
+          "loss": 2.4653394987053314
+        },
+        {
+          "step": 3638,
+          "loss": 2.4058873833748833
+        }
+      ]
+    },
+    {
+      "id": "recurrent_full_adam_lr3e-05",
+      "family": "recurrent",
+      "mode": "full",
+      "lr": 3e-05,
+      "phase": "pending",
+      "step": 0,
+      "evals": []
+    },
+    {
+      "id": "dense_full_adam_lr3e-05",
+      "family": "dense",
+      "mode": "full",
+      "lr": 3e-05,
+      "phase": "pending",
+      "step": 0,
+      "evals": []
+    },
+    {
+      "id": "recurrent_mezo_sgd_lr1e-05",
+      "family": "recurrent",
+      "mode": "mezo",
+      "lr": 1e-05,
+      "phase": "training",
+      "step": 1819,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.779947833690626
+        },
+        {
+          "step": 1819,
+          "loss": 10.740124380614017
+        }
+      ]
+    },
+    {
+      "id": "dense_mezo_sgd_lr1e-05",
+      "family": "dense",
+      "mode": "mezo",
+      "lr": 1e-05,
+      "phase": "training",
+      "step": 1424,
+      "evals": [
+        {
+          "step": 0,
+          "loss": 2.7759956603354596
+        }
+      ]
+    }
+  ]
+}

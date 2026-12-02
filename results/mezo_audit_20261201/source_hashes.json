@@ -1,0 +1,8 @@
+{
+  "official_utils.py": "5aacfd851a0dfcc6e379a3a0aa27c4c6098485eb3cfaa72161882c3eb31c0a26",
+  "extra_directions.py": "b5f0f7c51f482c5209ddc62f08524fce5738fdd979f26b8a048b67c52c645023",
+  "LICENSE-MeZO": "b5c5b00b433c79ff8ee824a281036a1ef80b47e5853d53ee63b7626066d1e1e8",
+  "audit_mezo.py": "694b2ea9c854d7a5977c64a7fd3166b24f4623ecd1b33bddb3b8b7964bb4517d",
+  "check_objective.py": "71edf3aa3ff42ed4f87066b3ec086bec22e7fa61dec005c1480df33b92882d77",
+  "official_trainer.py": "392955ae27aefed98ae4fc9001e61d288e9a67869bca025ff613823587e48197"
+}

@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-01T10:54:36.367280+08:00",
+  "phase": "waiting_for_predecessor_dispatch",
+  "pending": [
+    "dense_full_adam_lr3e-05",
+    "recurrent_full_adam_lr3e-05"
+  ]
+}

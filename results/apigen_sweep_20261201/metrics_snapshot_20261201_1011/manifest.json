@@ -1,0 +1,67 @@
+{
+  "dense_full_adam_lr1e-05": {
+    "bytes": 277868,
+    "sha256": "22648bd07dcb44c7c146494acfc5579f211cff842a7ef44f2c63804ec6f6224c",
+    "lines": 1178
+  },
+  "dense_full_adam_lr1e-06": {
+    "bytes": 30088,
+    "sha256": "0820924f017dda8837f64d9a0bef7bc26fc468f2d901690a5687f22403fe7861",
+    "lines": 129
+  },
+  "dense_full_adam_lr3e-06": {
+    "bytes": 863714,
+    "sha256": "1d8a5bdc94bc5d0223bc2c4ea0a3a0a3ef86b418d24bfa27770eb90ad919ec24",
+    "lines": 3641
+  },
+  "dense_mezo_sgd_lr1e-06": {
+    "bytes": 1372581,
+    "sha256": "4b1d961da3fba77884d6b8b79afe4ab0c088959cd83f164bbda2352f1c2dc426",
+    "lines": 3641
+  },
+  "dense_mezo_sgd_lr3e-06": {
+    "bytes": 1375087,
+    "sha256": "e1f81938f79649a5e16ea6b3f4a08a41e0b3c47cd487b678ed380259729ac59e",
+    "lines": 3641
+  },
+  "dense_mezo_sgd_lr3e-07": {
+    "bytes": 1373419,
+    "sha256": "a341f26624b0a4e984b0560381a81ad115f00c0ee0d01d1f76dda17fcb61e8fd",
+    "lines": 3641
+  },
+  "recurrent_full_adam_lr1e-05": {
+    "bytes": 863452,
+    "sha256": "1f76532e19d6b30828127da621a07e4f52dbedd17dcc0612aa5264ec03ee1e64",
+    "lines": 3641
+  },
+  "recurrent_full_adam_lr1e-06": {
+    "bytes": 29364,
+    "sha256": "bfaba60a2115fcbe0369de8e1dada6ea886d50d95465dcc27aab813b98f42751",
+    "lines": 126
+  },
+  "recurrent_full_adam_lr3e-06": {
+    "bytes": 862995,
+    "sha256": "50359d5ca41df25a876f10445e5988943bfded31c851977b414228ec598f8d43",
+    "lines": 3641
+  },
+  "recurrent_mezo_sgd_lr1e-05": {
+    "bytes": 468237,
+    "sha256": "49f94c21e7d39844830d4f5737cc4db78e1f51a41016cc029230c15679674912",
+    "lines": 1246
+  },
+  "recurrent_mezo_sgd_lr1e-06": {
+    "bytes": 1372303,
+    "sha256": "f0b1a3712156d0f715c9bd581a4fd59157c0e54aea74a064f91f498fb8fec92f",
+    "lines": 3641
+  },
+  "recurrent_mezo_sgd_lr3e-06": {
+    "bytes": 1374366,
+    "sha256": "68b4765f7eff8d535d956d5d73dba1d505253d2c75b1e66d5277d70307ec1379",
+    "lines": 3641
+  },
+  "recurrent_mezo_sgd_lr3e-07": {
+    "bytes": 1372750,
+    "sha256": "b8bae5601685a177a0971e03abc8e2c3e0b80f4d3c1adf522ae438560d945fb1",
+    "lines": 3641
+  }
+}

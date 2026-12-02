@@ -1,0 +1,234 @@
+{
+  "reference_url": "https://github.com/princeton-nlp/MeZO/blob/main/large_models/trainer.py",
+  "reference_sha256": "392955ae27aefed98ae4fc9001e61d288e9a67869bca025ff613823587e48197",
+  "torch": "2.6.0+cu124",
+  "device": "cpu",
+  "results": [
+    {
+      "family": "dense",
+      "event": "forward",
+      "train": 3.428988774617513,
+      "repeat": 3.428988774617513,
+      "eval": 3.428988774617513,
+      "full_projection_ce": 3.4289886951446533,
+      "repeat_abs_difference": 0.0,
+      "train_eval_abs_difference": 0.0,
+      "projection_abs_difference": 7.947285984855057e-08,
+      "dropout_modules": [],
+      "frozen_parameters": 0
+    },
+    {
+      "family": "dense",
+      "event": "directions_restore",
+      "direction_max_difference": 0.0,
+      "restore_error_l2": 5.467820673730773e-07,
+      "restore_relative_error": 4.4928119569031114e-08
+    },
+    {
+      "family": "dense",
+      "event": "update",
+      "step": 0,
+      "lr": 0.0001,
+      "epsilon": 0.001,
+      "ours": {
+        "loss": 3.4531139373779296,
+        "loss_kind": "probe_mean",
+        "grad_norm": 114.14709969444195,
+        "target_tokens": 5,
+        "zo_plus_loss": 3.4519866943359374,
+        "zo_minus_loss": 3.454241180419922,
+        "zo_coefficient": -1.1272430419921875,
+        "zo_direction_seed": 12345
+      },
+      "official": {
+        "plus": 3.4519866943359374,
+        "minus": 3.454241180419922,
+        "coefficient": -1.1272430419921875,
+        "seed": 12345
+      },
+      "coefficient_abs_difference": 0.0,
+      "coefficient_relative_difference": 0.0,
+      "update_difference_l2": 4.833545997753837e-08,
+      "upstream_update_l2": 0.011414723860485396,
+      "relative_update_difference": 4.2344835116741026e-06,
+      "max_parameter_difference": 7.450580596923828e-09
+    },
+    {
+      "family": "dense",
+      "event": "update",
+      "step": 1,
+      "lr": 0.0001,
+      "epsilon": 0.001,
+      "ours": {
+        "loss": 3.4534223556518553,
+        "loss_kind": "probe_mean",
+        "grad_norm": 145.25458119529006,
+        "target_tokens": 5,
+        "zo_plus_loss": 3.451995086669922,
+        "zo_minus_loss": 3.454849624633789,
+        "zo_coefficient": -1.4272689819334605,
+        "zo_direction_seed": 1012348
+      },
+      "official": {
+        "plus": 3.451995086669922,
+        "minus": 3.454849624633789,
+        "coefficient": -1.4272689819334605,
+        "seed": 1012348
+      },
+      "coefficient_abs_difference": 0.0,
+      "coefficient_relative_difference": 0.0,
+      "update_difference_l2": 4.7010263193216576e-08,
+      "upstream_update_l2": 0.014525460589986194,
+      "relative_update_difference": 3.236404305528549e-06,
+      "max_parameter_difference": 7.450580596923828e-09
+    },
+    {
+      "family": "dense",
+      "event": "directional_derivative",
+      "examples": 2,
+      "target_tokens": 5,
+      "loss": 3.4532516479492186,
+      "exact_dot": -1.1237834971108083,
+      "fo_gradient_norm": 2.546925911271728,
+      "probes": [
+        {
+          "epsilon": 0.01,
+          "plus": 3.428398323059082,
+          "minus": 3.45396728515625,
+          "derivative": -1.2784481048583984,
+          "relative_error": 0.13762847394113298,
+          "probe_mean_bias": -0.012068843841552379
+        },
+        {
+          "epsilon": 0.001,
+          "plus": 3.4519866943359374,
+          "minus": 3.4542409896850588,
+          "derivative": -1.12714767456068,
+          "relative_error": 0.002993617061045089,
+          "probe_mean_bias": -0.00013780593872070312
+        },
+        {
+          "epsilon": 0.0001,
+          "plus": 3.453137969970703,
+          "minus": 3.45336275100708,
+          "derivative": -1.1239051818834334,
+          "relative_error": 0.00010828133082389209,
+          "probe_mean_bias": -1.2874603267931661e-06
+        }
+      ]
+    },
+    {
+      "family": "recurrent",
+      "event": "forward",
+      "train": 3.709548314412435,
+      "repeat": 3.709548314412435,
+      "eval": 3.709548314412435,
+      "full_projection_ce": 3.709548234939575,
+      "repeat_abs_difference": 0.0,
+      "train_eval_abs_difference": 0.0,
+      "projection_abs_difference": 7.947285984855057e-08,
+      "dropout_modules": [],
+      "frozen_parameters": 0
+    },
+    {
+      "family": "recurrent",
+      "event": "directions_restore",
+      "direction_max_difference": 0.0,
+      "restore_error_l2": 1.7099604826472293e-06,
+      "restore_relative_error": 5.831123248519499e-08
+    },
+    {
+      "family": "recurrent",
+      "event": "update",
+      "step": 0,
+      "lr": 0.0001,
+      "epsilon": 0.001,
+      "ours": {
+        "loss": 3.538087558746338,
+        "loss_kind": "probe_mean",
+        "grad_norm": 1110.3818737231188,
+        "target_tokens": 5,
+        "zo_plus_loss": 3.548802375793457,
+        "zo_minus_loss": 3.5273727416992187,
+        "zo_coefficient": 10.714817047119185,
+        "zo_direction_seed": 12345
+      },
+      "official": {
+        "plus": 3.5488027572631835,
+        "minus": 3.5273727416992187,
+        "coefficient": 10.715007781982422,
+        "seed": 12345
+      },
+      "coefficient_abs_difference": 0.00019073486323684108,
+      "coefficient_relative_difference": 1.780072092505308e-05,
+      "update_difference_l2": 2.152842240027124e-06,
+      "upstream_update_l2": 0.11104012906684524,
+      "relative_update_difference": 1.938796593735163e-05,
+      "max_parameter_difference": 2.384185791015625e-07
+    },
+    {
+      "family": "recurrent",
+      "event": "update",
+      "step": 1,
+      "lr": 0.0001,
+      "epsilon": 0.001,
+      "ours": {
+        "loss": 3.5380480766296385,
+        "loss_kind": "probe_mean",
+        "grad_norm": 102.9009256248366,
+        "target_tokens": 5,
+        "zo_plus_loss": 3.537060546875,
+        "zo_minus_loss": 3.539035606384277,
+        "zo_coefficient": -0.9875297546386719,
+        "zo_direction_seed": 1012348
+      },
+      "official": {
+        "plus": 3.5370607376098633,
+        "minus": 3.539035606384277,
+        "coefficient": -0.9874343872069424,
+        "seed": 1012348
+      },
+      "coefficient_abs_difference": 9.536743172944284e-05,
+      "coefficient_relative_difference": 9.658103157537304e-05,
+      "update_difference_l2": 1.2091892359123182e-06,
+      "upstream_update_l2": 0.010289101443896855,
+      "relative_update_difference": 0.00011752136398942477,
+      "max_parameter_difference": 1.1920928955078125e-07
+    },
+    {
+      "family": "recurrent",
+      "event": "directional_derivative",
+      "examples": 2,
+      "target_tokens": 5,
+      "loss": 3.53808012008667,
+      "exact_dot": 10.718224301660246,
+      "fo_gradient_norm": 6.486844960272825,
+      "probes": [
+        {
+          "epsilon": 0.01,
+          "plus": 3.6433146476745604,
+          "minus": 3.435370445251465,
+          "derivative": 10.397210121154776,
+          "relative_error": 0.029950313733940533,
+          "probe_mean_bias": 0.0012624263763427734
+        },
+        {
+          "epsilon": 0.001,
+          "plus": 3.5488027572631835,
+          "minus": 3.5273727416992187,
+          "derivative": 10.715007781982422,
+          "relative_error": 0.00030009818672354147,
+          "probe_mean_bias": 7.62939453125e-06
+        },
+        {
+          "epsilon": 0.0001,
+          "plus": 3.539152145385742,
+          "minus": 3.537008285522461,
+          "derivative": 10.71929931640625,
+          "relative_error": 0.00010029783999175772,
+          "probe_mean_bias": 9.536743172944284e-08
+        }
+      ]
+    }
+  ]
+}

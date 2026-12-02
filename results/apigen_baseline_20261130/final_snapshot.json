@@ -1,0 +1,602 @@
+{
+  "checked_utc": "2026-11-30T15:58:32.152760+00:00",
+  "launcher_exit": "0",
+  "dense": {
+    "summary": {
+      "examples": 512,
+      "counts": {
+        "strict_json": 7,
+        "valid_call_format": 0,
+        "exact": 0,
+        "ordered_exact": 0,
+        "names_exact": 0,
+        "all_names_available": 0,
+        "recovered_exact": 4
+      },
+      "rates": {
+        "strict_json": 0.013671875,
+        "valid_call_format": 0.0,
+        "exact": 0.0,
+        "ordered_exact": 0.0,
+        "names_exact": 0.0,
+        "all_names_available": 0.0,
+        "recovered_exact": 0.0078125
+      },
+      "stop_reasons": {
+        "complete_json": 220,
+        "max_new_tokens": 163,
+        "eos": 129
+      },
+      "mean_generated_tokens": 274.33203125,
+      "by_reference_calls": {
+        "zero": {
+          "examples": 0,
+          "exact": 0,
+          "names_exact": 0
+        },
+        "one": {
+          "examples": 261,
+          "exact": 0,
+          "names_exact": 0
+        },
+        "multiple": {
+          "examples": 251,
+          "exact": 0,
+          "names_exact": 0
+        }
+      },
+      "complete": true,
+      "family": "dense",
+      "source": {
+        "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+        "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+        "parameters": 1498482688
+      },
+      "scoring": "apigen_calls_v1",
+      "checkpoint": "released_initial",
+      "zero_shot": true
+    },
+    "format_audit": {
+      "examples": 512,
+      "counts": {
+        "valid_extracted_call_format": 26,
+        "extracted_names_exact": 7,
+        "extracted_calls_exact": 4
+      },
+      "rates": {
+        "valid_extracted_call_format": 0.05078125,
+        "extracted_names_exact": 0.013671875,
+        "extracted_calls_exact": 0.0078125
+      },
+      "extraction_errors": {
+        "invalid_response_keys": 333,
+        "no_complete_json": 135,
+        "invalid_call_keys": 17,
+        "invalid_call_types": 1
+      },
+      "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+    },
+    "workers": [
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 3,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 1
+        },
+        "rates": {
+          "strict_json": 0.0234375,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.0078125
+        },
+        "stop_reasons": {
+          "complete_json": 61,
+          "max_new_tokens": 31,
+          "eos": 36
+        },
+        "mean_generated_tokens": 241.296875,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 65,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 63,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 314.7715134322643,
+        "peak_allocated_gib": 5.829473495483398
+      },
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 0,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 2
+        },
+        "rates": {
+          "strict_json": 0.0,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.015625
+        },
+        "stop_reasons": {
+          "complete_json": 52,
+          "max_new_tokens": 42,
+          "eos": 34
+        },
+        "mean_generated_tokens": 279.7578125,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 64,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 64,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 368.13689859956503,
+        "peak_allocated_gib": 5.743221282958984
+      },
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 2,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 1
+        },
+        "rates": {
+          "strict_json": 0.015625,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.0078125
+        },
+        "stop_reasons": {
+          "complete_json": 45,
+          "eos": 32,
+          "max_new_tokens": 51
+        },
+        "mean_generated_tokens": 309.625,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 59,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 69,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 404.37407045066357,
+        "peak_allocated_gib": 5.79517126083374
+      },
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 2,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 0
+        },
+        "rates": {
+          "strict_json": 0.015625,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.0
+        },
+        "stop_reasons": {
+          "eos": 27,
+          "max_new_tokens": 39,
+          "complete_json": 62
+        },
+        "mean_generated_tokens": 266.6484375,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 73,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 55,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 345.2582169659436,
+        "peak_allocated_gib": 5.744501113891602
+      }
+    ],
+    "config": {
+      "family": "dense",
+      "model_dir": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/models/dense",
+      "data_dir": "/data_fs/zhangyuxuan/RavenMeZO/studies/apigen_20261130/data",
+      "output": "/data_fs/zhangyuxuan/RavenMeZO/studies/apigen_20261130/baseline/dense",
+      "rank": 0,
+      "world_size": 4,
+      "limit": 0,
+      "max_new_tokens": 512,
+      "state_seed": 98412,
+      "collect": null,
+      "examples": 512,
+      "data_sha256": "e59a0e93f83f7acedd7d89500bb9138e861b509707937903c338c464865de145",
+      "scoring": "apigen_calls_v1",
+      "source": {
+        "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+        "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+        "parameters": 1498482688
+      },
+      "checkpoint": "released_initial",
+      "loops": 1,
+      "precision": "FP32; TF32 disabled",
+      "decoding": "greedy; no constrained decoding; no answer prefill",
+      "initial_state_policy": "fixed per-example s0 allocated for full prompt plus generation budget",
+      "code_sha256": "ae97638277e74c3062f8ba633d70b3147911a6cee87f0af15f64855bd8da4d23",
+      "scorer_sha256": "e93404d5b198b3247b174e319824f30c4dbe76008c0a5f4d626c46f2b53a3dc0"
+    },
+    "exit_codes": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "finished_utc": "2026-11-30T15:03:20.480146+00:00"
+  },
+  "recurrent": {
+    "summary": {
+      "examples": 512,
+      "counts": {
+        "strict_json": 8,
+        "valid_call_format": 0,
+        "exact": 0,
+        "ordered_exact": 0,
+        "names_exact": 0,
+        "all_names_available": 0,
+        "recovered_exact": 0
+      },
+      "rates": {
+        "strict_json": 0.015625,
+        "valid_call_format": 0.0,
+        "exact": 0.0,
+        "ordered_exact": 0.0,
+        "names_exact": 0.0,
+        "all_names_available": 0.0,
+        "recovered_exact": 0.0
+      },
+      "stop_reasons": {
+        "eos": 148,
+        "max_new_tokens": 258,
+        "complete_json": 106
+      },
+      "mean_generated_tokens": 381.46484375,
+      "by_reference_calls": {
+        "zero": {
+          "examples": 0,
+          "exact": 0,
+          "names_exact": 0
+        },
+        "one": {
+          "examples": 261,
+          "exact": 0,
+          "names_exact": 0
+        },
+        "multiple": {
+          "examples": 251,
+          "exact": 0,
+          "names_exact": 0
+        }
+      },
+      "complete": true,
+      "family": "recurrent",
+      "source": {
+        "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+        "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+        "parameters": 1385228288
+      },
+      "scoring": "apigen_calls_v1",
+      "checkpoint": "released_initial",
+      "zero_shot": true
+    },
+    "format_audit": {
+      "examples": 512,
+      "counts": {
+        "valid_extracted_call_format": 0,
+        "extracted_names_exact": 0,
+        "extracted_calls_exact": 0
+      },
+      "rates": {
+        "valid_extracted_call_format": 0.0,
+        "extracted_names_exact": 0.0,
+        "extracted_calls_exact": 0.0
+      },
+      "extraction_errors": {
+        "invalid_response_keys": 380,
+        "no_complete_json": 132
+      },
+      "method": "first_json; same parser as predefined recovered_exact; no gold-dependent selection"
+    },
+    "workers": [
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 1,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 0
+        },
+        "rates": {
+          "strict_json": 0.0078125,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.0
+        },
+        "stop_reasons": {
+          "eos": 38,
+          "max_new_tokens": 60,
+          "complete_json": 30
+        },
+        "mean_generated_tokens": 365.3359375,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 65,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 63,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 2250.4683856144547,
+        "peak_allocated_gib": 6.4181437492370605
+      },
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 5,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 0
+        },
+        "rates": {
+          "strict_json": 0.0390625,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.0
+        },
+        "stop_reasons": {
+          "complete_json": 27,
+          "max_new_tokens": 66,
+          "eos": 35
+        },
+        "mean_generated_tokens": 382.5078125,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 64,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 64,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 2417.7452832125127,
+        "peak_allocated_gib": 5.94109582901001
+      },
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 2,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 0
+        },
+        "rates": {
+          "strict_json": 0.015625,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.0
+        },
+        "stop_reasons": {
+          "complete_json": 21,
+          "max_new_tokens": 63,
+          "eos": 44
+        },
+        "mean_generated_tokens": 386.2421875,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 59,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 69,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 2338.114109452814,
+        "peak_allocated_gib": 6.232376575469971
+      },
+      {
+        "examples": 128,
+        "counts": {
+          "strict_json": 0,
+          "valid_call_format": 0,
+          "exact": 0,
+          "ordered_exact": 0,
+          "names_exact": 0,
+          "all_names_available": 0,
+          "recovered_exact": 0
+        },
+        "rates": {
+          "strict_json": 0.0,
+          "valid_call_format": 0.0,
+          "exact": 0.0,
+          "ordered_exact": 0.0,
+          "names_exact": 0.0,
+          "all_names_available": 0.0,
+          "recovered_exact": 0.0
+        },
+        "stop_reasons": {
+          "eos": 31,
+          "max_new_tokens": 69,
+          "complete_json": 28
+        },
+        "mean_generated_tokens": 391.7734375,
+        "by_reference_calls": {
+          "zero": {
+            "examples": 0,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "one": {
+            "examples": 73,
+            "exact": 0,
+            "names_exact": 0
+          },
+          "multiple": {
+            "examples": 55,
+            "exact": 0,
+            "names_exact": 0
+          }
+        },
+        "assigned": 128,
+        "elapsed": 2378.6912889294326,
+        "peak_allocated_gib": 5.969607830047607
+      }
+    ],
+    "config": {
+      "family": "recurrent",
+      "model_dir": "/data_fs/zhangyuxuan/RavenMeZO/llama32_pair_20261129/models/recurrent",
+      "data_dir": "/data_fs/zhangyuxuan/RavenMeZO/studies/apigen_20261130/data",
+      "output": "/data_fs/zhangyuxuan/RavenMeZO/studies/apigen_20261130/baseline/recurrent",
+      "rank": 0,
+      "world_size": 4,
+      "limit": 0,
+      "max_new_tokens": 512,
+      "state_seed": 98412,
+      "collect": null,
+      "examples": 512,
+      "data_sha256": "e59a0e93f83f7acedd7d89500bb9138e861b509707937903c338c464865de145",
+      "scoring": "apigen_calls_v1",
+      "source": {
+        "model_id": "smcleish/Recurrent-Llama-3.2-train-recurrence-4",
+        "revision": "c466903f9ab35d827438d6a3fffcca95c47a5c1e",
+        "parameters": 1385228288
+      },
+      "checkpoint": "released_initial",
+      "loops": 4,
+      "precision": "FP32; TF32 disabled",
+      "decoding": "greedy; no constrained decoding; no answer prefill",
+      "initial_state_policy": "fixed per-example s0 allocated for full prompt plus generation budget",
+      "code_sha256": "ae97638277e74c3062f8ba633d70b3147911a6cee87f0af15f64855bd8da4d23",
+      "scorer_sha256": "e93404d5b198b3247b174e319824f30c4dbe76008c0a5f4d626c46f2b53a3dc0"
+    },
+    "exit_codes": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "finished_utc": "2026-11-30T15:36:39.235474+00:00"
+  }
+}

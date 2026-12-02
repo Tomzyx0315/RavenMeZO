@@ -3,6 +3,8 @@
 在 GSM8K 上研究循环模型的 FO / ZO 微调。当前已完成 Llama-3.2 普通版与固定 4 loops 循环版的学习率/优化器配对扫描，以及循环次数与 GGN 有效秩的诊断。
 
 - **新 session 入口：[交接说明](docs/continuation.md)。** 包含当前结论、服务器文件位置和待研究问题。
+- 当前训练：[APIGen FO-Adam / MeZO-SGD 学习率扫描](docs/apigen_sweep.md)，16 组、每组 1 epoch，验证已通过，首批 5 组已启动，其余自动排队。
+- 新任务基线：[APIGen-60k 原始模型结果](results/apigen_baseline_20261130/README.md)，数据与评估完成，尚未进行 SFT。
 - 最新训练结果：[24 组配对配置的最终结果](results/llama_pair_sweep_20261129/README.md)。
 - 最新几何结果：[精确 JVP 测量与样本敏感性](results/hd4_loop_geometry_exact_20261129/README.md)。
 - Llama 配对的模型与使用方式：[llama_pair/README.md](llama_pair/README.md)。

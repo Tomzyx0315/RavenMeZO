@@ -1,0 +1,325 @@
+{
+  "checked_at": "2026-12-01T00:25:29.961451+08:00",
+  "planned_jobs": 16,
+  "started": 5,
+  "initial_ce_matches_within_family": true,
+  "runs": [
+    {
+      "job": {
+        "id": "dense_full_adam_lr3e-06",
+        "family": "dense",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "gpus": "2,3",
+      "phase": "training",
+      "initial_eval": {
+        "event": "eval",
+        "step": 0,
+        "loss": 2.7759956603354596,
+        "target_tokens": 19646,
+        "examples": 512
+      },
+      "last_train": {
+        "event": "train",
+        "step": 15,
+        "lr": 4.1284403669724773e-07,
+        "seconds": 6.737379122525454,
+        "peak_memory_bytes": 15240169984,
+        "loss": 2.116345539689064,
+        "loss_kind": "unperturbed",
+        "grad_norm": 17.661405563354492,
+        "target_tokens": 622
+      },
+      "training_steps": 15,
+      "all_metrics_finite": true
+    },
+    {
+      "job": {
+        "id": "dense_mezo_sgd_lr1e-06",
+        "family": "dense",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "gpus": "5",
+      "phase": "training",
+      "initial_eval": {
+        "event": "eval",
+        "step": 0,
+        "loss": 2.7759956603354596,
+        "target_tokens": 19646,
+        "examples": 512
+      },
+      "last_train": {
+        "event": "train",
+        "step": 110,
+        "lr": 1e-06,
+        "seconds": 1.483960747718811,
+        "peak_memory_bytes": 8103925760,
+        "loss": 2.725512732088176,
+        "loss_kind": "probe_mean",
+        "grad_norm": 1579033.1654034057,
+        "target_tokens": 612,
+        "zo_plus_loss": 2.684721086539474,
+        "zo_minus_loss": 2.766304377636878,
+        "zo_coefficient": -40.79164554870207,
+        "zo_direction_seed": 109012672
+      },
+      "training_steps": 110,
+      "all_metrics_finite": true
+    },
+    {
+      "job": {
+        "id": "recurrent_full_adam_lr1e-05",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 1e-05,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "gpus": "6,7",
+      "phase": "training",
+      "initial_eval": {
+        "event": "eval",
+        "step": 0,
+        "loss": 2.779947833690626,
+        "target_tokens": 19646,
+        "examples": 512
+      },
+      "last_train": {
+        "event": "train",
+        "step": 9,
+        "lr": 8.256880733944955e-07,
+        "seconds": 8.552350483834743,
+        "peak_memory_bytes": 14729552896,
+        "loss": 2.0265516452491283,
+        "loss_kind": "unperturbed",
+        "grad_norm": 15.777246475219727,
+        "target_tokens": 793
+      },
+      "training_steps": 9,
+      "all_metrics_finite": true
+    },
+    {
+      "job": {
+        "id": "recurrent_full_adam_lr3e-06",
+        "family": "recurrent",
+        "mode": "full",
+        "optimizer": "adam",
+        "lr": 3e-06,
+        "momentum": 0.0,
+        "gpu_count": 2,
+        "activation_checkpointing": true
+      },
+      "gpus": "0,1",
+      "phase": "training",
+      "initial_eval": {
+        "event": "eval",
+        "step": 0,
+        "loss": 2.779947833690626,
+        "target_tokens": 19646,
+        "examples": 512
+      },
+      "last_train": {
+        "event": "train",
+        "step": 8,
+        "lr": 2.2018348623853212e-07,
+        "seconds": 8.583321403712034,
+        "peak_memory_bytes": 14913723392,
+        "loss": 2.6129359528422356,
+        "loss_kind": "unperturbed",
+        "grad_norm": 33.64273452758789,
+        "target_tokens": 544
+      },
+      "training_steps": 8,
+      "all_metrics_finite": true
+    },
+    {
+      "job": {
+        "id": "recurrent_mezo_sgd_lr1e-06",
+        "family": "recurrent",
+        "mode": "mezo",
+        "optimizer": "sgd",
+        "lr": 1e-06,
+        "momentum": 0.0,
+        "gpu_count": 1,
+        "activation_checkpointing": false
+      },
+      "gpus": "4",
+      "phase": "training",
+      "initial_eval": {
+        "event": "eval",
+        "step": 0,
+        "loss": 2.779947833690626,
+        "target_tokens": 19646,
+        "examples": 512
+      },
+      "last_train": {
+        "event": "train",
+        "step": 70,
+        "lr": 6.422018348623853e-07,
+        "seconds": 1.8483462259173393,
+        "peak_memory_bytes": 7650884608,
+        "loss": 2.781936676822492,
+        "loss_kind": "probe_mean",
+        "grad_norm": 1158617.4289797156,
+        "target_tokens": 670,
+        "zo_plus_loss": 2.813067444758629,
+        "zo_minus_loss": 2.750805908886355,
+        "zo_coefficient": 31.130767936137005,
+        "zo_direction_seed": 69012552
+      },
+      "training_steps": 70,
+      "all_metrics_finite": true
+    }
+  ],
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-374d4d27-addf-f8d3-9472-bf363f675ff7",
+      "memory_mib": 21181,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-a7d8d83d-dd84-a3db-8ae4-7d5192975998",
+      "memory_mib": 21181,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-8bafcb51-6263-ae48-b7ad-73b50b164616",
+      "memory_mib": 18845,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-c1a0da77-db98-0ce7-cdfe-d3cff108fdee",
+      "memory_mib": 18845,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-d8c69c65-75e4-68e8-655b-f2d77c1f61d0",
+      "memory_mib": 8965,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-26257d9d-5db9-d08c-d116-33a62856aaca",
+      "memory_mib": 8859,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-bf643af5-a028-c222-f3a2-86f017db02e2",
+      "memory_mib": 21181,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-640eb789-bc19-eab0-e624-ac4a791ee65d",
+      "memory_mib": 21181,
+      "utilization": 74,
+      "active": true,
+      "idle": false
+    }
+  ],
+  "queue_status": {
+    "time": "2026-12-01T00:24:50.338904+08:00",
+    "phase": "checking_gpus",
+    "gpus": [
+      {
+        "index": 0,
+        "uuid": "GPU-374d4d27-addf-f8d3-9472-bf363f675ff7",
+        "memory_mib": 21181,
+        "utilization": 95,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-a7d8d83d-dd84-a3db-8ae4-7d5192975998",
+        "memory_mib": 21181,
+        "utilization": 97,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-8bafcb51-6263-ae48-b7ad-73b50b164616",
+        "memory_mib": 18845,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-c1a0da77-db98-0ce7-cdfe-d3cff108fdee",
+        "memory_mib": 18845,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-d8c69c65-75e4-68e8-655b-f2d77c1f61d0",
+        "memory_mib": 8965,
+        "utilization": 99,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 5,
+        "uuid": "GPU-26257d9d-5db9-d08c-d116-33a62856aaca",
+        "memory_mib": 8859,
+        "utilization": 84,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 6,
+        "uuid": "GPU-bf643af5-a028-c222-f3a2-86f017db02e2",
+        "memory_mib": 21181,
+        "utilization": 100,
+        "active": true,
+        "idle": false
+      },
+      {
+        "index": 7,
+        "uuid": "GPU-640eb789-bc19-eab0-e624-ac4a791ee65d",
+        "memory_mib": 21181,
+        "utilization": 99,
+        "active": true,
+        "idle": false
+      }
+    ],
+    "ready": [],
+    "launched": 5,
+    "completed": 0
+  }
+}

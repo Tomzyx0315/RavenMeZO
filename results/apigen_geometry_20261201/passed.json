@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "tests": "8 passed",
+  "tests_log_sha256": "47ba5fcb0c381bd20648cd16ead4f48cbccbe6ec3f9a1c46d60497a82b3348a5",
+  "code_hashes": {
+    "llama_pair/train.py": "7a7f8b595e1af7d77bf19605326034625bdd51f4b101aca5a42bdc53f6879624",
+    "llama_pair/model.py": "17fbf29f1e31217a7ea8525e380e7b7831071b764a92167b152fa942a751f4ad",
+    "llama_pair/acceptance.py": "8d2479e1cfb1c50fc824874f6e7034eff3b7a56dac3f8467e53725e58df24e40",
+    "llama_pair/zo_optimizer.py": "3bc55926d8c182f4444a50febbd4163fb01596f0b858a5f475b0e79c6871084e",
+    "llama_pair/apigen/sweep.py": "6281b2446e5bfe890f8e28e3a3247cf4a04446821d71ac4b716651d913c8481e",
+    "llama_pair/apigen/evaluate.py": "32edc468939fa912cea3aae48489d27e2f1be3b6fc73380bf521491ed910888a",
+    "llama_pair/apigen/core.py": "e93404d5b198b3247b174e319824f30c4dbe76008c0a5f4d626c46f2b53a3dc0",
+    "llama_pair/apigen/audit.py": "98f1632f6b1ee143190ef013314a96613c4088221d8b7747afd872a7c7e90c8a",
+    "raven_mezo/data.py": "0098901bd890e6624d3a909070d49e51367704bc3e4cbfc8c13e535c79a3e5b7",
+    "raven_mezo/estimators.py": "d14b067bdfcdff27fef5dac124a0cf1b1f7ced204bcbd93af8ada0d09e07ee88",
+    "raven_mezo/model.py": "7877540f49b1a946392d0d08505bcb16f0c2d1f9955455c3f9362cbcd84e2e12",
+    "raven_mezo/train.py": "a12f596920a38fd79c0a05f628e9e9d52c7ffc8fb5d86f4358e612f358f8b062",
+    "llama_pair/sweep.py": "3e4a007fb60b9af44b26a4b9e72c35023576710e7dd12c195be2637396d3a666",
+    "scripts/hd1_queue.py": "9c39cf8c72dc54206c62b89ddb52e0821e2ce2bb075e0ac87f4e8b9264fc349f",
+    "llama_pair/apigen/long_run.py": "dd0bc24a9bbdfe9a81fbb33e4181a96c93f956eb722bd45ceba4ec372c9eb02e",
+    "llama_pair/apigen/long_train.py": "19e9f31f15f98f7c6444d560b73eb201d4eadc0a3a0f3767b398346cf1a02ace",
+    "llama_pair/tests/test_apigen_long.py": "08959d16d1931a5f58e403c43c9370521e2cb8e0bddff8c13971335d01adea8f",
+    "llama_pair/loop_geometry.py": "6e7ce79d3cec498b7223385a957464c0dc0117acca7fa68b64936059f0f896eb",
+    "llama_pair/loop_geometry_exact.py": "2ac18c4d65a706f2462191c0722ea7d361694f75920dbc5fc313659f65dc25a1",
+    "llama_pair/apigen/geometry.py": "17c9b7cf6413916a29da9be188174523d60d2d7d5260602b2dec6e64dd03db59",
+    "llama_pair/apigen/geometry_queue.py": "c4c0b8d6609a44218609f226966f20a9539e163f74ce420afa44f1677d18216b",
+    "llama_pair/tests/test_apigen_geometry.py": "6dca64005397b9f8f842b79229ba9006c0f8dd8114325a4eeead48905c070d31"
+  },
+  "real_model_preflight": "queued before first formal job for each model family",
+  "existing_training_code_unchanged": true
+}
