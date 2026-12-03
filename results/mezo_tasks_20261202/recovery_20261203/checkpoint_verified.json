@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202/runs/sst2_dense_full_1e-05/train/step_000500",
+  "step": 500,
+  "optimizers": [
+    {
+      "rank": 0,
+      "parameters": 749241344,
+      "state_entries": 19,
+      "bytes": 5993947697
+    },
+    {
+      "rank": 1,
+      "parameters": 749241344,
+      "state_entries": 19,
+      "bytes": 5993947697
+    }
+  ],
+  "seconds": 78.55827974900603,
+  "model_parameters": 1498482688
+}

@@ -1,0 +1,504 @@
+{
+  "time": "2026-12-03T09:59:23.993914+08:00",
+  "runs": {
+    "checkpoint_io_acceptance": {
+      "status.json": {
+        "time": "2026-12-03T09:54:22.827689+08:00",
+        "phase": "completed",
+        "job": {
+          "id": "checkpoint_io_acceptance",
+          "kind": "tiny",
+          "stage": 0,
+          "gpu_count": 2
+        },
+        "gpus": "0,1"
+      },
+      "passed.json": {
+        "status": "passed",
+        "results": [
+          {
+            "family": "dense",
+            "task": "sst2",
+            "status": "passed",
+            "steps": 2,
+            "checkpoint_roundtrip": true
+          },
+          {
+            "family": "dense",
+            "task": "squad",
+            "status": "passed",
+            "steps": 2,
+            "checkpoint_roundtrip": true
+          },
+          {
+            "family": "recurrent",
+            "task": "sst2",
+            "status": "passed",
+            "steps": 2,
+            "checkpoint_roundtrip": true
+          },
+          {
+            "family": "recurrent",
+            "task": "squad",
+            "status": "passed",
+            "steps": 2,
+            "checkpoint_roundtrip": true
+          }
+        ]
+      }
+    },
+    "sst2_dense_full_1e-05": {
+      "status.json": {
+        "time": "2026-12-03T09:57:14.160247+08:00",
+        "phase": "training",
+        "job": {
+          "id": "sst2_dense_full_1e-05",
+          "kind": "train",
+          "task": "sst2",
+          "family": "dense",
+          "mode": "full",
+          "lr": 1e-05,
+          "stage": 2,
+          "gpu_count": 2,
+          "resume": true,
+          "resume_step": 500,
+          "resume_checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202/runs/sst2_dense_full_1e-05/train/step_000500",
+          "resume_validation": "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202/setup/recovery_20261203/checkpoint_verified.json"
+        },
+        "gpus": "2,3"
+      },
+      "train/resume_provenance.json": {
+        "checkpoint": "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202/runs/sst2_dense_full_1e-05/train/step_000500",
+        "step": 500,
+        "previous_config": {
+          "task": "sst2",
+          "family": "dense",
+          "mode": "full",
+          "lr": 1e-05,
+          "optimizer": "adam",
+          "batch_size": 8,
+          "total_steps": 625,
+          "eval_every": 125,
+          "schedule": "linear",
+          "warmup": 0.0,
+          "epsilon": 0.001,
+          "clip": 1.0,
+          "weight_decay": 0.0,
+          "seed": 42,
+          "state_seed": 23817,
+          "zo_seed": 12345,
+          "world_size": 2,
+          "dtype": "float32",
+          "tf32": false,
+          "loops": 1,
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "data_sha256": "bd3a9da05d08f943d83f0f12cd286d7b5b281e084538afca1c17e02682017f64",
+          "code_hashes": {
+            "llama_pair/mezo_tasks/__init__.py": "a9e5af587c73f8243ed1d9e587edeb8f1e95b27da98c74784810f607e255d740",
+            "llama_pair/mezo_tasks/acceptance.py": "3942e4f4ee6a327fd1b43673886b67959c94a3c3c96ff526ae14d02721c15006",
+            "llama_pair/mezo_tasks/core.py": "9ac38cdc86aae309eb32b10e0ae9e85c2b57597252d8656316e2486fc61faf09",
+            "llama_pair/mezo_tasks/evaluate.py": "809d054ee5d7ee2b005bcb2b171eace054b98192a52f8c0047036bec7c7bd02e",
+            "llama_pair/mezo_tasks/objective.py": "1129587fadc1de36fba2a8fc53e2771e879734e1e7dfba14bb124edab79db645",
+            "llama_pair/mezo_tasks/prepare.py": "11b9db8778a5d9ffd7bc61c3679bb3806e62e257b8c85566e8b5f1deeef9d885",
+            "llama_pair/mezo_tasks/queue.py": "9d590c2e3333af46f2edd390c809a7afd048c53c3f96f2690928775ecad09109",
+            "llama_pair/mezo_tasks/train.py": "1847f7cb7d7b1f92fceb5c61df4c6ebbe5f08a86e42ca9add684b62c53efb3a6",
+            "llama_pair/model.py": "17fbf29f1e31217a7ea8525e380e7b7831071b764a92167b152fa942a751f4ad",
+            "llama_pair/sweep.py": "3e4a007fb60b9af44b26a4b9e72c35023576710e7dd12c195be2637396d3a666",
+            "llama_pair/tests/test_mezo_tasks.py": "dc301cfb13c694a05d1f9e7957a4158c0d80d389a218e9be76d7033d0d48fa9a",
+            "llama_pair/tests/test_pair.py": "1c5da1c21dcc58184c028fc3c6866b05ff24b02f8c322d014a9c59b2af012b0e",
+            "llama_pair/train.py": "7a7f8b595e1af7d77bf19605326034625bdd51f4b101aca5a42bdc53f6879624",
+            "raven_mezo/data.py": "0098901bd890e6624d3a909070d49e51367704bc3e4cbfc8c13e535c79a3e5b7",
+            "raven_mezo/estimators.py": "d14b067bdfcdff27fef5dac124a0cf1b1f7ced204bcbd93af8ada0d09e07ee88",
+            "raven_mezo/model.py": "7877540f49b1a946392d0d08505bcb16f0c2d1f9955455c3f9362cbcd84e2e12",
+            "scripts/hd1_queue.py": "9c39cf8c72dc54206c62b89ddb52e0821e2ce2bb075e0ac87f4e8b9264fc349f",
+            "vendor/raven/raven_modeling_minimal.py": "4f7a86e9b4ce9e7331ac36f7a160d5b2f77a21da3e415fd1acfbea9503beaaab"
+          },
+          "task_version": "mezo_tasks_llama_v1",
+          "selection": "minimum dev CE among trained evaluation checkpoints; retain best and latest",
+          "partial_batch": "keep final partial batch; restart shuffled epoch",
+          "initialization": "released originals; no previous task fine-tuning"
+        },
+        "current_config": {
+          "task": "sst2",
+          "family": "dense",
+          "mode": "full",
+          "lr": 1e-05,
+          "optimizer": "adam",
+          "batch_size": 8,
+          "total_steps": 625,
+          "eval_every": 125,
+          "schedule": "linear",
+          "warmup": 0.0,
+          "epsilon": 0.001,
+          "clip": 1.0,
+          "weight_decay": 0.0,
+          "seed": 42,
+          "state_seed": 23817,
+          "zo_seed": 12345,
+          "world_size": 2,
+          "dtype": "float32",
+          "tf32": false,
+          "loops": 1,
+          "source": {
+            "model_id": "smcleish/Llama-3.2-non-recurrent-posttrained",
+            "revision": "004e96ace360c1a37c08f4555227136e845087b3",
+            "parameters": 1498482688
+          },
+          "data_sha256": "bd3a9da05d08f943d83f0f12cd286d7b5b281e084538afca1c17e02682017f64",
+          "code_hashes": {
+            "llama_pair/mezo_tasks/__init__.py": "a9e5af587c73f8243ed1d9e587edeb8f1e95b27da98c74784810f607e255d740",
+            "llama_pair/mezo_tasks/acceptance.py": "0ac31a7f375e245dc4bcbe006662ab9e7e4c905663a13790a22ed9869f260ae2",
+            "llama_pair/mezo_tasks/checkpointing.py": "a2a51b6f2741a9b18ac53fc4ffb7cbae1570fec5ec999f4037863630ab9ddb6e",
+            "llama_pair/mezo_tasks/core.py": "9ac38cdc86aae309eb32b10e0ae9e85c2b57597252d8656316e2486fc61faf09",
+            "llama_pair/mezo_tasks/evaluate.py": "809d054ee5d7ee2b005bcb2b171eace054b98192a52f8c0047036bec7c7bd02e",
+            "llama_pair/mezo_tasks/objective.py": "1129587fadc1de36fba2a8fc53e2771e879734e1e7dfba14bb124edab79db645",
+            "llama_pair/mezo_tasks/prepare.py": "11b9db8778a5d9ffd7bc61c3679bb3806e62e257b8c85566e8b5f1deeef9d885",
+            "llama_pair/mezo_tasks/queue.py": "c15deefe62b597224f5081f10dffd66e2eed8ee2d7f137ff3514232324a56b20",
+            "llama_pair/mezo_tasks/train.py": "8ce6817114413efcdae0dd8f94e08d948ff3c439417bbb7cce1c6f717cff0f65",
+            "llama_pair/model.py": "17fbf29f1e31217a7ea8525e380e7b7831071b764a92167b152fa942a751f4ad",
+            "llama_pair/sweep.py": "3e4a007fb60b9af44b26a4b9e72c35023576710e7dd12c195be2637396d3a666",
+            "llama_pair/tests/test_mezo_tasks.py": "5cb76696d9d74ee91a5decbff6ae8ba9710bd06d9e01aa2854a01b3b4f0c36da",
+            "llama_pair/tests/test_pair.py": "1c5da1c21dcc58184c028fc3c6866b05ff24b02f8c322d014a9c59b2af012b0e",
+            "llama_pair/train.py": "7a7f8b595e1af7d77bf19605326034625bdd51f4b101aca5a42bdc53f6879624",
+            "raven_mezo/data.py": "0098901bd890e6624d3a909070d49e51367704bc3e4cbfc8c13e535c79a3e5b7",
+            "raven_mezo/estimators.py": "d14b067bdfcdff27fef5dac124a0cf1b1f7ced204bcbd93af8ada0d09e07ee88",
+            "raven_mezo/model.py": "7877540f49b1a946392d0d08505bcb16f0c2d1f9955455c3f9362cbcd84e2e12",
+            "scripts/hd1_queue.py": "9c39cf8c72dc54206c62b89ddb52e0821e2ce2bb075e0ac87f4e8b9264fc349f",
+            "vendor/raven/raven_modeling_minimal.py": "4f7a86e9b4ce9e7331ac36f7a160d5b2f77a21da3e415fd1acfbea9503beaaab"
+          },
+          "task_version": "mezo_tasks_llama_v1",
+          "selection": "minimum dev CE among trained evaluation checkpoints; retain best and latest",
+          "partial_batch": "keep final partial batch; restart shuffled epoch",
+          "initialization": "released originals; no previous task fine-tuning"
+        }
+      },
+      "train/selection.json": {
+        "best_step": 125,
+        "best_loss": 0.40749110839249986,
+        "latest_step": 500
+      },
+      "last": {
+        "event": "train",
+        "step": 514,
+        "lr": 1.7920000000000004e-06,
+        "examples": 8,
+        "seconds": 3.174477130174637,
+        "peak_memory_bytes": 15167089664,
+        "loss": 4.768364965102023e-07,
+        "loss_kind": "unperturbed",
+        "grad_norm": 0.00018478650599718094,
+        "objective_units": 8
+      }
+    },
+    "sst2_dense_full_1e-06": {
+      "status.json": {
+        "time": "2026-12-03T09:57:14.584616+08:00",
+        "phase": "training",
+        "job": {
+          "id": "sst2_dense_full_1e-06",
+          "kind": "train",
+          "task": "sst2",
+          "family": "dense",
+          "mode": "full",
+          "lr": 1e-06,
+          "stage": 2,
+          "gpu_count": 2
+        },
+        "gpus": "5,6"
+      }
+    },
+    "sst2_recurrent_full_1e-06": {},
+    "sst2_recurrent_mezo_1e-06": {
+      "status.json": {
+        "time": "2026-12-03T03:50:25.128128+08:00",
+        "phase": "training",
+        "job": {
+          "id": "sst2_recurrent_mezo_1e-06",
+          "kind": "train",
+          "task": "sst2",
+          "family": "recurrent",
+          "mode": "mezo",
+          "lr": 1e-06,
+          "stage": 2,
+          "gpu_count": 1
+        },
+        "gpus": "4"
+      },
+      "train/selection.json": {
+        "best_step": 4000,
+        "best_loss": 0.4323486901149154,
+        "latest_step": 16000
+      },
+      "last": {
+        "event": "train",
+        "step": 17212,
+        "lr": 1e-06,
+        "examples": 16,
+        "seconds": 1.0521435663104057,
+        "peak_memory_bytes": 7650818560,
+        "loss": 0.7306223550112918,
+        "loss_kind": "probe_mean",
+        "grad_norm": 640291.6323019476,
+        "objective_units": 16,
+        "zo_coefficient": -17.203881754539907,
+        "zo_direction_seed": 17211063978,
+        "zo_plus_loss": 0.7134184732567519,
+        "zo_minus_loss": 0.7478262367658317
+      }
+    }
+  },
+  "queue_status.json": {
+    "time": "2026-12-03T09:57:07.592101+08:00",
+    "phase": "launched",
+    "job": "sst2_dense_full_1e-06",
+    "gpus": [
+      5,
+      6
+    ]
+  },
+  "launches.json": [
+    {
+      "id": "distributed_acceptance",
+      "gpus": [
+        6,
+        7
+      ],
+      "session": "mezo-tasks-distributed_acceptance",
+      "status": "completed",
+      "time": "2026-12-02T22:40:18.123776+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "distributed_acceptance",
+        "--gpus",
+        "6,7"
+      ]
+    },
+    {
+      "id": "sst2_dense_baseline",
+      "gpus": [
+        6,
+        7
+      ],
+      "session": "mezo-tasks-sst2_dense_baseline",
+      "status": "completed",
+      "time": "2026-12-02T22:46:21.600227+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_dense_baseline",
+        "--gpus",
+        "6,7"
+      ]
+    },
+    {
+      "id": "sst2_recurrent_baseline",
+      "gpus": [
+        6,
+        7
+      ],
+      "session": "mezo-tasks-sst2_recurrent_baseline",
+      "status": "completed",
+      "time": "2026-12-02T22:58:28.582361+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_recurrent_baseline",
+        "--gpus",
+        "6,7"
+      ]
+    },
+    {
+      "id": "sst2_dense_mezo_1e-07",
+      "gpus": [
+        6
+      ],
+      "session": "mezo-tasks-sst2_dense_mezo_1e-07",
+      "status": "completed",
+      "time": "2026-12-02T23:10:34.687226+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_dense_mezo_1e-07",
+        "--gpus",
+        "6"
+      ]
+    },
+    {
+      "id": "sst2_recurrent_mezo_1e-07",
+      "gpus": [
+        7
+      ],
+      "session": "mezo-tasks-sst2_recurrent_mezo_1e-07",
+      "status": "completed",
+      "time": "2026-12-02T23:10:35.040402+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_recurrent_mezo_1e-07",
+        "--gpus",
+        "7"
+      ]
+    },
+    {
+      "id": "sst2_dense_mezo_1e-06",
+      "gpus": [
+        6
+      ],
+      "session": "mezo-tasks-sst2_dense_mezo_1e-06",
+      "status": "completed",
+      "time": "2026-12-03T03:44:15.978221+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_dense_mezo_1e-06",
+        "--gpus",
+        "6"
+      ]
+    },
+    {
+      "id": "sst2_recurrent_mezo_1e-06",
+      "gpus": [
+        4
+      ],
+      "session": "mezo-tasks-sst2_recurrent_mezo_1e-06",
+      "status": "launched",
+      "time": "2026-12-03T03:50:18.137953+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_recurrent_mezo_1e-06",
+        "--gpus",
+        "4"
+      ]
+    },
+    {
+      "id": "sst2_recurrent_full_1e-05",
+      "gpus": [
+        2,
+        3
+      ],
+      "session": "mezo-tasks-sst2_recurrent_full_1e-05",
+      "status": "completed",
+      "time": "2026-12-03T03:59:25.727360+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_recurrent_full_1e-05",
+        "--gpus",
+        "2,3"
+      ]
+    },
+    {
+      "id": "checkpoint_io_acceptance",
+      "gpus": [
+        0,
+        1
+      ],
+      "session": "mezo-tasks-checkpoint_io_acceptance",
+      "status": "completed",
+      "time": "2026-12-03T09:54:06.489074+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "checkpoint_io_acceptance",
+        "--gpus",
+        "0,1"
+      ]
+    },
+    {
+      "id": "sst2_dense_full_1e-05",
+      "gpus": [
+        2,
+        3
+      ],
+      "session": "mezo-tasks-sst2_dense_full_1e-05",
+      "status": "launched",
+      "time": "2026-12-03T09:57:07.192405+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_dense_full_1e-05",
+        "--gpus",
+        "2,3",
+        "--resume"
+      ]
+    },
+    {
+      "id": "sst2_dense_full_1e-06",
+      "gpus": [
+        5,
+        6
+      ],
+      "session": "mezo-tasks-sst2_dense_full_1e-06",
+      "status": "launched",
+      "time": "2026-12-03T09:57:07.546506+08:00",
+      "command": [
+        "/data/zhangyuxuan/RavenMeZO/.venv/bin/python",
+        "-m",
+        "llama_pair.mezo_tasks.queue",
+        "worker",
+        "--study",
+        "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202",
+        "--job",
+        "sst2_dense_full_1e-06",
+        "--gpus",
+        "5,6"
+      ]
+    }
+  ]
+}

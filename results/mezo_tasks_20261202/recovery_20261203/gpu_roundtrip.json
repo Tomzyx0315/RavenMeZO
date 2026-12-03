@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "family": "dense",
+      "task": "sst2",
+      "status": "passed",
+      "steps": 2,
+      "checkpoint_roundtrip": true
+    },
+    {
+      "family": "dense",
+      "task": "squad",
+      "status": "passed",
+      "steps": 2,
+      "checkpoint_roundtrip": true
+    },
+    {
+      "family": "recurrent",
+      "task": "sst2",
+      "status": "passed",
+      "steps": 2,
+      "checkpoint_roundtrip": true
+    },
+    {
+      "family": "recurrent",
+      "task": "squad",
+      "status": "passed",
+      "steps": 2,
+      "checkpoint_roundtrip": true
+    }
+  ]
+}

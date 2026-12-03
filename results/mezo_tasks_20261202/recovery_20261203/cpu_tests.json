@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "time": "2026-12-03T09:51:05.331061+08:00",
+  "tests": 32,
+  "code_hashes": {
+    "llama_pair/mezo_tasks/__init__.py": "a9e5af587c73f8243ed1d9e587edeb8f1e95b27da98c74784810f607e255d740",
+    "llama_pair/mezo_tasks/acceptance.py": "0ac31a7f375e245dc4bcbe006662ab9e7e4c905663a13790a22ed9869f260ae2",
+    "llama_pair/mezo_tasks/checkpointing.py": "a2a51b6f2741a9b18ac53fc4ffb7cbae1570fec5ec999f4037863630ab9ddb6e",
+    "llama_pair/mezo_tasks/core.py": "9ac38cdc86aae309eb32b10e0ae9e85c2b57597252d8656316e2486fc61faf09",
+    "llama_pair/mezo_tasks/evaluate.py": "809d054ee5d7ee2b005bcb2b171eace054b98192a52f8c0047036bec7c7bd02e",
+    "llama_pair/mezo_tasks/objective.py": "1129587fadc1de36fba2a8fc53e2771e879734e1e7dfba14bb124edab79db645",
+    "llama_pair/mezo_tasks/prepare.py": "11b9db8778a5d9ffd7bc61c3679bb3806e62e257b8c85566e8b5f1deeef9d885",
+    "llama_pair/mezo_tasks/queue.py": "c15deefe62b597224f5081f10dffd66e2eed8ee2d7f137ff3514232324a56b20",
+    "llama_pair/mezo_tasks/train.py": "8ce6817114413efcdae0dd8f94e08d948ff3c439417bbb7cce1c6f717cff0f65",
+    "llama_pair/model.py": "17fbf29f1e31217a7ea8525e380e7b7831071b764a92167b152fa942a751f4ad",
+    "llama_pair/sweep.py": "3e4a007fb60b9af44b26a4b9e72c35023576710e7dd12c195be2637396d3a666",
+    "llama_pair/tests/test_mezo_tasks.py": "5cb76696d9d74ee91a5decbff6ae8ba9710bd06d9e01aa2854a01b3b4f0c36da",
+    "llama_pair/tests/test_pair.py": "1c5da1c21dcc58184c028fc3c6866b05ff24b02f8c322d014a9c59b2af012b0e",
+    "llama_pair/train.py": "7a7f8b595e1af7d77bf19605326034625bdd51f4b101aca5a42bdc53f6879624",
+    "raven_mezo/data.py": "0098901bd890e6624d3a909070d49e51367704bc3e4cbfc8c13e535c79a3e5b7",
+    "raven_mezo/estimators.py": "d14b067bdfcdff27fef5dac124a0cf1b1f7ced204bcbd93af8ada0d09e07ee88",
+    "raven_mezo/model.py": "7877540f49b1a946392d0d08505bcb16f0c2d1f9955455c3f9362cbcd84e2e12",
+    "scripts/hd1_queue.py": "9c39cf8c72dc54206c62b89ddb52e0821e2ce2bb075e0ac87f4e8b9264fc349f",
+    "vendor/raven/raven_modeling_minimal.py": "4f7a86e9b4ce9e7331ac36f7a160d5b2f77a21da3e415fd1acfbea9503beaaab"
+  },
+  "log": "/data_fs/zhangyuxuan/RavenMeZO/studies/mezo_tasks_20261202/setup/recovery_20261203/cpu_tests.log",
+  "command": "CUDA_VISIBLE_DEVICES= OMP_NUM_THREADS=1 python -m pytest -q -p no:cacheprovider llama_pair/tests/test_mezo_tasks.py llama_pair/tests/test_pair.py"
+}

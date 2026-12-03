@@ -1,0 +1,74 @@
+{
+  "time": "2026-12-02T22:24:49.769827+08:00",
+  "phase": "checking_gpus",
+  "stage": 0,
+  "gpus": [
+    {
+      "index": 0,
+      "uuid": "GPU-374d4d27-addf-f8d3-9472-bf363f675ff7",
+      "memory_mib": 13327,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 1,
+      "uuid": "GPU-a7d8d83d-dd84-a3db-8ae4-7d5192975998",
+      "memory_mib": 13327,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-8bafcb51-6263-ae48-b7ad-73b50b164616",
+      "memory_mib": 13327,
+      "utilization": 0,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 3,
+      "uuid": "GPU-c1a0da77-db98-0ce7-cdfe-d3cff108fdee",
+      "memory_mib": 13327,
+      "utilization": 0,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-d8c69c65-75e4-68e8-655b-f2d77c1f61d0",
+      "memory_mib": 13327,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 5,
+      "uuid": "GPU-26257d9d-5db9-d08c-d116-33a62856aaca",
+      "memory_mib": 13327,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 6,
+      "uuid": "GPU-bf643af5-a028-c222-f3a2-86f017db02e2",
+      "memory_mib": 13327,
+      "utilization": 100,
+      "active": true,
+      "idle": false
+    },
+    {
+      "index": 7,
+      "uuid": "GPU-640eb789-bc19-eab0-e624-ac4a791ee65d",
+      "memory_mib": 13327,
+      "utilization": 99,
+      "active": true,
+      "idle": false
+    }
+  ],
+  "ready": [],
+  "launched": 0,
+  "completed": 0
+}
